@@ -79,3 +79,21 @@ def dedupe(records):
                 setattr(kept, name, getattr(kept, name) or getattr(record, name))
         index.update({k: kept for k in keys})
     return out
+
+
+SIZE_RULE = 1500  # analysis plan: above this many merged records the word rule applies before screening
+FIELDS = ["key", "pmid", "doi", "title", "year", "journal", "streams", "sources"]
+
+
+def size_rule_applies(n_records):
+    return n_records > SIZE_RULE
+
+
+def records_table(merged):
+    """The committed record list: identifiers, title and where each record was found; never the abstract. A record
+    found by both the mosquito and the sand-fly searches is one row with both streams."""
+    import pandas as pd
+    rows = [dict(key=r.key, pmid=r.pmid, doi=r.doi, title=r.title, year=r.year, journal=r.journal,
+                 streams=";".join(sorted({s.split("_")[0] for s in r.sources})), sources=";".join(sorted(r.sources)))
+            for r in merged]
+    return pd.DataFrame(rows, columns=FIELDS)

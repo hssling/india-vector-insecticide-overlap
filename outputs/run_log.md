@@ -21,3 +21,11 @@ fenitrothion, cyfluthrin), 9 with no row ("not reported", among them DDT, Bacill
 Imports (table 7) are read only from rows naming one active; the import table's abbreviated codes are resolved for the
 six public-health or household actives they name (data/dppqs_import_aliases.csv, plus DDVP = dichlorvos); every other
 import name is left unassigned and listed in outputs/imports_unassigned_names.csv.
+
+## Searches and hand-search (src/05_search.py, src/06_hand_search.py), 16 December 2026
+
+Four registered searches: PubMed mosquito 1,219, Europe PMC mosquito 1,014, PubMed sand fly 74, Europe PMC sand fly 70;
+each retrieved exactly the count the database reported. 2,377 records, 1,316 after merging; the size rule (more than
+1,500) does not apply. Journal check: see outputs/journal_check.csv and DEV-4. WHO Malaria Threats Map (India rows
+through WHO's public xMart service, FACT_PREVENTION_VIEW): 81 cited sources; 42 already among the records; 5 with a
+PubMed record added; 34 without one (reports, theses) added as citation-only records. Records to screen: 1,353.
