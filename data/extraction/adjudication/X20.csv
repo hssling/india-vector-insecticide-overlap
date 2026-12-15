@@ -1,0 +1,33 @@
+key,field,pass1,pass2,decision,reason
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||bengaluru||mechanism_only#1,n_tested,561,,561,Table 2 header row n: 561 samples genotyped in bengaluru
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||bhopal||mechanism_only#1,n_tested,162,,162,Table 2 header row n: 162 samples genotyped in bhopal
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||chennai||mechanism_only#1,n_tested,182,,182,Table 2 header row n: 182 samples genotyped in chennai
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||khandwa||mechanism_only#1,n_tested,204,,204,Table 2 header row n: 204 samples genotyped in khandwa
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||kolkata||mechanism_only#1,n_tested,240,,240,Table 2 header row n: 240 samples genotyped in kolkata
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||new delhi||mechanism_only#1,n_tested,156,,156,Table 2 header row n: 156 samples genotyped in new delhi
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||raipur||mechanism_only#1,n_tested,54,,54,Table 2 header row n: 54 samples genotyped in raipur
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||ranchi||mechanism_only#1,n_tested,57,,57,Table 2 header row n: 57 samples genotyped in ranchi
+pmid:35953498|Aedes albopictus||ddt|4%|darjeeling||who_tube#1,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||ddt|4%|darjeeling||who_tube#2,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||ddt|4%|darjeeling||who_tube#3,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||ddt|4%|darjeeling||who_tube#4,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||deltamethrin|0.05%|darjeeling||who_tube#1,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||deltamethrin|0.05%|darjeeling||who_tube#2,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||deltamethrin|0.05%|darjeeling||who_tube#3,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||deltamethrin|0.05%|darjeeling||who_tube#4,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#1,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#2,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#3,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#4,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||permethrin|0.75%|darjeeling||who_tube#1,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||permethrin|0.75%|darjeeling||who_tube#2,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||permethrin|0.75%|darjeeling||who_tube#3,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||permethrin|0.75%|darjeeling||who_tube#4,n_tested,,140,140,Methods: seven replicates of 20 females per population (7x20=140); Table 1 gives only n>=100
+pmid:35953498|Aedes albopictus||||darjeeling||mechanism_only#1,n_tested,50,,50,"Table 2: MAT 25 resistant + 25 susceptible genotyped (FF 12, FC 25, CC 13 = 50)"
+pmid:26354219|Phlebotomus argentipes||ddt|4%|maldah||who_tube#1,mortality,53.71,,53.71,"Results text: corrected mortality 40-61.54, mean 53.71+-4.91 (4 sets, Maldah)"
+pmid:26354219|Phlebotomus argentipes||ddt||maldah||cone#1,diagnostic,,no,no,"Cone test on a treated surface, not a WHO discriminating-concentration tube test"
+pmid:26354219|Phlebotomus argentipes||ddt||maldah||cone#1,n_tested,,80,80,Methods: 4 replicates x 20 sandflies per cone on DDT-treated wall = 80
+pmid:26354219|Phlebotomus argentipes||ddt||maldah||cone#1,author_status,,possible,none,Authors give no verdict for the wall cone test itself (Abstract only suspects DDT resistance from tube test)
+pmid:26354219|Phlebotomus argentipes||deltamethrin|55mg/m2|maldah||cone#1,diagnostic,,no,no,"Cone test on a treated surface, not a WHO discriminating-concentration tube test"
+pmid:26354219|Phlebotomus argentipes||deltamethrin|55mg/m2|maldah||cone#1,mortality,57.89,,57.89,Abstract: 57.89 per cent mortality on LN PermaNet 2.0; Results text 60 (mean 53.33) differs and Table I is not in the text
+pmid:26354219|Phlebotomus argentipes||deltamethrin|55mg/m2|maldah||cone#1,author_status,,low effectiveness,low effectiveness,Abstract: low effectiveness of LN PermaNet 2.0

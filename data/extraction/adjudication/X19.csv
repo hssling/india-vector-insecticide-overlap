@@ -1,0 +1,30 @@
+key,field,pass1,pass2,decision,reason
+doi:10.21203/rs.3.rs-1433936/v1|Aedes albopictus||||darjeeling||mechanism_only#1,n_tested,,200,none,Per-population n not given; 200 is the total genotyped across all four populations (Results 2.4)
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|alirajpur||who_tube#1,mortality,85.7,87.6,87.6 (first test) and 85.7 (repeat) as two rows,"Results text: Alirajpur 87.6, repeated after 6 months 85.7"
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|dhar||who_tube#1,mortality,82.9,84.2,84.2 (first test) and 82.9 (repeat) as two rows,"Results text: Dhar 84.2, repeated after 6 months 82.9"
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||synergist#1,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||synergist#1,author_status,susceptible,complete restoration,complete restoration (>98%),"Results, synergist assay: SKN PBO + lambda-cyhalothrin restored completely (Fig. 1d, no number)"
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||synergist#2,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||synergist#2,author_status,susceptible,complete restoration,complete restoration (>98%),"Results, synergist assay: SVM PBO + lambda-cyhalothrin restored completely (Fig. 1d, no number)"
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||who_tube#1,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||who_tube#2,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||synergist#1,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||synergist#1,author_status,susceptible,partial restoration (90-98%),partial restoration (90-98%),"Results, synergist assay: ILP PBO + lambda-cyhalothrin 96.67% mortality"
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||synergist#2,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||synergist#2,author_status,susceptible,complete restoration,complete restoration (>98%),"Results, synergist assay: DKL PBO + lambda-cyhalothrin restored completely (Fig. 1d, no number)"
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||who_tube#1,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||who_tube#2,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||synergist#1,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||synergist#1,author_status,susceptible,partial restoration (90-98%),partial restoration (90-98%),"Results, synergist assay: SKN PBO + permethrin 97.33% mortality"
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||synergist#2,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||synergist#2,author_status,susceptible,complete restoration (>98%),complete restoration (>98%),"Results, synergist assay: SVM PBO + permethrin 100% mortality"
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||who_tube#1,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||who_tube#2,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||synergist#1,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||synergist#1,author_status,susceptible,complete restoration (>98%),complete restoration (>98%),"Results, synergist assay: ILP PBO + permethrin 98.33% mortality"
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||synergist#2,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||synergist#2,author_status,susceptible,complete restoration (>98%),complete restoration (>98%),"Results, synergist assay: DKL PBO + permethrin 100% mortality"
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||who_tube#1,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||who_tube#2,n_tested,,300,300,Methods: 4 tubes x 25 mosquitoes x 3 biological replicates (100 per group x 3 for synergist)
+pmid:35035491,agri_household_use,none,association_tested,none,"Spray-history (IRS) groups are a public-health programme, not agricultural or household use"
+pmid:30348209,agri_household_use,none,association_tested,none,"LLIN usage is a vector-control intervention, not agricultural or household insecticide use"

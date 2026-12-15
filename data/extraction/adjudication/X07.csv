@@ -1,0 +1,8 @@
+key,field,pass1,pass2,decision,reason
+doi:10.17638/03006097|Anopheles stephensi||cyfluthrin|0.15%|alwar||who_tube#1,year,2012,,2012,DEL line originates from the Alwar collection of 2012 (Ch3 3.2.1; Ch4 4.2.1); year of origin used.
+doi:10.17638/03006097|Anopheles stephensi||ddt|4%|alwar||who_tube#1,year,2012,,2012,Alwar collection 2012 (Ch3 3.2.1; Ch4 4.2.1); applies to the DEL-line DDT row too.
+doi:10.17638/03006097|Anopheles stephensi||ddt|4%|alwar||who_tube#2,mortality,0,77.5,77.5;0,"Table 2.1: 77.5 is the pre-selection field F1 row, 0 is the post-selection DEL-line cross-resistance row; both rows kept."
+doi:10.17638/03006097|Anopheles stephensi||deltamethrin|0.05%|alwar||who_tube#1,mortality,0,97.5,97.5,"Table 2.1: 97.5 is the pre-selection field row; the 0 row is the DEL line on its own selecting insecticide (not cross-resistance), not coded."
+doi:10.17638/03006097|Anopheles stephensi||deltamethrin|0.05%|alwar||who_tube#1,author_status,resistant,possible,tolerant,Section 2.2.4: Alwar cohort showed tolerance to deltamethrin (97% CM); resistant verdict belongs to the uncoded DEL line.
+doi:10.17638/03006097|Anopheles stephensi||permethrin|0.75%|alwar||who_tube#1,year,2012,,2012,DEL line (permethrin cross-resistance row) originates from the Alwar collection of 2012 (Ch3 3.2.1).
+doi:10.17638/03006097|Anopheles stephensi||permethrin|0.75%|alwar||who_tube#2,author_status,susceptible,,none,Table 2.1 gives 100% for pre-selection permethrin but the authors state no verdict for it.

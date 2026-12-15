@@ -46,3 +46,11 @@ listed by OpenAlex 34, DEV-5) and not obtained for 296 (data/fulltext/not_obtain
 Indian Journal of Malariology, Journal of Communicable Diseases and Journal of Vector Borne Diseases). Before reading
 (DEV-6): one retracted paper (PMID 35025867) and two notices excluded; one text was a front page only (not obtained).
 132 papers in 32 extraction batches (data/extraction/batches.csv).
+
+## Re-reading and reconciliation (16 December 2026)
+
+- 31 packs (88 papers with any disagreement; X22 had none) re-read by `claude-sonnet-5-5`, which wrote every row of each disputed paper (`data/extraction/adjudicated/`) and logged each value decision (`data/extraction/adjudication/`, joined in `adjudication.csv`).
+- Two printed values not usable as numbers were moved to notes: a control mortality printed "0-5%" (below the Abbott threshold) and an exposure printed "15 and 30 min".
+- Linked reports (DEV-7): rows of one paper are never merged; a link needs a stated district and year; 15 value conflicts in four paper pairs were re-read (`conflicts.csv`): three pairs are different tests (`link,separate`); in the fourth (Dhar and Alirajpur, alpha-cypermethrin 2017) one paper reports a first test and the repeat, the other only the repeat, which is no conflict (the fuller report is kept).
+- Consistency sweep: the insectary-adapted lines of pmid:39260695 are laboratory colonies under the frozen field-population rule (4 rows marked `no`); pooled multi-district rows that repeat a district row of the same paper are dropped (`drop_pooled_overlaps`).
+- Result: 93 papers included, 42 excluded, 297 not obtained; 1,403 test records (587 resistant, 172 possible, 313 susceptible, 331 without a status: supporting or no usable figure).

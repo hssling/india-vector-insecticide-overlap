@@ -1,0 +1,6 @@
+key,field,pass1,pass2,decision,reason
+pmid:39123254|Phlebotomus argentipes||||nalanda||mechanism_only#1,n_tested,42,,42,"Results: 42 sand flies from Ruchanpura (Nalanda) sequenced (84 alleles, Table 2)."
+pmid:39123254|Phlebotomus argentipes||||nalanda||mechanism_only#2,n_tested,77,,77,"Results: 77 sand flies from Dharampur (Nalanda) sequenced (154 alleles, Table 2)."
+pmid:39123254|Phlebotomus argentipes||||saran||mechanism_only#1,n_tested,85,,85,"Results: 85 sand flies from Rampur Jagdish (Saran) sequenced (170 alleles, Table 2)."
+pmid:39123254|Phlebotomus argentipes||||saran||mechanism_only#2,n_tested,106,,106,"Results: 106 sand flies from Bishambharpur (Saran) sequenced (212 alleles, Table 2)."
+pmid:39123254,agreed:agri_household_use,none,association_tested,none,IRS is public-health vector-control spraying compared across villages; no agricultural or household-use association tested.

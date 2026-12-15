@@ -1,0 +1,7 @@
+key,field,pass1,pass2,decision,reason
+pmid:39260695,eligibility,exclude,include,include,"Experimental procedures: resistance assays on Chennai and Mewat An. stephensi lines of Indian field origin (heading 'field-collected'), WHO tube tests plus a characterised esterase-like resistance mechanism; not a laboratory-selected strain; colony adaptation noted"
+pmid:11804456,agreed:diagnostic,yes,,yes,Results: 4% DDT called the discriminatory dose by the authors
+pmid:11804456,agreed:district,Shahbad Daulatpur Colony (Rohini Zone),Shahbad Daulatpur Colony,Shahbad Daulatpur Colony,Introduction: site is Shahbad Daulatpur Dairy Colony; Rohini Zone is the municipal zone
+pmid:11804456,agreed:q_abbott,yes,unclear,unclear,Results: 'corrected mortality' given but Abbott not named
+pmid:28414744,agreed:district,,Patna;Vaishali,none,Methods: bioassay flies came from weekly collections in central Bihar; Patna and Vaishali were light-trap collections for genotyping only
+pmid:28414744,agreed:diagnostic,,yes,none,"Methods: pyrethroid exposures of 20 and 30 min are non-standard, so diagnostic left empty"

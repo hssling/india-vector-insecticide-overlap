@@ -1,0 +1,14 @@
+key,field,pass1,pass2,decision,reason
+pmid:15672557,eligibility,exclude,include,exclude,Table 2 gives wall-surface persistence of IRS chlorpyrifos-methyl (cone bioassay); source of the mosquitoes is not stated and no resistance status is tested.
+pmid:27439398|Anopheles fluviatilis||permethrin|20g/kg|malkangiri||cone#1,diagnostic,,no,no,Net cone bioassay (Table 3); not a WHO discriminating concentration.
+pmid:27439398|Anopheles fluviatilis||permethrin|20g/kg|malkangiri||cone#1,author_status,susceptible,net efficacy,net efficacy,Table 3 cone assays measure net efficacy; the authors give no resistance verdict for these tests.
+pmid:27439398|Anopheles fluviatilis||permethrin|20g/kg|malkangiri||cone#2,diagnostic,,no,no,Net cone bioassay (Table 3); not a WHO discriminating concentration.
+pmid:27439398|Anopheles fluviatilis||permethrin|20g/kg|malkangiri||cone#2,author_status,susceptible,net efficacy,net efficacy,Table 3 cone assays measure net efficacy; the authors give no resistance verdict for these tests.
+pmid:27439398|Anopheles fluviatilis||permethrin|20g/kg|malkangiri||cone#3,diagnostic,,no,no,Net cone bioassay (Table 3); not a WHO discriminating concentration.
+pmid:27439398|Anopheles fluviatilis||permethrin|20g/kg|malkangiri||cone#3,author_status,susceptible,net efficacy,net efficacy,Table 3 cone assays measure net efficacy; the authors give no resistance verdict for these tests.
+pmid:27439398|Anopheles fluviatilis||permethrin|20g/kg|malkangiri||cone#4,diagnostic,,no,no,Net cone bioassay (Table 3); not a WHO discriminating concentration.
+pmid:27439398|Anopheles fluviatilis||permethrin|20g/kg|malkangiri||cone#4,author_status,susceptible,net efficacy,net efficacy,Table 3 cone assays measure net efficacy; the authors give no resistance verdict for these tests.
+pmid:27439398|Anopheles fluviatilis||permethrin|500mg/m2|malkangiri||cone#1,diagnostic,,no,no,Net cone bioassay (Table 3); not a WHO discriminating concentration.
+pmid:27439398|Anopheles fluviatilis||permethrin|500mg/m2|malkangiri||cone#1,author_status,susceptible,net efficacy,net efficacy,Table 3 cone assays measure net efficacy; the authors give no resistance verdict for these tests.
+pmid:27439398|Anopheles fluviatilis||permethrin|500mg/m2|malkangiri||cone#2,diagnostic,,no,no,Net cone bioassay (Table 3); not a WHO discriminating concentration.
+pmid:27439398|Anopheles fluviatilis||permethrin|500mg/m2|malkangiri||cone#2,author_status,susceptible,net efficacy,net efficacy,Table 3 cone assays measure net efficacy; the authors give no resistance verdict for these tests.

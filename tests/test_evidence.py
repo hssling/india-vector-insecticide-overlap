@@ -136,3 +136,59 @@ def test_conflicting_values_across_linked_papers_are_flagged():
 
 def test_life_stage():
     assert life_stage("larval_rr50") == "larva" and life_stage("who_tube") == "adult"
+
+
+def test_rows_of_one_paper_are_never_merged():
+    # two blocks of one district in one paper share the frozen key but are two tests
+    row = dict(species="Cx. vishnui", active="ddt", concentration="4%", district="Darjeeling", state="West Bengal",
+               year=2016, test_type="who_tube", paper="P1")
+    out = dedupe_tests(pd.DataFrame([{**row, "mortality": 12.5}, {**row, "mortality": 20.6}]))
+    assert len(out) == 2 and set(out.conflicts) == {""} and set(out.linked_reports) == {"P1"}
+
+
+def test_a_link_needs_a_stated_district_and_year():
+    row = dict(species="Aedes aegypti", active="", concentration="", district="Chennai", state="Tamil Nadu",
+               year=None, test_type="mechanism_only", n_tested=50)
+    out = dedupe_tests(pd.DataFrame([{**row, "paper": "P1"}, {**row, "paper": "P2", "n_tested": 80}]))
+    assert len(out) == 2 and set(out.conflicts) == {""}
+    out = dedupe_tests(pd.DataFrame([{**row, "year": 2019, "district": "", "paper": "P1"},
+                                     {**row, "year": 2019, "district": "", "paper": "P2"}]))
+    assert len(out) == 2
+
+
+def test_linked_paper_keeps_all_its_rows_and_compares_values_as_sets():
+    row = dict(species="Cx. vishnui", active="ddt", concentration="4%", district="Darjeeling", state="West Bengal",
+               year=2016, test_type="who_tube", n_tested=80)
+    out = dedupe_tests(pd.DataFrame([{**row, "paper": "P1", "mortality": 12.5}, {**row, "paper": "P1", "mortality": 20.6},
+                                     {**row, "paper": "P2", "mortality": 20.6}, {**row, "paper": "P2", "mortality": 12.5}]))
+    assert len(out) == 2 and set(out.paper) == {"P1"} and set(out.linked_reports) == {"P1;P2"}
+    assert set(out.conflicts) == {""}
+
+
+def test_keys_ruled_separate_are_not_linked():
+    row = dict(species="Cx. vishnui", active="ddt", concentration="4%", district="Darjeeling", state="West Bengal",
+               year=2016, test_type="who_tube", n_tested=80)
+    tests = pd.DataFrame([{**row, "paper": "P1", "mortality": 12.5}, {**row, "paper": "P2", "mortality": 30.0}])
+    key = "|".join(record_key(row))
+    out = dedupe_tests(tests, separate={key})
+    assert len(out) == 2 and set(out.linked_reports) == {"P1", "P2"} and set(out.conflicts) == {""}
+
+
+def test_a_fuller_report_containing_the_other_is_no_conflict():
+    row = dict(species="An. culicifacies", active="alpha-cypermethrin", concentration="0.05%", district="Dhar",
+               state="Madhya Pradesh", year=2017, test_type="who_tube", n_tested=100)
+    out = dedupe_tests(pd.DataFrame([{**row, "paper": "P1", "mortality": 84.2}, {**row, "paper": "P1", "mortality": 82.9},
+                                     {**row, "paper": "P2", "mortality": 82.9}]))
+    assert set(out.conflicts) == {""} and sorted(out.mortality) == [82.9, 84.2]
+
+
+def test_pooled_row_overlapping_a_district_row_of_the_same_paper_is_dropped():
+    from vio.evidence import drop_pooled_overlaps
+    row = dict(paper="P1", species="An. culicifacies", active="alpha-cypermethrin", concentration="0.05%",
+               year="2017", test_type="who_tube")
+    tests = pd.DataFrame([{**row, "district": "Dhar", "mortality": 84.2},
+                          {**row, "district": "Panna;Dhar;Alirajpur", "mortality": 80.0},
+                          {**row, "active": "ddt", "district": "Panna;Dhar;Alirajpur", "mortality": 16.2},
+                          {**row, "paper": "P2", "district": "Panna;Dhar", "mortality": 70.0}])
+    out = drop_pooled_overlaps(tests)
+    assert sorted(out.mortality) == [16.2, 70.0, 84.2]

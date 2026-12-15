@@ -1,0 +1,25 @@
+key,field,pass1,pass2,decision,reason
+pmid:20539051|Anopheles culicifacies||ddt|4%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles culicifacies||ddt|4%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles culicifacies||malathion|5%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles culicifacies||malathion|5%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles culicifacies||deltamethrin|0.05%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles culicifacies||deltamethrin|0.05%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles culicifacies||cyfluthrin|0.15%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles culicifacies||cyfluthrin|0.15%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles fluviatilis||ddt|4%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles fluviatilis||ddt|4%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles fluviatilis||malathion|5%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles fluviatilis||malathion|5%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles fluviatilis||deltamethrin|0.05%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles fluviatilis||deltamethrin|0.05%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles fluviatilis||cyfluthrin|0.15%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles fluviatilis||cyfluthrin|0.15%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles annularis||ddt|4%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles annularis||ddt|4%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles annularis||malathion|5%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles annularis||malathion|5%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles annularis||deltamethrin|0.05%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles annularis||deltamethrin|0.05%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.
+pmid:20539051|Anopheles annularis||cyfluthrin|0.15%|gumla||who_tube#1,q_abbott,yes,unclear,yes,Methods: corrected % mortality determined using Abbott's formula.
+pmid:20539051|Anopheles annularis||cyfluthrin|0.15%|gumla||who_tube#1,q_source_stated,no,yes,yes,Methods: WHO standard test kits / WHO specified impregnated papers used.

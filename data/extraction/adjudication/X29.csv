@@ -1,0 +1,4 @@
+key,field,pass1,pass2,decision,reason
+pmid:28268096|Anopheles culicifacies||deltamethrin|0.05%|kondagaon||who_tube#2,author_status,possible,resistant,low resistance cluster,"Results text: authors call these ""low resistance"" clusters (>=84% mortality, mean 93.8%); they give no WHO category, so their own label is kept."
+pmid:26082160|Anopheles culicifacies s.l.||ddt|4%|malkangiri||who_tube#1,mortality,53.3,,53.3,"Table 3, Malkangiri DDT: 48 dead and 42 alive of 90 after 1 h exposure and 24 h holding (Methods), so 48/90 = 53.3% (derived)."
+pmid:26082160|Anopheles culicifacies s.l.||deltamethrin|0.05%|dantewada||who_tube#1,mortality,83,,83,"Table 3, Dantewada deltamethrin: 244 dead (218+16+10) and 50 alive (30+13+7) of 294, so 244/294 = 83.0% (derived)."

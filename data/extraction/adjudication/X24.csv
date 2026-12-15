@@ -1,0 +1,17 @@
+key,field,pass1,pass2,decision,reason
+pmid:25569164|Aedes aegypti||||south delhi;west delhi||mechanism_only#1,n_tested,203,,203,PCR-RFLP genotyping of F1534 and T1520 on 203 mosquitoes (Table 3); the pooled Table 1 row (n=1180) is written as a separate row.
+pmid:31906924|Phlebotomus argentipes||||sheikhpura||cone#1,author_status,below 80% (poor IRS effectiveness),poor IRS effectiveness,below 80% (poor IRS effectiveness),"Results: mortality on mud and brick surfaces was below the recommended 80% level; Table 3 cone bioassay (107/136, 37/60)."
+pmid:31906924|Phlebotomus argentipes||||sheikhpura||cone#2,author_status,below 80% (poor IRS effectiveness),poor IRS effectiveness,below 80% (poor IRS effectiveness),"Results: mortality on mud and brick surfaces was below the recommended 80% level; Table 3 cone bioassay (107/136, 37/60)."
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||cooch behar||larval_rr50#1,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||cooch behar||larval_rr50#2,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||darjeeling||larval_rr50#1,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||darjeeling||larval_rr50#2,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||jalpaiguri||larval_rr50#1,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||jalpaiguri||larval_rr50#2,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||temephos||cooch behar||larval_rr50#1,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||temephos||cooch behar||larval_rr50#2,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||temephos||darjeeling||larval_rr50#1,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||temephos||darjeeling||larval_rr50#2,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||temephos||jalpaiguri||larval_rr50#1,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:40555918|Culex quinquefasciatus||temephos||jalpaiguri||larval_rr50#2,diagnostic,,no,no,"LC50 and RR50 larval bioassay (Tables 3 and 4), not a single WHO diagnostic dose."
+pmid:31906924,agri_household_use,none,measured,none,Only programme IRS coverage and quality are assessed; no agricultural or household insecticide use is measured or tested for association with resistance.

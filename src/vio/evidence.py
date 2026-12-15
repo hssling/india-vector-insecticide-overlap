@@ -149,18 +149,67 @@ def record_key(test):
 CHECKED = ("mortality", "control", "n_tested", "rr50")
 
 
-def dedupe_tests(tests):
-    """One row per record key: the most complete report is kept; the other papers are listed in linked_reports, all
-    States in states, and any field the linked reports give differently in conflicts."""
-    frame = tests.copy()
+def _stated(value):
+    return value is not None and str(value).strip() not in ("", "nan", "None")
+
+
+def _value(value):
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return str(value).strip()
+
+
+def dedupe_tests(tests, separate=frozenset()):
+    """Linked reports of one survey become one record. Only rows of different papers link, and only when district
+    and year are stated (rows of one paper that share a key are different sites or rounds; blank place or year proves
+    nothing). The most complete paper's rows are kept; the other papers are listed in linked_reports, all States in
+    states, and any CHECKED field in conflicts where neither paper's set of values contains the other's (a fuller report that
+    includes the other's values is no conflict; the paper with most rows is kept). Keys in `separate` were
+    ruled different tests on re-reading and are never linked."""
+    frame = tests.copy().reset_index(drop=True)
     frame["key"] = ["|".join(record_key(r)) for r in frame.to_dict("records")]
     frame["_filled"] = frame.notna().sum(axis=1)
+    linkable = [_stated(d) and _stated(y) and k not in separate
+                for d, y, k in zip(frame["district"], frame["year"], frame["key"])]
+    frame["_group"] = [k if ok else f"{k}#{i}" for i, (k, ok) in enumerate(zip(frame["key"], linkable))]
     out = []
-    for key, rows in frame.groupby("key", sort=False):
-        kept = rows.sort_values(["_filled", "paper"], ascending=[False, True]).iloc[0].to_dict()
-        kept["linked_reports"] = ";".join(sorted(set(rows["paper"].astype(str))))
-        states = {s.strip() for v in rows["state"].dropna().astype(str) for s in v.split(";") if s.strip()}
-        kept["states"] = ";".join(sorted(states))
-        kept["conflicts"] = ";".join(f for f in CHECKED if f in rows and rows[f].dropna().nunique() > 1)
-        out.append(kept)
-    return pd.DataFrame(out).drop(columns="_filled").reset_index(drop=True)
+    for _, rows in frame.groupby("_group", sort=False):
+        papers = sorted(set(rows["paper"].astype(str)))
+        if len(papers) == 1 or len(rows.groupby("paper")) == 1:
+            for r in rows.to_dict("records"):
+                states = {s.strip() for s in str(r.get("state") or "").split(";") if _stated(s)}
+                out.append({**r, "linked_reports": papers[0], "states": ";".join(sorted(states)), "conflicts": ""})
+            continue
+        completeness = rows.groupby("paper")["_filled"].mean()
+        size = rows.groupby("paper").size()
+        kept_paper = sorted(papers, key=lambda p: (-size[p], -completeness[p], p))[0]
+        states = {s.strip() for v in rows["state"].dropna().astype(str) for s in v.split(";") if _stated(s)}
+        conflicts = []
+        for f in CHECKED:
+            if f not in rows:
+                continue
+            sets = {frozenset(_value(v) for v in g[f] if _stated(v)) for _, g in rows.groupby("paper")}
+            sets.discard(frozenset())
+            if any(not (a <= b or b <= a) for a in sets for b in sets):
+                conflicts.append(f)
+        for r in rows[rows["paper"].astype(str) == kept_paper].to_dict("records"):
+            out.append({**r, "linked_reports": ";".join(papers), "states": ";".join(sorted(states)),
+                        "conflicts": ";".join(conflicts)})
+    return pd.DataFrame(out).drop(columns=["_filled", "_group"]).reset_index(drop=True)
+
+
+def drop_pooled_overlaps(tests):
+    """A pooled multi-district row is dropped where the same paper also gives a single-district row of the same
+    species, active, concentration, year and method for one of its districts, so no test is counted twice; a pooled
+    row with no such district row stays (one record listing all its places)."""
+    t = tests.reset_index(drop=True)
+    dists = [{_norm(d) for d in str(v).split(";") if _stated(d)} for v in t["district"]]
+    same = ["paper", "species", "active", "concentration", "year", "test_type"]
+    sig = [tuple(_norm(r[c]) for c in same) for r in t[same].to_dict("records")]
+    single = {}
+    for s, d in zip(sig, dists):
+        if len(d) == 1:
+            single.setdefault(s, set()).update(d)
+    keep = [len(d) <= 1 or not (d & single.get(s, set())) for s, d in zip(sig, dists)]
+    return t[keep].reset_index(drop=True)

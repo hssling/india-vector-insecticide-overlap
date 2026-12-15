@@ -1,0 +1,8 @@
+key,field,pass1,pass2,decision,reason
+pmid:39949897|Anopheles culicifacies||bendiocarb|0.1%|kheda;vadodara;panchmahal||who_tube#1,year,2016,2016;2017,2016,"Methods 2.5: tests July 2016 and October 2017, one pooled value; year is the start year, range in notes."
+pmid:39949897|Anopheles culicifacies||bendiocarb|0.1%|kheda;vadodara;panchmahal||who_tube#1,diagnostic,yes,,yes,"Methods 2.5: bendiocarb 0.1% by standard WHO method, the WHO discriminating concentration."
+pmid:39949897|Anopheles culicifacies||deltamethrin|0.05%|kheda;vadodara;panchmahal||who_tube#1,year,2016,2016;2017,2016,"Methods 2.5: tests July 2016 and October 2017, one pooled value; start year used."
+pmid:39949897|Anopheles culicifacies||deltamethrin|0.05%|kheda;vadodara;panchmahal||who_tube#1,diagnostic,yes,,yes,"Methods 2.5: deltamethrin 0.05% by standard WHO method, the WHO discriminating concentration."
+pmid:39949897|Anopheles culicifacies||deltamethrin|0.05%|kheda;vadodara;panchmahal||who_tube#1,mortality,,68.3;75,68.3,"Results: wild-caught and colony strains pooled as 68.3%-75%, cannot be split; one numeric value required, lower bound entered (both below 90%)."
+pmid:39949897|Anopheles culicifacies||bendiocarb|0.1%|kheda;vadodara;panchmahal||who_tube#1,agreed:holding_h,24,,none,Methods 2.5 gives no exposure or holding time; pass1 value 24 not in the text.
+pmid:39949897|Anopheles culicifacies||deltamethrin|0.05%|kheda;vadodara;panchmahal||who_tube#1,agreed:holding_h,24,,none,Methods 2.5 gives no exposure or holding time; pass1 value 24 not in the text.

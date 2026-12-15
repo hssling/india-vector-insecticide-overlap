@@ -1,0 +1,6 @@
+key,field,pass1,pass2,decision,reason
+pmid:39639391,agri_household_use,none,association_tested,none,No agricultural or household use of insecticide is mentioned; IRS villages are compared only as programme exposure categories.
+pmid:22561626|Anopheles culicifacies||ddt|1g/m2|sundargarh||cone#1,diagnostic,,no,no,"Cone bioassay on the operational IRS dose (1 g/m2), not a WHO discriminating concentration."
+pmid:22561626|Anopheles culicifacies||ddt|1g/m2|sundargarh||cone#1,author_status,failed,resistant,failed,"Results: ""DDT failed to achieve effective mortality"" (12-18% mortality); the resistant verdict belongs to the tube test."
+pmid:22561626|Anopheles culicifacies||alpha-cypermethrin|25mg/m2|sundargarh||cone#1,diagnostic,,no,no,"Same reasoning: IRS application rate in a cone assay, not a discriminating concentration."
+pmid:22561626,agri_household_use,none,mentioned,none,No agricultural or household insecticide use is mentioned (householders only asked not to disturb sprayed walls).

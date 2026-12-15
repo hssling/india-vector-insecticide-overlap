@@ -16,7 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from vio.evidence import dedupe_tests, life_stage
+from vio.evidence import dedupe_tests, drop_pooled_overlaps, life_stage
 from vio.extraction import COLUMNS, apply_eligibility, check_adjudicated, combine, row_log, with_status
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,8 +37,10 @@ def main():
     check_adjudicated(disagreements, log)
     papers, tests = combine(_read(EX / "agreed_papers.csv"), _read(EX / "agreed_tests.csv"), adjudicated)
     papers, tests = apply_eligibility(papers, tests)
-    tests = dedupe_tests(with_status(tests))
     conflicts = _read(EX / "conflicts.csv", ["key", "field", "value", "reason"])
+    separate = set(conflicts[(conflicts.field == "link") & (conflicts.value == "separate")].key)
+    conflicts = conflicts[conflicts.field != "link"]
+    tests = dedupe_tests(with_status(drop_pooled_overlaps(tests)), separate=separate)
     pending = tests[tests.conflicts != ""]
     settled = set(zip(conflicts.key, conflicts.field))
     open_ = [(k, f) for k, fs in zip(pending.key, pending.conflicts) for f in fs.split(";") if (k, f) not in settled]

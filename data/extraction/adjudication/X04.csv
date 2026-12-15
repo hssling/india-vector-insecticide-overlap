@@ -1,0 +1,5 @@
+key,field,pass1,pass2,decision,reason
+doi:10.1101/740829|Aedes aegypti||ddt|4%|bengaluru||who_tube#1,diagnostic,yes,no,no,Methods: authors used the malaria-vector 4% DDT paper because no WHO Aedes discriminating dose existed at the time of the assay.
+doi:10.1101/740829|Aedes aegypti||||bengaluru||mechanism_only#1,n_tested,572,,572,Results: genotyping carried out on 572 field-collected F0 mosquitoes (Table 4); 242 F1 genotyped separately.
+doi:10.1101/740829,agri_household_use,none,mentioned,mentioned,Introduction/Discussion mention pyrethroid use in agriculture and household repellents; no association tested.
+pmid:33267870,agri_household_use,none,mentioned,mentioned,"Methods describe programme IRS, LLIN and personal protection; no association with resistance tested."

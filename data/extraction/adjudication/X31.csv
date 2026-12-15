@@ -1,0 +1,16 @@
+key,field,pass1,pass2,decision,reason
+pmid:30199543|Aedes aegypti||malathion|5%|alipurduar||who_tube#1,n_tested,,30,30,Methods: thirty adults/larvae exposed per assay (triplicate)
+pmid:30199543|Aedes aegypti||temephos|0.0125mg/l|north dinajpur||larval_diagnostic#1,n_tested,,30,30,Methods: thirty adults/larvae exposed per assay (triplicate)
+pmid:30199543|Aedes aegypti||temephos||alipurduar||larval_rr50#1,author_status,susceptible,,susceptible,Table 2 / text: all populations susceptible to temephos except NDP (moderate resistance; 92.5% and 79.8%); RR50 itself has no verdict
+pmid:30199543|Aedes aegypti||temephos||coochbehar||larval_rr50#1,author_status,susceptible,,susceptible,Table 2 / text: all populations susceptible to temephos except NDP (moderate resistance; 92.5% and 79.8%); RR50 itself has no verdict
+pmid:30199543|Aedes aegypti||temephos||darjeeling||larval_rr50#1,author_status,susceptible,,susceptible,Table 2 / text: all populations susceptible to temephos except NDP (moderate resistance; 92.5% and 79.8%); RR50 itself has no verdict
+pmid:30199543|Aedes aegypti||temephos||jalpaiguri||larval_rr50#1,author_status,susceptible,,susceptible,Table 2 / text: all populations susceptible to temephos except NDP (moderate resistance; 92.5% and 79.8%); RR50 itself has no verdict
+pmid:30199543|Aedes aegypti||temephos||north dinajpur||larval_rr50#1,author_status,resistant,,moderate resistance,Table 2 / text: all populations susceptible to temephos except NDP (moderate resistance; 92.5% and 79.8%); RR50 itself has no verdict
+pmid:38885497|Anopheles baimaii||malathion|5%|west garo hills;south garo hills;south tripura||who_tube#1,n_tested,,100,100,"Methods, susceptibility tests: for each test, 100 mosquitoes exposed in 4 or 5 replicates"
+pmid:38885497|Anopheles culicifacies||alpha-cypermethrin|0.25%|gadchiroli||who_tube#1,n_tested,,100,100,"Methods, susceptibility tests: for each test, 100 mosquitoes exposed in 4 or 5 replicates"
+pmid:38885497|Anopheles culicifacies||alpha-cypermethrin|0.25%|kalaburagi||who_tube#1,n_tested,,100,100,"Methods, susceptibility tests: for each test, 100 mosquitoes exposed in 4 or 5 replicates"
+pmid:38885497|Anopheles culicifacies||cyfluthrin|0.15%|angul||who_tube#1,n_tested,,100,100,"Methods, susceptibility tests: for each test, 100 mosquitoes exposed in 4 or 5 replicates"
+pmid:38885497|Anopheles culicifacies||cyfluthrin|0.15%|gadchiroli||who_tube#1,n_tested,,100,100,"Methods, susceptibility tests: for each test, 100 mosquitoes exposed in 4 or 5 replicates"
+pmid:38885497|Anopheles culicifacies||cyfluthrin|0.15%|kalahandi||who_tube#1,n_tested,,100,100,"Methods, susceptibility tests: for each test, 100 mosquitoes exposed in 4 or 5 replicates"
+pmid:38885497|Anopheles culicifacies||deltamethrin|0.05%|kalahandi||who_tube#1,n_tested,,100,100,"Methods, susceptibility tests: for each test, 100 mosquitoes exposed in 4 or 5 replicates"
+pmid:38885497|Anopheles culicifacies||malathion|5%|angul||who_tube#1,n_tested,,100,100,"Methods, susceptibility tests: for each test, 100 mosquitoes exposed in 4 or 5 replicates"

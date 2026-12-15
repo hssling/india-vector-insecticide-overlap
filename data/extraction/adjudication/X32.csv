@@ -1,0 +1,5 @@
+key,field,pass1,pass2,decision,reason
+pmid:31937301,agri_household_use,none,mentioned,none,Methods/Results discuss only IRS and LLINs of the vector-control programme; no agricultural or household insecticide use is mentioned.
+pmid:31937301,agreed:diagnostic,,no,,Cone bioassay on IRS surfaces at 20 mg/sq m is not a WHO discriminating-concentration test; left empty as unclear.
+pmid:31937301,agreed:concentration,20mg/m2,20mg/sqm,20mg/sqm,Paper prints 20 mg/sq m (methods); one spelling kept for all cone rows.
+pmid:31937301,agreed:control,<5,,,"Paper says control mortality <5% in all cone bioassays, not a number; moved to notes."

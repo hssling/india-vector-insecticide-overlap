@@ -1,0 +1,18 @@
+key,field,pass1,pass2,decision,reason
+doi:10.21203/rs.3.rs-7201858/v1,eligibility,include,exclude,exclude,"Methods: larvae selected over F0-F3 with deltamethrin in the laboratory, no cross-resistance test; CDC bottle mortality only in figures, dose 0.02% of standard (laboratory_strain)"
+doi:10.21203/rs.3.rs-7201858/v1,field_population,yes,no,no,"Experiment is a multigenerational laboratory selection, not a field-population susceptibility test"
+pmid:22682024,agri_household_use,none,mentioned,none,Paper mentions only subsistence paddy farming and public-health IRS; no agricultural pesticide use described
+pmid:25886449|St. albopicta||deltamethrin|0.05%|hawajan||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. albopicta||malathion|5%|hawajan||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. albopicta||deltamethrin|0.05%|sotia||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. albopicta||malathion|5%|sotia||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. albopicta||deltamethrin|0.05%|kathulbari||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. albopicta||malathion|5%|kathulbari||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. aegypti||deltamethrin|0.05%|gohpur||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. aegypti||malathion|5%|gohpur||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. aegypti||deltamethrin|0.05%|kusumtola||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. aegypti||malathion|5%|kusumtola||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. aegypti||deltamethrin|0.05%|serajuli||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:25886449|St. aegypti||malathion|5%|serajuli||who_tube#1,diagnostic,,yes,(empty),"Methods: deltamethrin and malathion doses taken from previous studies, not stated as the WHO dose; unclear"
+pmid:22682024|An. culicifacies||alpha-cypermethrin|200mg/m2net(interceptor)|kanker||cone#1-5,row,present,,dropped,"Table 3 and Methods: cones used laboratory-reared susceptible An. culicifacies on washed nets, not a field population; not a resistance test"
+pmid:25886449|species and temephos concentration naming,row,St. aegypti (Ae. aegypti) / St. albopicta (Ae. albopictus),St. aegypti / St. albopicta,St. aegypti / St. albopicta,"Names as printed; temephos concentration 0.001-0.05mg/L (Methods: 0.001, 0.005, 0.01, 0.05 ppm); same 25 rows from both readers"

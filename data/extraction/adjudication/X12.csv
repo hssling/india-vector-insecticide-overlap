@@ -1,0 +1,6 @@
+key,field,pass1,pass2,decision,reason
+pmid:32365060|Phlebotomus argentipes||ddt|4%|vaishali||who_tube#1,mortality,47.7,48,47.7,Results text: average 47.7% in first round 2015 (48% is the 2015-16 overall; second round 48.3% kept as its own row).
+pmid:15669385|Anopheles culicifacies||deltamethrin|0.025%|ghaziabad||who_tube#1,year,,1989,none,Methods and Results give no year for the susceptibility tests (1989 is only the start of the follow-up study).
+pmid:15669385|Anopheles culicifacies||deltamethrin|0.025%|ghaziabad||who_tube#1,diagnostic,yes,,yes,"Methods: tested with deltamethrin 0.025% by WHO standard procedures, the WHO dose of that period."
+pmid:15669385|Culex quinquefasciatus||deltamethrin|0.025%|ghaziabad||who_tube#1,year,,1989,none,Methods and Results give no year for the susceptibility tests (1989 is only the start of the follow-up study).
+pmid:15669385|Culex quinquefasciatus||deltamethrin|0.025%|ghaziabad||who_tube#1,diagnostic,yes,,yes,"Methods: tested with deltamethrin 0.025% by WHO standard procedures, the WHO dose of that period."

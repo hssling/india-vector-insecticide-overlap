@@ -1,0 +1,7 @@
+key,field,pass1,pass2,decision,reason
+pmid:7997809|Culex quinquefasciatus (field)||malathion||||who_tube#1,author_status,resistant,potential resistance,potential to develop resistance,"Results: 52.5% mortality; authors write the species 'has a potentiality to develop resistance', not that it is resistant."
+pmid:7997809|Culex quinquefasciatus (field)||malathion||||who_tube#1,q_standard,unclear,yes,unclear,Methods say WHO procedures were followed but exposure and holding times are not stated.
+pmid:24981885|Aedes albopictus||temephos||military station area||larval_rr50#1,concentration,,0.0035mg/l,none,"0.0035 ppm is the wild LC50 (Table 1), not a tested dose; tested range 0.001-0.05 ppm; LC50 kept in notes."
+pmid:24981885|Aedes albopictus||temephos||military station area||larval_rr50#1,species,Aedes albopictus,St. albopicta,Ae. albopictus,Title and text print St. albopicta (Stegomyia albopicta = Aedes albopictus); written Ae. albopictus so it matches the in-scope vector list.
+pmid:24521646|Ma. indiana||ddt|4%|sibsagar||who_tube#1,row,,present,not extracted,Mansonia is not an eligible vector genus; rows for Ma. indiana and Ma. uniformis dropped.
+doi:10.21203/rs.3.rs-148764/v1|Anopheles culicifacies||deltamethrin|0.05%|kondagaon||who_tube#1,district,Kondagaon,Keshkal,Kondagaon,"Discussion names Kondagaon as the study district; Keshkal is the block (sub-district), kept in notes."
