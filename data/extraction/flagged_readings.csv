@@ -12,3 +12,4 @@ pmid:15669385,X12,"Table 1 illegible: six WHO tube rows carry no mortality and n
 pmid:21870971,X27,"Per-site mortality tables absent from the text; larval rows set to Gujarat;Rajasthan;Punjab because the paper says 'all locations'."
 pmid:41163207,X19,"State, district and year left empty: the text does not say where the resistant An. culicifacies were collected."
 pmid:20539051,X21,"Gumla tests kept; a laboratory-strain synergist row of pmid:39737340 dropped as a reference strain only."
+pmid:39639391,X30,"CDC bottle tests of alpha-cypermethrin on Phlebotomus argentipes, Muzaffarpur, Bihar (20 tests: 1 resistant, 15 possible, 4 susceptible). The paper (2024) gives the IRS years of its villages (2017-2022) but no collection year, so under the frozen rule the tests sit outside the 2016-2026 window of Table 3, whose kala-azar alpha-cypermethrin row shows 0 resistant tests. Please confirm the paper states no collection year; if it does, the row gains these tests."
