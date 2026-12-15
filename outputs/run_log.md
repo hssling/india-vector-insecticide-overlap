@@ -54,3 +54,10 @@ Indian Journal of Malariology, Journal of Communicable Diseases and Journal of V
 - Linked reports (DEV-7): rows of one paper are never merged; a link needs a stated district and year; 15 value conflicts in four paper pairs were re-read (`conflicts.csv`): three pairs are different tests (`link,separate`); in the fourth (Dhar and Alirajpur, alpha-cypermethrin 2017) one paper reports a first test and the repeat, the other only the repeat, which is no conflict (the fuller report is kept).
 - Consistency sweep: the insectary-adapted lines of pmid:39260695 are laboratory colonies under the frozen field-population rule (4 rows marked `no`); pooled multi-district rows that repeat a district row of the same paper are dropped (`drop_pooled_overlaps`).
 - Result: 93 papers included, 42 excluded, 297 not obtained; 1,403 test records (587 resistant, 172 possible, 313 susceptible, 331 without a status: supporting or no usable figure).
+
+## Evidence map (16 December 2026)
+
+- `_canon` had read the coded answer "none" as a blank; fixed (test `test_coded_none_is_a_value_not_a_blank`), comparison rerun: no value disagreement changed, 107 agreed papers keep "none" for question 4.
+- Test actives normalised (`data/test_active_aliases.csv`: strain names of Bti and B. sphaericus, deltamethrin with PBO); three vector-control actives outside the register classed in `data/irac_vector_extra.csv` (bendiocarb 1A, fenthion 1B, dieldrin 2A with the reason).
+- Current States through `data/state_moves.csv` (Godda to Jharkhand; Khammam, Mahabubnagar, Warangal to Telangana).
+- Outputs: `tests.csv` (1,403 records), `table2.csv` (199 cells), `resistance_by_active.csv`, `table1.csv` (22 actives on crops and in public-health or household use), `q4.csv` (included papers: none 72, mentioned 21, measured 0, association tested 0).

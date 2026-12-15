@@ -27,7 +27,7 @@ YES = ("yes", "y", "true", "1")
 
 def _canon(value):
     text = "" if pd.isna(value) else str(value).strip()
-    if text.lower() in ("nan", "none"):
+    if text.lower() == "nan" or value is None:
         return ""
     try:
         number = float(text)

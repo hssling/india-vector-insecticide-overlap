@@ -154,3 +154,8 @@ def test_one_sided_tests_are_logged_from_the_settled_rows():
     assert list(log.field) == ["row", "row"]
     assert list(log.decision) == ["keep", "drop"]
     assert log.reason.str.len().min() > 10
+
+
+def test_coded_none_is_a_value_not_a_blank():
+    from vio.extraction import _canon
+    assert _canon("none") == "none" and _canon("nan") == "" and _canon(None) == "" and _canon(float("nan")) == ""

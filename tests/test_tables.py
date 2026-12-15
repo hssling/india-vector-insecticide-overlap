@@ -39,3 +39,78 @@ def test_every_log_row_has_a_reason_or_is_counted():
 def test_heading_artefact_does_not_make_public_health_actives():
     ov = pd.read_csv(OUT / "overlap.csv").set_index("active")
     assert not ov.loc["triflumezopyrim", "public_health"] and not ov.loc["spinetoram", "public_health"]
+
+
+def tests_fx():
+    rows = [  # paper, vector_layer, species, active, irac_group, test_type, status, year, states
+        ("p1", "mosquito", "An. culicifacies", "deltamethrin", "3A", "who_tube", "resistant", "2012", "Odisha"),
+        ("p1", "mosquito", "An. culicifacies", "permethrin", "3A", "who_tube", "possible", "2012", "Odisha"),
+        ("p2", "mosquito", "An. culicifacies", "deltamethrin", "3A", "who_tube", "susceptible", "", "Jharkhand"),
+        ("p2", "mosquito", "An. culicifacies", "deltamethrin", "3A", "synergist", "", "2012", "Jharkhand"),
+        ("p3", "mosquito", "An. culicifacies", "ddt", "3B", "who_tube", "resistant", "1998", "Bihar;Jharkhand"),
+    ]
+    return pd.DataFrame(rows, columns=["paper", "vector_layer", "species", "active", "irac_group", "test_type",
+                                       "status", "year", "states"])
+
+
+def test_missing_year_is_not_stated():
+    assert tables.period("") == "not stated"
+    assert tables.period(float("nan")) == "not stated"
+    assert tables.period("2005") == "up to 2005"
+    assert tables.period(2006) == "2006-2010"
+    assert tables.period("2015") == "2011-2015"
+    assert tables.period(2020) == "2016-2020"
+    assert tables.period(2021) == "2021 onwards"
+
+
+def test_supporting_records_carry_no_status():
+    m = tables.evidence_map(tests_fx())
+    pyr = m[(m.irac_class == "3A") & (m.period == "2011-2015")].iloc[0]
+    assert (pyr.tests, pyr.resistant, pyr.possible, pyr.mechanisms) == (2, 1, 1, 1)
+    assert m.tests.sum() == 4 and m.mechanisms.sum() == 1
+
+
+def test_class_rows_sum_members():
+    m = tables.evidence_map(tests_fx())
+    by = tables.resistance_by_active(tests_fx())
+    members = by[by.active.isin(["deltamethrin", "permethrin"])]
+    cls = m[m.irac_class == "3A"]
+    for col in ("resistant", "possible", "susceptible"):
+        assert members[col].sum() == cls[col].sum()
+    ddt = m[m.irac_class == "3B"].iloc[0]
+    assert ddt.states == 2 and ddt.period == "up to 2005"
+
+
+def test_q4_counts_each_value():
+    papers = pd.DataFrame({"eligibility": ["include"] * 3 + ["exclude"],
+                           "agri_household_use": ["none", "mentioned", "mentioned", "measured"]})
+    q = tables.q4(papers)
+    assert dict(zip(q.agri_household_use, q.papers)) == {"none": 1, "mentioned": 2, "measured": 0,
+                                                          "association_tested": 0}
+
+
+def test_mechanism_types_from_tested_lists():
+    assert tables.mechanism_types("kdr L1014F; L1014S; P450s (CYP6P12); esterases") == {"kdr", "P450", "esterase"}
+    assert tables.mechanism_types("GSTs; ace-1; synergist") == {"GST", "ace-1", "synergist"}
+    assert tables.mechanism_types("") == set()
+
+
+def test_table1_rows_are_overlapping_actives_with_consumption_and_layers():
+    ov = pd.DataFrame([("malathion", "1B", "organophosphate", True, False, True, True),
+                       ("temephos", "1B", "organophosphate", True, False, False, False),
+                       ("transfluthrin", "3A", "pyrethroid", False, True, True, False)],
+                      columns=["active", "irac_group", "class_name", "public_health", "household", "crop",
+                               "food_crop"])
+    cons = pd.DataFrame([("malathion", "2024-25", 631.0, "reported"), ("malathion", "2023-24", 500.0, "reported"),
+                         ("transfluthrin", "2024-25", None, "not reported")],
+                        columns=["active", "year", "tonnes", "status"])
+    imp = pd.DataFrame([("malathion", "2024-25", 10.0, "reported")], columns=["active", "year", "tonnes", "status"])
+    res = pd.DataFrame([("malathion", "mosquito", 5, 1, 2, 8, 3), ("malathion", "sand fly", 1, 0, 0, 1, 1)],
+                       columns=["active", "layer", "resistant", "possible", "susceptible", "tests", "papers"])
+    t1 = tables.table1(ov, cons, imp, res)
+    assert list(t1.active) == ["malathion", "transfluthrin"]
+    m = t1.set_index("active")
+    assert m.at["malathion", "consumption_2024_25_t"] == 631.0 and m.at["malathion", "imports_2024_25_t"] == 10.0
+    assert m.at["transfluthrin", "consumption_status"] == "not reported"
+    assert m.at["malathion", "mosquito_rps"] == "5/1/2" and m.at["malathion", "sand_fly_rps"] == "1/0/0"
+    assert m.at["transfluthrin", "mosquito_rps"] == "0/0/0"

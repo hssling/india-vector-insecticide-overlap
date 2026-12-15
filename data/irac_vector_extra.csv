@@ -1,0 +1,4 @@
+active,irac_group,class_name,source
+bendiocarb,1A,carbamate,IRAC v11.5 p.8
+fenthion,1B,organophosphate,IRAC v11.5 p.8
+dieldrin,2A,cyclodiene organochlorine,override: withdrawn cyclodiene not listed in IRAC v11.5; classed with the cyclodienes of group 2A (p.8)
