@@ -27,6 +27,9 @@ def test_plan_discloses_what_had_been_seen():
         assert value in SEEN, value
 
 
-def test_deviation_log_exists_and_is_empty():
+def test_deviation_log_rows_are_complete_and_numbered():
     log = (ROOT / "docs" / "DEVIATIONS.md").read_text(encoding="utf-8")
-    assert "| id | date | change |" in log and "DEV-1" not in log
+    assert "| id | date | change |" in log
+    rows = [r for r in log.splitlines() if r.startswith("| DEV-")]
+    assert [r.split("|")[1].strip() for r in rows] == [f"DEV-{i}" for i in range(1, len(rows) + 1)]
+    assert all(len(r.split("|")) == 7 and r.split("|")[4].strip()[:3] in ("yes", "no ") for r in rows)

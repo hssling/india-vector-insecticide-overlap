@@ -1,0 +1,152 @@
+active,public_health,household,crop,food_crop
+abamectin,False,False,True,True
+acephate,False,False,True,True
+acequinocyl,False,False,True,False
+acetamiprid,False,True,True,True
+acynonapyr,False,False,True,True
+afidopyropen,False,False,True,True
+allethrin,False,True,False,False
+alpha-cypermethrin,True,True,True,True
+aluminium phosphide,False,False,True,True
+azadirachtin,True,False,True,True
+azoxystrobin,False,False,True,True
+bacillus firmus,False,False,True,True
+bacillus sphaericus,True,False,False,False
+bacillus thuringiensis var. galleriae,False,False,True,True
+bacillus thuringiensis var. israelensis,True,False,False,False
+bacillus thuringiensis var. kurstaki,False,False,True,True
+beauveria bassiana,False,False,True,True
+benfuracarb,False,False,True,True
+benzpyrimoxan,False,False,True,True
+beta-cyfluthrin,False,True,True,True
+bifenazate,False,False,True,True
+bifenthrin,True,True,True,True
+bioallethrin,False,True,False,False
+bistrifluron,False,True,False,False
+broflanilide,False,False,True,True
+buprofezin,False,False,True,True
+carbendazim,False,False,True,True
+carbofuran,False,False,True,True
+carbon tetrachloride,False,False,True,True
+carbosulfan,False,False,True,True
+carboxin,False,False,True,True
+cartap hydrochloride,False,False,True,True
+chlorantraniliprole,False,False,True,True
+chlorfenapyr,False,False,True,True
+chlorfluazuron,False,False,True,True
+chlorpyrifos,False,True,True,True
+chlorpyrifos-methyl,True,True,False,False
+chromafenozide,False,False,True,True
+clothianidin,False,True,True,True
+cyantraniliprole,False,False,True,True
+cyclaniliprole,False,False,True,True
+cyclobutrifluram,False,False,True,True
+cyenopyrafen,False,False,True,True
+cyflumetofen,False,False,True,True
+cyfluthrin,True,True,False,False
+cypermethrin,False,True,True,True
+cyphenothrin,False,True,False,False
+d-allethrin,False,True,False,False
+dazomet,False,False,True,True
+ddt,True,False,False,False
+deltamethrin,True,True,True,True
+diafenthiuron,False,False,True,True
+diflovidazin,False,False,True,True
+diflubenzuron,True,True,True,True
+dimethoate,False,False,True,True
+dimpropyridaz,False,False,True,True
+dinotefuran,False,True,True,True
+emamectin benzoate,False,True,True,True
+ethion,False,False,True,True
+ethiprole,False,False,True,True
+ethylene dichloride,False,False,True,True
+etofenprox,False,False,True,True
+etoxazole,False,False,True,True
+fenazaquin,False,False,True,True
+fenitrothion,True,True,False,False
+fenmezoditiaz,False,False,True,True
+fenobucarb,False,False,True,True
+fenpropathrin,False,False,True,True
+fenpyroximate,False,False,True,True
+fenvalerate,False,False,True,True
+fipronil,False,True,True,True
+flometoquin,False,False,True,True
+flonicamid,False,False,True,True
+flubendiamide,False,False,True,True
+fluensulfone,False,False,True,True
+flufenoxuron,False,False,True,False
+fluopyram,False,False,True,True
+flupyradifurone,False,False,True,True
+flupyrimin,False,False,True,True
+fluvalinate,False,False,True,True
+fluxametamide,False,False,True,True
+gossyplure,False,False,True,True
+helicoverpa armigera nucleopolyhedrovirus,False,False,True,True
+hexaconazole,False,False,True,True
+hexythiazox,False,False,True,True
+imidacloprid,False,True,True,True
+imiprothrin,False,True,False,False
+indoxacarb,False,False,True,True
+isaria fumosorosea,False,False,True,True
+isocycloseram,False,False,True,True
+isoprothiolane,False,False,True,True
+kresoxim-methyl,False,False,True,True
+lambda-cyhalothrin,True,True,True,True
+lecanicillium lecanii,False,False,True,True
+lufenuron,False,False,True,True
+malathion,True,True,True,True
+metaflumizone,False,False,True,True
+metaldehyde,False,False,True,True
+metarhizium anisopliae,False,False,True,True
+methoxyfenozide,False,False,True,True
+methyl bromide,False,False,True,True
+metofluthrin,False,True,False,False
+milbemectin,False,False,True,True
+monocrotophos,False,False,True,True
+nitenpyram,False,False,True,True
+novaluron,True,True,True,True
+oxydemeton-methyl,False,False,True,True
+paecilomyces lilacinus,False,False,True,True
+permethrin,False,True,True,True
+phenthoate,False,False,True,True
+phosalone,False,False,True,True
+phosmet,False,False,True,True
+pirimiphos-methyl,True,True,False,False
+prallethrin,False,True,False,False
+profenofos,False,False,True,True
+propargite,False,False,True,True
+propetamphos,False,True,False,False
+propoxur,False,True,False,False
+pseudomonas fluorescens,False,False,True,True
+pymetrozine,False,False,True,True
+pyraclostrobin,False,False,True,True
+pyrethrins,False,True,False,False
+pyridaben,False,False,True,True
+pyridalyl,False,False,True,True
+pyrifluquinazon,False,False,True,True
+pyriproxyfen,True,False,True,True
+quinalphos,False,False,True,True
+renofluthrin,False,True,False,False
+s-bioallethrin,False,True,False,False
+spinetoram,False,False,True,True
+spinosad,True,False,True,True
+spiromesifen,False,False,True,True
+spiropidion,False,False,True,True
+spirotetramat,False,False,True,True
+spodoptera litura nucleopolyhedrovirus,False,False,True,False
+sulfoxaflor,True,False,True,True
+tebuconazole,False,False,True,True
+tebufenpyrad,False,False,True,True
+temephos,True,False,False,False
+tetraniliprole,False,False,True,True
+thiacloprid,False,False,True,True
+thiamethoxam,False,True,True,True
+thiocyclam hydrogen oxalate,False,False,True,True
+thiodicarb,False,False,True,True
+thiram,False,False,True,True
+tolfenpyrad,False,False,True,True
+transfluthrin,False,True,False,False
+trichoderma harzianum,False,False,True,True
+trichoderma viride,False,False,True,True
+triflumezopyrim,False,False,True,True
+verticillium chlamydosporium,False,False,True,True

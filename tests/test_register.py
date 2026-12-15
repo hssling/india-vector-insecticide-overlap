@@ -81,8 +81,11 @@ def test_public_health_list_sections():
     assert ph.formulation.str.contains("Temephos 50 % EC").any()
 
 
-CROPS = {"Rice": {"stratum": "field_crop", "food": True}, "Rose": {"stratum": "non_food", "food": False},
-         "Mosquitoes": {"stratum": "public health", "food": False}}
+CROPS = {"Rice": {"stratum": "field_crop", "key": "rice", "food": True},
+         "Rose": {"stratum": "non_food", "key": "rose", "food": False},
+         "Mosquitoes": {"stratum": "non_food", "key": "public health", "food": False},  # study 24 keeps it in crop_key
+         "Pre-construction (Building)": {"stratum": "non_food", "key": "building", "food": False},
+         "Pest": {"stratum": "non_food", "key": "unresolved", "food": False}}
 IR = {"deltamethrin": ("3A", "pyrethroid"), "buprofezin": ("16", "buprofezin"), "temephos": ("1B", "organophosphate"),
       "zinc phosphide": ("none", "rodenticide"), "piperonyl butoxide": ("none", "synergist")}
 
@@ -138,4 +141,23 @@ def test_formulation_types():
 def test_crop_map_reads_stratum_and_food():
     crops = load_crop_map(ROOT / "data" / "study24" / "crop_map.csv")
     assert crops["~rice"]["food"] is True or any(v["food"] for k, v in crops.items() if "rice" in k.lower())
-    assert all(set(v) == {"stratum", "food"} for v in crops.values())
+    assert all(set(v) == {"stratum", "key", "food"} for v in crops.values())
+
+
+def test_pest_place_and_heading_targets_are_not_counted():
+    claims = pd.DataFrame([
+        claim("a", "Agricultural Use", "Fipronil 2.92% EC", "Deltamethrin", "Pre-construction (Building)"),
+        claim("b", "PUBLIC HEALTH USE", "Buprofezin 10% WG", "Buprofezin", "Pest"),  # a table heading carried as a row
+        claim("c", "Agricultural Use", "Buprofezin 25% SC", "Buprofezin", "Rice")])
+    out = overlap(claims, pd.DataFrame(columns=["formulation", "active", "use", "page"]), A, IR, CROPS)
+    out = out.set_index("active")
+    assert "deltamethrin" not in out.index  # a building is a place, not a crop
+    assert (out.loc["buprofezin", "public_health"], out.loc["buprofezin", "crop"]) == (False, True)
+    log = register_log(claims, A, IR, CROPS)
+    assert set(zip(log.row_id, log.reason)) == {("a", "non_crop_target"), ("b", "heading_artefact")}
+
+
+def test_real_crop_map_carries_the_key():
+    crops = load_crop_map(ROOT / "data" / "study24" / "crop_map.csv")
+    assert crops["Adult Mosquito"]["key"] == "public health"
+

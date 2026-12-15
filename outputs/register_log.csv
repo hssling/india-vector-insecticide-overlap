@@ -1,0 +1,56 @@
+row_id,sector,item,product_raw,crop_raw,reason
+mup_insecticide-00032,crop,aluminium phosphide,"Aluminum Phosphide 56 % (3g Tablet, 10g Pouch)",Empty Godowns & Sheds,non_crop_target
+mup_insecticide-00033,crop,aluminium phosphide,"Aluminum Phosphide 56 % (3g Tablet, 10g Pouch)",Rodents Burrows,non_crop_target
+mup_insecticide-00041,crop,barium carbonate,Barium Carbonate 1% P,"Godowns, Residential Premises, Public halls",rodenticide
+mup_insecticide-00059,crop,brodifacoum,Brodifacoum 0.005 %w/w BB,Pest,rodenticide
+mup_insecticide-00060,crop,brodifacoum,Brodifacoum 0.005 %w/w BB,"Field rats/Bandicoot rats (Bandoicota bengalensis; B. indica) Indian house rat / Black, Indian house rat/black rat/roof rat (Rattus rattus; R. meltade),",rodenticide
+mup_insecticide-00079,crop,bromadiolone,Bromadiolone 00.25 % CB,Paddy (Rice),rodenticide
+mup_insecticide-00080,crop,bromadiolone,Bromadiolone 00.25 % CB,"Wheat , Gram",rodenticide
+mup_insecticide-00081,crop,bromadiolone,Bromadiolone 00.25 % CB,"Groundnut, Sugarcane",rodenticide
+mup_insecticide-00082,crop,bromadiolone,Bromadiolone 00.25 % CB,Coconut/ Bamboo,rodenticide
+mup_insecticide-00083,crop,bromadiolone,Bromadiolone 00.25 % CB,Residential premises,rodenticide
+mup_insecticide-00084,crop,bromadiolone,Bromadiolone 00.25 % CB,Poultry Farm,rodenticide
+mup_insecticide-00085,crop,bromadiolone,Bromadiolone 00.005 % RB,Paddy (Rice),rodenticide
+mup_insecticide-00086,crop,bromadiolone,Bromadiolone 00.005 % RB,Wheat,rodenticide
+mup_insecticide-00087,crop,bromadiolone,Bromadiolone 00.005 % RB,Gram,rodenticide
+mup_insecticide-00088,crop,bromadiolone,Bromadiolone 00.005 % RB,"Groundnut, Sugarcane",rodenticide
+mup_insecticide-00089,crop,bromadiolone,Bromadiolone 00.005 % RB,Coconut/ Bamboo,rodenticide
+mup_insecticide-00090,crop,bromadiolone,Bromadiolone 00.005 % RB,Residential premises,rodenticide
+mup_insecticide-00091,crop,bromadiolone,Bromadiolone 00.005 % RB,Poultry Farm,rodenticide
+mup_insecticide-00239,crop,coumatetralyl,Coumatetralyl 0.75 % w/w Gel,Indoor or outdoor,rodenticide
+mup_insecticide-00240,crop,coumatetralyl,Coumatetralyl 0.75 % w/w Gel,Indoor,rodenticide
+mup_insecticide-00241,crop,coumatetralyl,Coumatetralyl 0.0375 % Bait,Indoor or outdoor,rodenticide
+mup_insecticide-00242,crop,coumatetralyl,Coumatetralyl 0.0375 % Bait,Indoor,rodenticide
+mup_insecticide-00309,crop,deltamethrin,Deltamethrin 02.50 % WP,"Walls, ceilings floors of Godowns",non_crop_target
+mup_insecticide-00310,crop,deltamethrin,Deltamethrin 02.50 % WP,Public health,non_crop_target
+mup_insecticide-00323,crop,deltamethrin,Deltamethrin 25% WDG,"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus) Housefly (Musca domestica) Cockroaches (Periplanata americana, blatella germinica), Bed Bugs (Cimex hemipterus)",non_crop_target
+mup_insecticide-00324,crop,deltamethrin,Deltamethrin 25% WDG,"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus) Housefly (Musca domestica) Cockroaches (Periplanata americana, blatella germinica), Bed Bugs (Cimex hemipterus)",non_crop_target
+mup_insecticide-00325,crop,deltamethrin,Deltamethrin 25% WDG,"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus) Housefly (Musca domestica) Cockroaches (Periplanata americana, blatella germinica), Bed Bugs (Cimex hemipterus)",non_crop_target
+mup_insecticide-00449,crop,fipronil,Fipronil 02.92 % EC,Pre-construction (Building),non_crop_target
+mup_insecticide-00450,crop,fipronil,Fipronil 02.92 % EC,Post-construction (Building),non_crop_target
+mup_insecticide-00464,crop,flocoumafen,Flocoumafen 0.005% Block Bait (Strom),"For rodent control in field , storage and crops like rice, soybean and coconut)",rodenticide
+mup_insecticide-00909,crop,zinc phosphide,Zinc Phosphide 80 % Powder,For rodent control in field and residential premises (to be used under the supervision of trained personal),rodenticide
+mup_insecticide-01259,public_health,spinetoram,Triflumezopyrim 10% w/w + Spinetoram 12% w/w WG,Pest,heading_artefact
+mup_insecticide-01259,public_health,triflumezopyrim,Triflumezopyrim 10% w/w + Spinetoram 12% w/w WG,Pest,heading_artefact
+mup_insecticide-01268,public_health,piperonyl butoxide,Deltamethrin 00.15 % + Piperonyl 00.55 % EC,Adult mosquitoes,synergist
+mup_insecticide-01279,public_health,lambda-cyhalothrin,Lambda-cyhalothrin 10 % WP,Pest,heading_artefact
+mup_insecticide-01315,household,cyphenothrin,Cyphenothrin 5 % EC,Pest,heading_artefact
+mup_insecticide-01318,household,Thermal fogging Indoor,Thermal fogging Indoor,"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",not_an_active
+mup_insecticide-01319,household,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",not_an_active
+mup_insecticide-01360,household,imidacloprid,Imidacloprid 00.03 % w/w Gel,Species,heading_artefact
+mup_insecticide-01375,household,Indoor,Indoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",not_an_active
+mup_insecticide-01376,household,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",not_an_active
+mup_insecticide-01377,household,Outdoor,Outdoor,Houseflies (Musca domestica) Mosquito (Anopheles spp.),not_an_active
+mup_insecticide-01378,household,German Cockroaches,German Cockroaches (Blattella germanica),"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",not_an_active
+mup_insecticide-01379,household,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",not_an_active
+mup_insecticide-01421,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),To be ready to use household insecticide,rodenticide
+mup_insecticide-01422,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),To be ready to use household insecticide,rodenticide
+mup_insecticide-01423,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),1,rodenticide
+mup_insecticide-01424,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),2,rodenticide
+mup_insecticide-01425,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),3,rodenticide
+mup_insecticide-01426,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),4,rodenticide
+mup_insecticide-01427,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),5,rodenticide
+mup_insecticide-01428,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),6,rodenticide
+mup_insecticide-01429,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),7,rodenticide
+mup_insecticide-01430,household,zinc phosphide,Zinc Phosphide 01 % bait (Household Product),8,rodenticide
+mup_bio_insecticide-00182,public_health,bacillus thuringiensis var. israelensis,"Bacillus thuringiensis var. israelensis, Strain Designation- ABIL, Accession No. NAMICC-B01318 (CFU Count- 4.8 x 108) Serotyp H-14, 5% WP Potency 7000 ITU/mg",species,heading_artefact

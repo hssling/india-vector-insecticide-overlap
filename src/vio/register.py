@@ -9,7 +9,13 @@ ACTIVE_KINDS = ("active", "biological", "garbled")  # study 24 kinds; a garbled 
 SECTION_USE = [("PUBLIC HEALTH", "public_health"), ("HOUSE HOLD", "household"), ("HOUSEHOLD", "household"),
                ("RODENTICIDE", "rodenticide")]
 NOT_FOOD = {"non_food", "public health", "public health/household", "not_grown_in_india", ""}
-NON_CROP = {"public health", "public health/household"}  # a "crop" that is a pest or a place: not a crop claim
+# A crop-section "crop" that is a pest or a place is not a crop claim. Read from study 24's crop_key (where study 24
+# keeps "public health"), not its stratum (DEV-3).
+NON_CROP = {"public health", "public health/household", "building", "empty godowns", "rodent control site",
+            "mosquito breeding habitat"}
+# A table heading that study 24's parser carried as a row's target (e.g. PDF p. 88): not a claim in any sector (DEV-3).
+HEADINGS = {"pest", "name of pest", "name of insect/pest", "target pest", "purpose and target pest", "species",
+            "use / recommendation", "sr. no."}
 NOT_COUNTED = {"rodenticide": "rodenticide", "synergist": "synergist"}  # class_name -> exclusion reason
 FORMULATION = re.compile(r"\b(WP|WDG|WG|EC|EW|SC|CS|GR|SL|ULV|LV|AS|RTU|DP|VP|LLIN)\b")
 
@@ -66,7 +72,7 @@ def load_crop_map(path):
     with open(path, encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             stratum = r["stratum"].strip()
-            entry = {"stratum": stratum, "food": r["crop_key"].strip() not in ("", "unresolved")
+            entry = {"stratum": stratum, "key": r["crop_key"].strip(), "food": r["crop_key"].strip() not in ("", "unresolved")
                      and stratum not in NOT_FOOD}
             out[r["name_raw"]] = entry
             out.setdefault("~" + _key(r["name_raw"]), entry)
@@ -74,7 +80,7 @@ def load_crop_map(path):
 
 
 def _crop(crop_raw, crops):
-    return crops.get(crop_raw) or crops.get("~" + _key(crop_raw)) or {"stratum": "", "food": False}
+    return crops.get(crop_raw) or crops.get("~" + _key(crop_raw)) or {"stratum": "", "key": "", "food": False}
 
 
 def formulation_types(texts):
@@ -152,9 +158,12 @@ def _classified(claims, aliases, irac, crops):
         actives, dropped = actives_in(c["actives"], aliases)
         for token in dropped:
             yield c["row_id"], where, token, c, "not_an_active"
+        heading = " ".join(str(c["crop_raw"]).split()).lower() in HEADINGS
         for active in actives:
             reason = NOT_COUNTED.get(irac.get(active, ("", ""))[1], "")
-            if not reason and where == "crop" and _crop(c["crop_raw"], crops)["stratum"] in NON_CROP:
+            if not reason and heading:
+                reason = "heading_artefact"
+            elif not reason and where == "crop" and _crop(c["crop_raw"], crops).get("key", "") in NON_CROP:
                 reason = "non_crop_target"
             yield c["row_id"], where, active, c, reason
 

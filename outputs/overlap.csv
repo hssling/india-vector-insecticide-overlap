@@ -1,0 +1,152 @@
+active,irac_group,class_name,public_health,household,crop,ph_formulation_types,crop_products,crop_uses,n_crops,food_crop
+abamectin,6,avermectin/milbemycin,False,False,True,,7,13,8,True
+acephate,1B,organophosphate,False,False,True,,14,29,11,True
+acequinocyl,20B,,False,False,True,,1,1,1,False
+acetamiprid,4A,neonicotinoid,False,True,True,,12,22,11,True
+acynonapyr,33,,False,False,True,,1,1,1,True
+afidopyropen,9D,,False,False,True,,1,3,3,True
+allethrin,3A,pyrethroid,False,True,False,,0,0,0,False
+alpha-cypermethrin,3A,pyrethroid,True,True,True,WP; net,3,3,1,True
+aluminium phosphide,24A,,False,False,True,,4,9,9,True
+azadirachtin,UN,,True,False,True,EC,7,22,13,True
+azoxystrobin,none,fungicide,False,False,True,,2,3,3,True
+bacillus firmus,none,nematicide (bacterial),False,False,True,,1,1,1,True
+bacillus sphaericus,11B,Lysinibacillus sphaericus,True,False,False,other,0,0,0,False
+bacillus thuringiensis var. galleriae,11A,Bacillus thuringiensis,False,False,True,,1,6,6,True
+bacillus thuringiensis var. israelensis,11A,Bacillus thuringiensis,True,False,False,AS; WP,0,0,0,False
+bacillus thuringiensis var. kurstaki,11A,Bacillus thuringiensis,False,False,True,,11,28,16,True
+beauveria bassiana,UNF,,False,False,True,,18,19,8,True
+benfuracarb,1A,carbamate,False,False,True,,2,2,2,True
+benzpyrimoxan,UN,,False,False,True,,5,5,1,True
+beta-cyfluthrin,3A,pyrethroid,False,True,True,,2,10,9,True
+bifenazate,20D,,False,False,True,,2,3,2,True
+bifenthrin,3A,pyrethroid,True,True,True,WP,18,38,18,True
+bioallethrin,3A,pyrethroid,False,True,False,,0,0,0,False
+bistrifluron,15,benzoylurea,False,True,False,,0,0,0,False
+broflanilide,30,,False,False,True,,2,14,10,True
+buprofezin,16,buprofezin,False,False,True,,16,29,11,True
+carbendazim,none,fungicide,False,False,True,,1,1,1,True
+carbofuran,1A,carbamate,False,False,True,,1,25,25,True
+carbon tetrachloride,none,fumigant,False,False,True,,1,2,2,True
+carbosulfan,1A,carbamate,False,False,True,,3,7,5,True
+carboxin,none,fungicide,False,False,True,,1,1,1,True
+cartap hydrochloride,14,,False,False,True,,7,8,5,True
+chlorantraniliprole,28,,False,False,True,,34,86,27,True
+chlorfenapyr,12D,,False,False,True,,2,8,7,True
+chlorfluazuron,15,benzoylurea,False,False,True,,1,5,5,True
+chlorpyrifos,1B,organophosphate,False,True,True,,10,29,19,True
+chlorpyrifos-methyl,1B,organophosphate,True,True,False,EC,0,0,0,False
+chromafenozide,18,,False,False,True,,1,1,1,True
+clothianidin,4A,neonicotinoid,False,True,True,,9,18,14,True
+cyantraniliprole,28,,False,False,True,,8,30,18,True
+cyclaniliprole,28,,False,False,True,,2,5,5,True
+cyclobutrifluram,none,nematicide,False,False,True,,1,4,4,True
+cyenopyrafen,25A,,False,False,True,,1,4,4,True
+cyflumetofen,25A,,False,False,True,,1,1,1,True
+cyfluthrin,3A,pyrethroid,True,True,False,WP,0,0,0,False
+cypermethrin,3A,pyrethroid,False,True,True,,13,29,14,True
+cyphenothrin,3A,pyrethroid,False,True,False,,0,0,0,False
+d-allethrin,3A,pyrethroid,False,True,False,,0,0,0,False
+dazomet,8F,,False,False,True,,1,3,3,True
+ddt,3B,DDT/methoxychlor,True,False,False,WP,0,0,0,False
+deltamethrin,3A,pyrethroid,True,True,True,EC; EW; WP; net,9,28,16,True
+diafenthiuron,12A,,False,False,True,,14,34,11,True
+diflovidazin,10A,,False,False,True,,1,2,2,True
+diflubenzuron,15,benzoylurea,True,True,True,GR,1,1,1,True
+dimethoate,1B,organophosphate,False,False,True,,2,13,12,True
+dimpropyridaz,36,,False,False,True,,1,5,5,True
+dinotefuran,4A,neonicotinoid,False,True,True,,13,20,7,True
+emamectin benzoate,6,avermectin/milbemycin,False,True,True,,22,56,19,True
+ethion,1B,organophosphate,False,False,True,,3,9,7,True
+ethiprole,2B,phenylpyrazole,False,False,True,,2,2,2,True
+ethylene dichloride,none,fumigant,False,False,True,,1,2,2,True
+etofenprox,3A,pyrethroid,False,False,True,,1,1,1,True
+etoxazole,10B,,False,False,True,,2,5,3,True
+fenazaquin,21A,,False,False,True,,3,15,8,True
+fenitrothion,1B,organophosphate,True,True,False,WP,0,0,0,False
+fenmezoditiaz,4E,mesoionic,False,False,True,,1,1,1,True
+fenobucarb,1A,carbamate,False,False,True,,3,3,3,True
+fenpropathrin,3A,pyrethroid,False,False,True,,5,13,7,True
+fenpyroximate,21A,,False,False,True,,3,8,5,True
+fenvalerate,3A,pyrethroid,False,False,True,,4,7,4,True
+fipronil,2B,phenylpyrazole,False,True,True,,43,79,15,True
+flometoquin,34,,False,False,True,,1,2,2,True
+flonicamid,29,,False,False,True,,5,15,10,True
+flubendiamide,28,,False,False,True,,9,45,21,True
+fluensulfone,none,nematicide,False,False,True,,1,4,4,True
+flufenoxuron,15,benzoylurea,False,False,True,,1,1,1,False
+fluopyram,none,fungicide/nematicide,False,False,True,,1,2,2,True
+flupyradifurone,4D,butenolide,False,False,True,,1,2,2,True
+flupyrimin,4F,pyridylidene,False,False,True,,2,2,2,True
+fluvalinate,3A,pyrethroid,False,False,True,,1,1,1,True
+fluxametamide,30,,False,False,True,,4,12,6,True
+gossyplure,none,pheromone,False,False,True,,2,2,1,True
+helicoverpa armigera nucleopolyhedrovirus,31,baculovirus,False,False,True,,9,16,5,True
+hexaconazole,none,fungicide,False,False,True,,3,7,6,True
+hexythiazox,10A,,False,False,True,,5,14,7,True
+imidacloprid,4A,neonicotinoid,False,True,True,,17,78,28,True
+imiprothrin,3A,pyrethroid,False,True,False,,0,0,0,False
+indoxacarb,22A,,False,False,True,,7,30,13,True
+isaria fumosorosea,UNF,fungal agent,False,False,True,,1,1,1,True
+isocycloseram,30,,False,False,True,,2,9,9,True
+isoprothiolane,none,fungicide,False,False,True,,1,1,1,True
+kresoxim-methyl,none,fungicide,False,False,True,,1,2,2,True
+lambda-cyhalothrin,3A,pyrethroid,True,True,True,CS; WP,15,60,26,True
+lecanicillium lecanii,UNF,fungal agent,False,False,True,,6,7,7,True
+lufenuron,15,benzoylurea,False,False,True,,6,20,12,True
+malathion,1B,organophosphate,True,True,True,WP,2,3,2,True
+metaflumizone,22B,,False,False,True,,1,1,1,True
+metaldehyde,none,molluscicide,False,False,True,,1,1,1,True
+metarhizium anisopliae,UNF,fungal agent,False,False,True,,7,7,6,True
+methoxyfenozide,18,,False,False,True,,5,10,9,True
+methyl bromide,8A,,False,False,True,,1,3,3,True
+metofluthrin,3A,pyrethroid,False,True,False,,0,0,0,False
+milbemectin,6,avermectin/milbemycin,False,False,True,,1,2,2,True
+monocrotophos,1B,organophosphate,False,False,True,,1,1,1,True
+nitenpyram,4A,neonicotinoid,False,False,True,,3,4,2,True
+novaluron,15,benzoylurea,True,True,True,EC,8,31,15,True
+oxydemeton-methyl,1B,organophosphate,False,False,True,,1,18,18,True
+paecilomyces lilacinus,none,nematicide (fungal),False,False,True,,3,4,4,True
+permethrin,3A,pyrethroid,False,True,True,,2,2,2,True
+phenthoate,1B,organophosphate,False,False,True,,4,6,6,True
+phosalone,1B,organophosphate,False,False,True,,2,8,7,True
+phosmet,1B,organophosphate,False,False,True,,1,4,4,True
+pirimiphos-methyl,1B,organophosphate,True,True,False,EC,0,0,0,False
+prallethrin,3A,pyrethroid,False,True,False,,0,0,0,False
+profenofos,1B,organophosphate,False,False,True,,7,14,8,True
+propargite,12C,,False,False,True,,4,11,6,True
+propetamphos,1B,organophosphate,False,True,False,,0,0,0,False
+propoxur,1A,carbamate,False,True,False,,0,0,0,False
+pseudomonas fluorescens,none,biofungicide,False,False,True,,1,4,4,True
+pymetrozine,9B,,False,False,True,,14,15,4,True
+pyraclostrobin,none,fungicide,False,False,True,,3,4,4,True
+pyrethrins,3A,pyrethroid,False,True,False,,0,0,0,False
+pyridaben,21A,,False,False,True,,2,7,5,True
+pyridalyl,UN,,False,False,True,,1,4,4,True
+pyrifluquinazon,9B,,False,False,True,,2,2,1,True
+pyriproxyfen,7C,pyriproxyfen,True,False,True,GR,10,25,7,True
+quinalphos,1B,organophosphate,False,False,True,,6,40,26,True
+renofluthrin,3A,pyrethroid,False,True,False,,0,0,0,False
+s-bioallethrin,3A,pyrethroid,False,True,False,,0,0,0,False
+spinetoram,5,spinosyn,False,False,True,,5,19,16,True
+spinosad,5,spinosyn,True,False,True,EC; GR,2,6,6,True
+spiromesifen,23,,False,False,True,,2,8,7,True
+spiropidion,23,,False,False,True,,1,2,2,True
+spirotetramat,23,,False,False,True,,3,16,10,True
+spodoptera litura nucleopolyhedrovirus,31,baculovirus,False,False,True,,1,1,1,False
+sulfoxaflor,4C,sulfoximine,True,False,True,SC,2,3,3,True
+tebuconazole,none,fungicide,False,False,True,,3,3,2,True
+tebufenpyrad,21A,,False,False,True,,1,2,2,True
+temephos,1B,organophosphate,True,False,False,EC,0,0,0,False
+tetraniliprole,28,,False,False,True,,6,14,10,True
+thiacloprid,4A,neonicotinoid,False,False,True,,3,12,8,True
+thiamethoxam,4A,neonicotinoid,False,True,True,,25,75,32,True
+thiocyclam hydrogen oxalate,14,nereistoxin analogue,False,False,True,,2,2,2,True
+thiodicarb,1A,carbamate,False,False,True,,1,6,6,True
+thiram,none,fungicide,False,False,True,,2,2,2,True
+tolfenpyrad,21A,,False,False,True,,6,16,12,True
+transfluthrin,3A,pyrethroid,False,True,False,,0,0,0,False
+trichoderma harzianum,none,biofungicide,False,False,True,,2,14,10,True
+trichoderma viride,none,biofungicide,False,False,True,,1,4,4,True
+triflumezopyrim,4E,mesoionic,False,False,True,,6,7,3,True
+verticillium chlamydosporium,none,nematicide (fungal),False,False,True,,1,4,4,True

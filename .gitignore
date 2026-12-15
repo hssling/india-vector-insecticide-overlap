@@ -17,3 +17,6 @@ submission/
 __pycache__/
 .pytest_cache/
 .venv/
+
+# executor ledgers (superpowers)
+.superpowers/
