@@ -4,8 +4,8 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-from vio.register import (actives_in, load_aliases, load_crop_food, load_irac, overlap, parse_irac,
-                          parse_ph_list, sector)
+from vio.register import (actives_in, formulation_types, load_aliases, load_crop_map, load_irac, overlap,
+                          parse_irac, parse_ph_list, register_log, sector)
 
 ROOT = Path(__file__).resolve().parents[1]
 A = load_aliases(ROOT / "data" / "study24" / "pesticide_synonyms.csv", [ROOT / "data" / "ph_list_aliases.csv"])
@@ -81,22 +81,61 @@ def test_public_health_list_sections():
     assert ph.formulation.str.contains("Temephos 50 % EC").any()
 
 
+CROPS = {"Rice": {"stratum": "field_crop", "food": True}, "Rose": {"stratum": "non_food", "food": False},
+         "Mosquitoes": {"stratum": "public health", "food": False}}
+IR = {"deltamethrin": ("3A", "pyrethroid"), "buprofezin": ("16", "buprofezin"), "temephos": ("1B", "organophosphate"),
+      "zinc phosphide": ("none", "rodenticide"), "piperonyl butoxide": ("none", "synergist")}
+
+
+def claim(row_id, section, product, actives, crop):
+    return dict(row_id=row_id, pclass="insecticide", section=section, product_raw=product, actives=actives,
+                crop_raw=crop)
+
+
+def claims_fx():
+    return pd.DataFrame([
+        claim("1", "PUBLIC HEALTH USE", "Deltamethrin 2.5% WP", "Deltamethrin", "Mosquitoes"),
+        claim("2", "Agricultural Use", "Deltamethrin+Buprofezin", "Deltamethrin + Buprofezin", "Rice"),
+        claim("2b", "Agricultural Use", "Deltamethrin+Buprofezin", "Deltamethrin + Buprofezin", "Rice"),  # 2nd pest
+        claim("3", "Agricultural Use", "Deltamethrin 2.8% EC", "Deltamethrin", "Rose"),
+        claim("4", "HOUSEHOLD INSECTICIDES", "Temephos", "Temephos", "Mosquitoes"),
+        claim("5", "Agricultural Use", "Deltamethrin 25% WDG", "Deltamethrin", "Mosquitoes"),  # non-crop target
+        claim("6", "Agricultural Use", "Zinc Phosphide 80%", "Zinc Phosphide", "Rice"),
+        claim("7", "PUBLIC HEALTH USE", "Deltamethrin + Piperonyl EC", "Deltamethrin + Piperonyl", "Mosquitoes"),
+        claim("8", "HOUSEHOLD INSECTICIDES", "Spray", "Indoor", "Mosquitoes")])
+
+
 def test_overlap_counts_combination_once_per_active_and_flags_food():
-    claims = pd.DataFrame([
-        dict(row_id="1", pclass="insecticide", section="PUBLIC HEALTH USE", product_raw="Deltamethrin 2.5% WP",
-             actives="Deltamethrin", crop_raw="Mosquitoes"),
-        dict(row_id="2", pclass="insecticide", section="Agricultural Use", product_raw="Deltamethrin+Buprofezin",
-             actives="Deltamethrin + Buprofezin", crop_raw="Rice"),
-        dict(row_id="3", pclass="insecticide", section="Agricultural Use", product_raw="Deltamethrin 2.8% EC",
-             actives="Deltamethrin", crop_raw="Rose"),
-        dict(row_id="4", pclass="insecticide", section="HOUSEHOLD INSECTICIDES", product_raw="Temephos",
-             actives="Temephos", crop_raw="Mosquitoes")])
-    ph = pd.DataFrame([dict(formulation="Temephos 50 % EC", active="temephos", use="public_health", page=1)])
-    food = {"Rice": True, "Rose": False}
-    out = overlap(claims, ph, A, IRAC, food).set_index("active")
+    ph = pd.DataFrame([dict(formulation="Temephos 50 % EC", active="temephos", use="public_health", page=1),
+                       dict(formulation="Deltamethrin impregnated Bed Net 55 mg/m2", active="deltamethrin",
+                            use="public_health", page=1)])
+    out = overlap(claims_fx(), ph, A, IR, CROPS).set_index("active")
     d = out.loc["deltamethrin"]
-    assert (d.public_health, d.crop, d.household, d.crop_products, d.crop_uses, d.food_crop, d.irac_group) == (
-        True, True, False, 2, 2, True, "3A")
+    assert (d.public_health, d.crop, d.household, d.crop_products, d.crop_uses, d.n_crops, d.food_crop,
+            d.irac_group) == (True, True, False, 2, 2, 2, True, "3A")
+    assert d.ph_formulation_types == "EC; WP; net"
     t = out.loc["temephos"]
     assert (t.public_health, t.household, t.crop) == (True, True, False)
     assert out.loc["buprofezin", "public_health"] == False  # noqa: E712
+    assert "zinc phosphide" not in out.index and "piperonyl butoxide" not in out.index
+
+
+def test_register_log_lists_every_exclusion():
+    log = register_log(claims_fx(), A, IR, CROPS)
+    got = set(zip(log.row_id, log.item, log.reason))
+    assert ("5", "deltamethrin", "non_crop_target") in got
+    assert ("6", "zinc phosphide", "rodenticide") in got
+    assert ("7", "piperonyl butoxide", "synergist") in got
+    assert ("8", "Indoor", "not_an_active") in got
+
+
+def test_formulation_types():
+    assert formulation_types(["Deltamethrin 2.5% WP", "Alphacypermethrin 0.58 w/w LLIN",
+                              "Temephos 50 % EC", "Pyriproxyfen 00.50 % GR"]) == "EC; GR; WP; net"
+    assert formulation_types(["Allethrin 04 % Mat"]) == "other"
+
+
+def test_crop_map_reads_stratum_and_food():
+    crops = load_crop_map(ROOT / "data" / "study24" / "crop_map.csv")
+    assert crops["~rice"]["food"] is True or any(v["food"] for k, v in crops.items() if "rice" in k.lower())
+    assert all(set(v) == {"stratum", "food"} for v in crops.values())

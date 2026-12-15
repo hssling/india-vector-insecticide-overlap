@@ -10,6 +10,10 @@ TEST_TYPES = ADULT_TESTS + LARVAL_TESTS + ("cdc_bottle",) + SUPPORTING_TESTS
 VECTORS = re.compile(r"^(Anopheles\b|Aedes (aegypti|albopictus)\b|Culex\b|Phlebotomus argentipes\b)")
 GENUS = {"an.": "Anopheles", "ae.": "Aedes", "cx.": "Culex", "p.": "Phlebotomus", "ph.": "Phlebotomus"}
 STATUSES = ("susceptible", "possible", "resistant")
+AUTHOR_WORDS = [("resist", "resistant"), ("toleran", "possible"), ("incipient", "possible"), ("suspect", "possible"),
+                ("possibl", "possible"), ("verification", "possible"), ("susceptib", "susceptible")]
+YES = ("yes", "y", "true", "1")
+NO = ("no", "n", "false", "0")
 
 
 def abbott(test_pct, control_pct):
@@ -43,10 +47,27 @@ def _given(test, name):
     return value is not None and not (isinstance(value, float) and pd.isna(value))
 
 
+def _author(word):
+    """The authors' verdict in the study's three words; tolerant, incipient or suspected resistance is possible.
+    "resistant" is checked after the qualifiers, so "incipient resistance" is possible."""
+    text = str(word).strip().lower()
+    for stem, status in AUTHOR_WORDS[1:]:
+        if stem in text:
+            return status
+    return "resistant" if "resist" in text else None
+
+
+def _flag(value):
+    text = str(value).strip().lower()
+    return True if text in YES else False if text in NO else None
+
+
 def status_of(test):
-    """(status or None, how it was set): computed, author, cdc_as_reported, supporting, invalid_control, no_status."""
+    """(status or None, how it was set). How: computed (with ";no_control" when no control mortality was given and
+    ";dose_unverified" when the concentration is not confirmed as the WHO diagnostic one), author, cdc_as_reported,
+    supporting, intensity (a non-diagnostic dose), invalid_control or no_status. Mortality is a percentage, 0-100."""
     kind = test.get("test_type")
-    author = test.get("author_status") if _given(test, "author_status") else None
+    author = _author(test["author_status"]) if _given(test, "author_status") else None
     if kind in SUPPORTING_TESTS:
         return None, "supporting"
     if kind == "cdc_bottle":
@@ -54,26 +75,41 @@ def status_of(test):
     if kind == "larval_rr50" and _given(test, "rr50"):
         return status_larval("rr50", float(test["rr50"])), "computed"
     if kind in ADULT_TESTS + ("larval_diagnostic",) and _given(test, "mortality"):
-        corrected = abbott(float(test["mortality"]), test.get("control"))
+        mortality = float(test["mortality"])
+        if not 0 <= mortality <= 100 or test.get("proportion"):
+            raise ValueError(f"mortality must be a percentage from 0 to 100, not {test['mortality']!r}")
+        diagnostic = _flag(test.get("diagnostic"))
+        if diagnostic is False:
+            return None, "intensity"
+        corrected = abbott(mortality, test.get("control"))
         if corrected is None:
             return None, "invalid_control"
-        return status_adult(corrected), "computed"
+        how = "computed" + (";no_control" if not _given(test, "control") else "") + (
+            ";dose_unverified" if diagnostic is None else "")
+        return status_adult(round(corrected, 1)), how
     if author in STATUSES:
         return author, "author"
     return None, "no_status"
 
 
+def life_stage(test_type):
+    return "larva" if str(test_type).startswith("larval") else "adult"
+
+
 def species_unit(name):
-    """(species or complex, sibling or None): 'An. culicifacies species C' -> ('Anopheles culicifacies s.l.', 'C')."""
+    """(species or complex, sibling or None): 'An. culicifacies species C' -> ('Anopheles culicifacies s.l.', 'C');
+    'sensu lato', 'complex' and 's.l.' all give the complex."""
     words = name.strip().split()
     if words and words[0].lower() in GENUS:
         words[0] = GENUS[words[0].lower()]
     text = " ".join(words)
-    sibling = re.search(r"\b(?:sibling\s+)?species\s+([A-H])\b", text)
+    sibling = re.search(r"\b(?:sibling\s+)?species\s+([A-Z])\b", text, re.I)
     if sibling:
-        base = text[:sibling.start()].strip().removesuffix("s.l.").strip()
-        return base + " s.l.", sibling[1]
-    return text, None
+        text, letter = text[:sibling.start()], sibling[1].upper()
+    else:
+        letter = None
+    base, n = re.subn(r"\s*\b(?:sensu lato|complex|s\.\s?l\.?)\s*$", "", text.strip(), flags=re.I)
+    return (base.strip() + " s.l." if (n or letter) else base.strip()), letter
 
 
 def eligible(study):
@@ -85,6 +121,10 @@ def eligible(study):
         return False, "not_english"
     if study.get("review"):
         return False, "review"
+    if study.get("conference_abstract"):
+        return False, "conference_abstract"
+    if study.get("multi_country") and not study.get("india_separable"):
+        return False, "india_not_separable"
     if not VECTORS.match(species_unit(str(study.get("vector", "")))[0]):
         return False, "vector_out_of_scope"
     if not study.get("field_population") and not study.get("cross_resistance"):
@@ -94,16 +134,24 @@ def eligible(study):
     return True, "include"
 
 
+def _norm(text):
+    return " ".join(str(text).split()).lower()
+
+
 def record_key(test):
-    """One record = species (or complex) x active x diagnostic concentration x district x collection year x method."""
-    return (species_unit(str(test["species"]))[0], str(test["active"]).strip().lower(),
-            str(test["concentration"]).strip(), str(test["district"]).strip(), str(test["year"]).strip(),
-            str(test["test_type"]).strip())
+    """One record = species (or complex) x sibling x active x diagnostic concentration x district x collection year x
+    method; text is compared without case and extra spaces, concentrations without spaces."""
+    species, sibling = species_unit(str(test["species"]))
+    return (species, sibling or "", _norm(test["active"]), re.sub(r"\s", "", str(test["concentration"]).lower()),
+            _norm(test["district"]), str(test["year"]).strip(), str(test["test_type"]).strip())
+
+
+CHECKED = ("mortality", "control", "n_tested", "rr50")
 
 
 def dedupe_tests(tests):
-    """One row per record key: the most complete report is kept; the other papers are listed in linked_reports and
-    all States in states."""
+    """One row per record key: the most complete report is kept; the other papers are listed in linked_reports, all
+    States in states, and any field the linked reports give differently in conflicts."""
     frame = tests.copy()
     frame["key"] = ["|".join(record_key(r)) for r in frame.to_dict("records")]
     frame["_filled"] = frame.notna().sum(axis=1)
@@ -113,5 +161,6 @@ def dedupe_tests(tests):
         kept["linked_reports"] = ";".join(sorted(set(rows["paper"].astype(str))))
         states = {s.strip() for v in rows["state"].dropna().astype(str) for s in v.split(";") if s.strip()}
         kept["states"] = ";".join(sorted(states))
+        kept["conflicts"] = ";".join(f for f in CHECKED if f in rows and rows[f].dropna().nunique() > 1)
         out.append(kept)
     return pd.DataFrame(out).drop(columns="_filled").reset_index(drop=True)

@@ -49,7 +49,7 @@ OVERRIDES = {  # active: (group, class, source)
 for name in ("azoxystrobin", "carbendazim", "carboxin", "hexaconazole", "isoprothiolane", "kresoxim-methyl",
              "pyraclostrobin", "tebuconazole", "thiram"):
     OVERRIDES[name] = ("none", "fungicide", "override: fungicide partner in a combination product")
-for name in ("barium carbonate", "brodifacoum", "bromadiolone", "coumatetralyl", "flocoumafen"):
+for name in ("barium carbonate", "brodifacoum", "bromadiolone", "coumatetralyl", "flocoumafen", "zinc phosphide"):
     OVERRIDES[name] = ("none", "rodenticide", "override: rodenticide")
 
 

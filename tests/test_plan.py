@@ -14,13 +14,16 @@ def test_plan_states_the_fixed_rules():
     for rule in ("98%", "90%", "RR50", "under 5", "over 10", "20%", "Abbott", "One test is one record", "10 years",
                  "claude-sonnet-5-5", "IRAC", "v11.5", "v1.0.2", "not reported", "reported in both years",
                  "provisional", "PRISMA 2020", "20261215", "1,500", "sand flies", "household", "CIB&RC approval",
-                 "operational area", "no causal"):
+                 "operational area", "no causal", "Mazzarri", "8551300", "diagnostic", "intensity", "no_control",
+                 "dose_unverified", "history", "life stage", "association tested", "PDF page", "rodenticide",
+                 "synergist", "2021 onwards", "Journal of Vector Borne Diseases", "Malaria Threats Map",
+                 "never summed", "product-crop pairs", "## Changed before registration"):
         assert rule in PLAN, rule
 
 
 def test_plan_discloses_what_had_been_seen():
     for value in ("26", "12", "38", "18", "55", "33", "4", "631", "Bti", "row names", "guidance",
-                  "22", "102", "titles"):
+                  "22", "102", "titles", "about 22 public-health actives (13", "37", "(19", "1,403", "1,274"):
         assert value in SEEN, value
 
 

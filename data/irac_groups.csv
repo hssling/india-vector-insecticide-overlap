@@ -156,4 +156,4 @@ trichoderma harzianum,none,biofungicide,override: biocontrol agent
 trichoderma viride,none,biofungicide,override: biocontrol agent
 triflumezopyrim,4E,mesoionic,IRAC v11.5 p.9
 verticillium chlamydosporium,none,nematicide (fungal),override: nematophagous fungus
-zinc phosphide,24A,,IRAC v11.5 p.14
+zinc phosphide,none,rodenticide,override: rodenticide

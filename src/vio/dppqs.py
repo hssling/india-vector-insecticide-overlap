@@ -74,11 +74,15 @@ def consumption(table, aliases, actives):
         mine = rows[rows["active"] == active]
         only_mix = bool(len(mine)) and bool(mine["mixture"].all())
         for year in years:
-            cell = mine[(mine["year"] == year) & mine["reported"]]
+            rows_year = mine[mine["year"] == year]
+            cell = rows_year[rows_year["reported"]]
+            missing = int((~rows_year["reported"].astype(bool)).sum())
             tonnes = cell["value"].sum() if len(cell) else float("nan")
-            status = "not reported" if not len(cell) else ("zero" if tonnes == 0 else "reported")
-            out.append(dict(active=active, year=year, tonnes=tonnes, status=status, combination_only=only_mix,
-                            provisional=bool(provisional[year])))
+            # zero only when every row naming the active reports zero; an unreported row could hide use
+            status = ("not reported" if not len(cell) or (tonnes == 0 and missing)
+                      else "zero" if tonnes == 0 else "reported")
+            out.append(dict(active=active, year=year, tonnes=tonnes, status=status, rows_not_reported=missing,
+                            combination_only=only_mix, provisional=bool(provisional[year])))
     return pd.DataFrame(out)
 
 

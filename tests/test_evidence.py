@@ -1,7 +1,9 @@
 import pandas as pd
 
-from vio.evidence import (abbott, dedupe_tests, eligible, record_key, species_unit, status_adult, status_larval,
-                          status_of)
+import pytest
+
+from vio.evidence import (abbott, dedupe_tests, eligible, life_stage, record_key, species_unit, status_adult,
+                          status_larval, status_of)
 
 
 def test_adult_bands():
@@ -23,8 +25,10 @@ def test_larval_branch():
 
 
 def test_status_sources():
-    assert status_of({"test_type": "who_tube", "mortality": 85, "control": 3}) == ("resistant", "computed")
-    assert status_of({"test_type": "who_tube", "mortality": 92, "control": 10}) == ("possible", "computed")
+    assert status_of({"test_type": "who_tube", "mortality": 85, "control": 3, "diagnostic": "yes"}) == (
+        "resistant", "computed")
+    assert status_of({"test_type": "who_tube", "mortality": 92, "control": 10, "diagnostic": "yes"}) == (
+        "possible", "computed")
     assert status_of({"test_type": "who_tube", "mortality": None, "author_status": "resistant"}) == (
         "resistant", "author")
     assert status_of({"test_type": "cdc_bottle", "author_status": "resistant"}) == ("resistant", "cdc_as_reported")
@@ -32,7 +36,8 @@ def test_status_sources():
     assert status_of({"test_type": "intensity", "mortality": 40}) == (None, "supporting")
     assert status_of({"test_type": "who_tube", "mortality": 85, "control": 25}) == (None, "invalid_control")
     assert status_of({"test_type": "larval_rr50", "rr50": 12.0}) == ("resistant", "computed")
-    assert status_of({"test_type": "larval_diagnostic", "mortality": 99}) == ("susceptible", "computed")
+    assert status_of({"test_type": "larval_diagnostic", "mortality": 99, "control": 0, "diagnostic": "yes"}) == (
+        "susceptible", "computed")
     assert status_of({"test_type": "who_tube", "mortality": None}) == (None, "no_status")
 
 
@@ -70,3 +75,64 @@ def test_one_survey_in_two_papers_is_one_record():
     kept = out[out.key == key].iloc[0]
     assert (kept.linked_reports, kept.paper, kept.states) == ("P1;P2", "P1", "Odisha")
     assert out[out.key != key].iloc[0].states == "Madhya Pradesh"
+
+
+def test_flags_no_control_unverified_dose_and_non_diagnostic_dose():
+    assert status_of({"test_type": "who_tube", "mortality": 85, "diagnostic": "yes"}) == (
+        "resistant", "computed;no_control")
+    assert status_of({"test_type": "who_tube", "mortality": 85, "control": 0}) == ("resistant",
+                                                                                   "computed;dose_unverified")
+    assert status_of({"test_type": "who_tube", "mortality": 40, "control": 0, "diagnostic": "no"}) == (
+        None, "intensity")
+
+
+def test_abbott_is_rounded_before_banding_and_bad_mortality_refused():
+    # (98.4 - 5) / 95 * 100 = 98.315... -> 98.3, susceptible; 97.95 rounds to 98.0
+    assert status_of({"test_type": "who_tube", "mortality": 97.95, "control": 0, "diagnostic": "yes"})[0] == (
+        "susceptible")
+    with pytest.raises(ValueError):
+        status_of({"test_type": "who_tube", "mortality": 101, "control": 0})
+    with pytest.raises(ValueError):
+        status_of({"test_type": "who_tube", "mortality": 0.95, "control": 0, "proportion": True})
+
+
+def test_author_words_are_read_case_insensitively():
+    t = {"test_type": "who_tube", "mortality": None}
+    assert status_of({**t, "author_status": "Resistant"}) == ("resistant", "author")
+    assert status_of({**t, "author_status": "tolerant"}) == ("possible", "author")
+    assert status_of({**t, "author_status": "incipient resistance"}) == ("possible", "author")
+    assert status_of({**t, "author_status": "unclear words"}) == (None, "no_status")
+
+
+def test_more_eligibility_rules():
+    base = dict(india=True, english=True, field_population=True, vector="Aedes aegypti",
+                test_type="who_tube", review=False, cross_resistance=False)
+    assert eligible({**base, "conference_abstract": True}) == (False, "conference_abstract")
+    assert eligible({**base, "multi_country": True, "india_separable": False}) == (False, "india_not_separable")
+    assert eligible({**base, "multi_country": True, "india_separable": True})[0] is True
+    assert eligible({**base, "preprint": True})[0] is True
+
+
+def test_wider_species_complex_names():
+    assert species_unit("An. fluviatilis species S") == ("Anopheles fluviatilis s.l.", "S")
+    assert species_unit("Anopheles culicifacies Species B") == ("Anopheles culicifacies s.l.", "B")
+    assert species_unit("Anopheles culicifacies sensu lato") == ("Anopheles culicifacies s.l.", None)
+    assert species_unit("Anopheles culicifacies complex") == ("Anopheles culicifacies s.l.", None)
+
+
+def test_siblings_are_separate_records_and_keys_are_normalised():
+    row = dict(species="An. culicifacies species A", active="Deltamethrin", concentration="0.05 %",
+               district="Koraput ", state="Odisha", year=2017, test_type="who_tube", mortality=70.0)
+    assert record_key(row) == record_key({**row, "district": "koraput", "concentration": "0.05%"})
+    assert record_key(row) != record_key({**row, "species": "An. culicifacies species B"})
+
+
+def test_conflicting_values_across_linked_papers_are_flagged():
+    row = dict(species="Aedes aegypti", active="temephos", concentration="0.02 mg/L", district="Delhi",
+               state="Delhi", year=2019, test_type="larval_diagnostic", mortality=80.0, n_tested=100)
+    out = dedupe_tests(pd.DataFrame([{**row, "paper": "P1"}, {**row, "paper": "P2", "mortality": 75.0}]))
+    assert out.iloc[0].conflicts == "mortality"
+
+
+def test_life_stage():
+    assert life_stage("larval_rr50") == "larva" and life_stage("who_tube") == "adult"

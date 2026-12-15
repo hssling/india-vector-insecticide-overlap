@@ -3,8 +3,11 @@ resistance in that vector in the last 10 years, nationally and inside the operat
 It reports documented resistance, not programme failure."""
 import pandas as pd
 
+from vio.evidence import species_unit
+
 BASES = ("programme guidance", "CIB&RC approval")
-COLUMNS = ["vector", "target", "target_level", "intervention", "operational_states", "source_id", "page", "basis"]
+COLUMNS = ["vector", "target", "target_level", "intervention", "life_stage", "operational_states", "source_id", "page",
+           "vector_source", "monitoring_rule", "status", "basis"]
 
 
 def load_pairs(path):
@@ -12,22 +15,30 @@ def load_pairs(path):
 
 
 def _states(value):
-    return {s.strip() for s in str(value).split(";") if s.strip()}
+    return {" ".join(s.split()).lower() for s in str(value).split(";") if s.strip()}
 
 
 def match(pairs, tests, search_year, window=10):
     """One row per pair: resistant tests and States reporting them, nationally and in the operational area (NaN where
-    the guidance names no area). Tests count from search_year - window onwards; only 'resistant' counts."""
-    recent = tests[(tests["year"].astype(int) >= search_year - window) & (tests["status"] == "resistant")]
+    the guidance names no area). Counted: tests of the pair's life stage, collection start year from
+    search_year - window, status "resistant" whatever set it (computed, author or CDC as reported). History pairs
+    (molecules the programme has replaced) are listed with no counts. Vectors match on the expanded species name."""
+    recent = tests[(tests["year"].astype(int) >= search_year - window) & (tests["status"] == "resistant")].copy()
+    recent["_vector"] = [species_unit(str(v))[0].lower() for v in recent["vector"]]
     out = []
     for p in pairs.to_dict("records"):
-        mine = recent[recent["vector"].astype(str).str.startswith(p["vector"])]
+        row = dict(vector=p["vector"], target=p["target"], intervention=p["intervention"], status=p["status"],
+                   basis=p["basis"], resistant_tests=float("nan"), states_resistant=float("nan"),
+                   area_resistant_tests=float("nan"), area_states_resistant=float("nan"))
+        if p["status"] != "current":
+            out.append(row)
+            continue
+        vector = species_unit(p["vector"])[0].lower()
+        mine = recent[recent["_vector"].str.startswith(vector) & (recent["life_stage"] == p["life_stage"])]
         column = "irac_group" if p["target_level"] == "class" else "active"
         mine = mine[mine[column] == p["target"]]
         states = set().union(*map(_states, mine["states"])) if len(mine) else set()
-        row = dict(vector=p["vector"], target=p["target"], intervention=p["intervention"], basis=p["basis"],
-                   resistant_tests=len(mine), states_resistant=len(states),
-                   area_resistant_tests=float("nan"), area_states_resistant=float("nan"))
+        row.update(resistant_tests=len(mine), states_resistant=len(states))
         area = _states(p["operational_states"])
         if area:
             inside = mine[[bool(_states(s) & area) for s in mine["states"]]]

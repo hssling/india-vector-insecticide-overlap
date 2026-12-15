@@ -63,3 +63,10 @@ def test_every_real_insecticide_group_name_resolves():
     assert names["Alphamethrin"] == ["alpha-cypermethrin"] and names["Primiphos methyl"] == ["pirimiphos-methyl"]
     assert names["Bacillus Thuringiensis"] == ["bacillus thuringiensis (subspecies not stated)"]
     assert names["Others Chemical Pesticides"] == []
+
+
+def test_zero_with_an_unreported_row_is_not_reported(tmp_path):
+    t = book(tmp_path, [["1", "Temephos", "i", 0, 0, 0, 0, 0], ["2", "Temephos", "i", "NR", 1, 1, 1, 1]])
+    out = consumption(t, A, ["temephos"]).set_index(["active", "year"])
+    assert out.loc[("temephos", "2021-22"), ["status", "rows_not_reported"]].tolist() == ["not reported", 1]
+    assert out.loc[("temephos", "2022-23"), ["status", "rows_not_reported"]].tolist() == ["reported", 0]

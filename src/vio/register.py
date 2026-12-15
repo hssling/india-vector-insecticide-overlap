@@ -8,7 +8,10 @@ import pandas as pd
 ACTIVE_KINDS = ("active", "biological", "garbled")  # study 24 kinds; a garbled name keeps study 24's best reading
 SECTION_USE = [("PUBLIC HEALTH", "public_health"), ("HOUSE HOLD", "household"), ("HOUSEHOLD", "household"),
                ("RODENTICIDE", "rodenticide")]
-NOT_FOOD = {"non_food", "public health", "public health/household", "not_grown_in_india", "stratum", ""}
+NOT_FOOD = {"non_food", "public health", "public health/household", "not_grown_in_india", ""}
+NON_CROP = {"public health", "public health/household"}  # a "crop" that is a pest or a place: not a crop claim
+NOT_COUNTED = {"rodenticide": "rodenticide", "synergist": "synergist"}  # class_name -> exclusion reason
+FORMULATION = re.compile(r"\b(WP|WDG|WG|EC|EW|SC|CS|GR|SL|ULV|LV|AS|RTU|DP|VP|LLIN)\b")
 
 
 def _key(name):
@@ -57,19 +60,31 @@ def sector(section, pclass):
     return "crop"
 
 
-def load_crop_food(path):
-    """Study 24 crop lookup: printed crop (exact, and "~" + letters and digits) -> True where it is a food crop."""
+def load_crop_map(path):
+    """Study 24 crop lookup: printed crop (exact, and "~" + letters and digits) -> {stratum, food}."""
     out = {}
     with open(path, encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
-            food = r["crop_key"].strip() not in ("", "unresolved") and r["stratum"].strip() not in NOT_FOOD
-            out[r["name_raw"]] = food
-            out.setdefault("~" + _key(r["name_raw"]), food)
+            stratum = r["stratum"].strip()
+            entry = {"stratum": stratum, "food": r["crop_key"].strip() not in ("", "unresolved")
+                     and stratum not in NOT_FOOD}
+            out[r["name_raw"]] = entry
+            out.setdefault("~" + _key(r["name_raw"]), entry)
     return out
 
 
-def _is_food(crop_raw, food):
-    return bool(food.get(crop_raw, food.get("~" + _key(crop_raw), False)))
+def _crop(crop_raw, crops):
+    return crops.get(crop_raw) or crops.get("~" + _key(crop_raw)) or {"stratum": "", "food": False}
+
+
+def formulation_types(texts):
+    """Formulation types printed in product names, e.g. "EC; WP; net"; "other" when none is recognised."""
+    found = set()
+    for text in texts:
+        if re.search(r"\bnets?\b|LLIN", str(text), re.I):
+            found.add("net")
+        found |= {m for m in FORMULATION.findall(str(text)) if m != "LLIN"}
+    return "; ".join(sorted(found, key=lambda x: (x == "net", x))) or "other"
 
 
 def parse_ph_list(pdf_path, aliases=None):
@@ -128,39 +143,64 @@ def parse_irac(pdf_path, names):
     return out
 
 
-def overlap(claims, ph_list, aliases, irac, food):
-    """One row per active: IRAC group; public-health, household and crop status; crop products, uses, food use."""
-    rec = {}
-
-    def get(active):
-        return rec.setdefault(active, dict(active=active, public_health=False, household=False, crop=False,
-                                           ph_forms=set(), products=set(), crop_uses=0, food_crop=False))
-
+def _classified(claims, aliases, irac, crops):
+    """(row_id, sector, active or token, product, crop, reason) for every active mention; reason "" = counted."""
     for _, c in claims.iterrows():
         where = sector(c["section"], c["pclass"])
         if not where:
             continue
-        for active in actives_in(c["actives"], aliases)[0]:
-            r = get(active)
-            if where == "crop":
-                r["crop"] = True
-                r["products"].add(_key(c["product_raw"]))
-                r["crop_uses"] += 1
-                r["food_crop"] |= _is_food(c["crop_raw"], food)
-            else:
-                r[where] = True
-                if where == "public_health":
-                    r["ph_forms"].add(str(c["product_raw"]).strip())
+        actives, dropped = actives_in(c["actives"], aliases)
+        for token in dropped:
+            yield c["row_id"], where, token, c, "not_an_active"
+        for active in actives:
+            reason = NOT_COUNTED.get(irac.get(active, ("", ""))[1], "")
+            if not reason and where == "crop" and _crop(c["crop_raw"], crops)["stratum"] in NON_CROP:
+                reason = "non_crop_target"
+            yield c["row_id"], where, active, c, reason
+
+
+def register_log(claims, aliases, irac, crops):
+    """Every mention not counted in the overlap register, with the reason (the supplement lists them)."""
+    return pd.DataFrame([dict(row_id=r, sector=w, item=i, product_raw=c["product_raw"], crop_raw=c["crop_raw"],
+                              reason=why) for r, w, i, c, why in _classified(claims, aliases, irac, crops) if why],
+                        columns=["row_id", "sector", "item", "product_raw", "crop_raw", "reason"])
+
+
+def overlap(claims, ph_list, aliases, irac, crops):
+    """One row per counted active: IRAC group; public-health, household and crop status; formulation types of the
+    public-health products; crop products, distinct product-crop uses, crops and food use. Rodenticides and
+    synergists are not counted; crop-section claims against a pest or place are not crop claims (register_log)."""
+    rec = {}
+
+    def get(active):
+        return rec.setdefault(active, dict(public_health=False, household=False, crop=False, ph_forms=set(),
+                                           products=set(), uses=set(), crops=set(), food_crop=False))
+
+    for _, where, active, c, reason in _classified(claims, aliases, irac, crops):
+        if reason:
+            continue
+        r = get(active)
+        r[where] = True
+        if where == "crop":
+            r["products"].add(_key(c["product_raw"]))
+            r["uses"].add((_key(c["product_raw"]), _key(c["crop_raw"])))
+            r["crops"].add(_key(c["crop_raw"]))
+            r["food_crop"] |= _crop(c["crop_raw"], crops)["food"]
+        elif where == "public_health":
+            r["ph_forms"].add(str(c["product_raw"]))
     for _, p in ph_list.iterrows():
-        if p["active"] and p["use"] in ("public_health", "household"):
+        cls = irac.get(p["active"], ("", ""))[1]
+        if p["active"] and p["use"] in ("public_health", "household") and cls not in NOT_COUNTED:
             r = get(p["active"])
             r[p["use"]] = True
             if p["use"] == "public_health":
                 r["ph_forms"].add(p["formulation"])
     rows = []
-    for r in rec.values():
-        group, cls = irac.get(r["active"], ("", ""))
-        rows.append(dict(active=r["active"], irac_group=group, class_name=cls, public_health=r["public_health"],
-                         household=r["household"], crop=r["crop"], ph_forms="; ".join(sorted(r["ph_forms"])),
-                         crop_products=len(r["products"]), crop_uses=r["crop_uses"], food_crop=r["food_crop"]))
+    for active, r in rec.items():
+        group, cls = irac.get(active, ("", ""))
+        rows.append(dict(active=active, irac_group=group, class_name=cls, public_health=r["public_health"],
+                         household=r["household"], crop=r["crop"],
+                         ph_formulation_types=formulation_types(r["ph_forms"]) if r["ph_forms"] else "",
+                         crop_products=len(r["products"]), crop_uses=len(r["uses"]), n_crops=len(r["crops"]),
+                         food_crop=r["food_crop"]))
     return pd.DataFrame(rows).sort_values("active").reset_index(drop=True)
