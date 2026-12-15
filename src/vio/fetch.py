@@ -15,13 +15,14 @@ PUBMED_LIMIT, BATCH = 9999, 200
 AGENT = {"User-Agent": "nexus-studies-search/1.0"}  # no contact details go to outside services
 
 
-def http_get(url, opener=urllib.request.urlopen, sleep=time.sleep, tries=5):
+def http_get(url, opener=urllib.request.urlopen, sleep=time.sleep, tries=5, timeout=120, raw=False):
     """GET with a pause between requests; a busy or failing server is retried, then the error is raised."""
     for attempt in range(1, tries + 1):
         sleep(0.4)
         try:
-            with opener(urllib.request.Request(url, headers=AGENT), timeout=120) as reply:
-                return reply.read().decode("utf-8")
+            with opener(urllib.request.Request(url, headers=AGENT), timeout=timeout) as reply:
+                data = reply.read()
+                return data if raw else data.decode("utf-8")
         except urllib.error.HTTPError as error:
             if attempt == tries or (error.code < 500 and error.code != 429):
                 raise

@@ -1,3 +1,4 @@
+import json
 import urllib.error
 
 import fitz
@@ -48,3 +49,67 @@ def test_europepmc_xml_is_used_first(tmp_path):
         return JATS
     text, source = fetch(dict(key="pmid:4", pmcid="PMC123"), get, tmp_path)
     assert source == "epmc_oa" and "Mortality was 42%" in text
+
+
+def _pdf_bytes(text):
+    doc = fitz.open()
+    page = doc.new_page()
+    for i, line in enumerate(text.split("\n")):
+        page.insert_text((72, 72 + 14 * i), line)
+    return doc.tobytes()
+
+
+def _no_xml(url):
+    if "openalex" in url:
+        return json.dumps({"locations": [
+            {"is_oa": True, "pdf_url": "https://journal.example/x.pdf", "source": {"display_name": "J Vector Borne Dis"}},
+            {"is_oa": False, "pdf_url": "https://paywall.example/y.pdf", "source": {"display_name": "Closed"}}]})
+    raise urllib.error.HTTPError(url, 404, "not found", None, None)
+
+
+BODY = "Methods: WHO tube tests\nResults: mortality 62% with malathion 5%\n" + "Mosquitoes were exposed for one hour in WHO tubes.\n" * 40
+
+
+def test_openalex_open_access_pdf_is_used_after_pmc(tmp_path):
+    asked = []
+
+    def get_bytes(url):
+        asked.append(url)
+        return _pdf_bytes(BODY)
+    text, source = fetch(dict(key="pmid:5", pmcid="", pmid="5", doi=""), _no_xml, tmp_path, get_bytes, tmp_path)
+    assert source == "openalex_oa" and "mortality 62%" in text
+    assert asked == ["https://journal.example/x.pdf"]  # never the closed copy
+    assert (tmp_path / "pmid_5.pdf").exists()
+
+
+def test_a_refusing_site_or_a_scanned_pdf_gives_not_obtained(tmp_path):
+    def refuses(url):
+        raise urllib.error.HTTPError(url, 403, "forbidden", None, None)
+
+    def scanned(url):
+        return _pdf_bytes("")
+
+    def html(url):
+        return b"<html>Please log in</html>"
+    for get_bytes in (refuses, scanned, html):
+        assert fetch(dict(key="pmid:6", pmcid="", pmid="6", doi=""), _no_xml, tmp_path, get_bytes,
+                     tmp_path) == (None, "not_obtained")
+
+
+def test_the_author_pdf_comes_first(tmp_path):
+    (tmp_path / "pmid_7.pdf").write_bytes(_pdf_bytes("Results: mortality 91% with deltamethrin 0.05%"))
+
+    def get(url):
+        raise AssertionError("no network call when the author supplied the PDF")
+    text, source = fetch(dict(key="pmid:7", pmcid="PMC9", pmid="7", doi=""), get, tmp_path, get, tmp_path)
+    assert source == "author_pdf"
+
+
+def test_openalex_is_asked_by_doi_when_there_is_no_pmid(tmp_path):
+    seen = []
+
+    def get(url):
+        seen.append(url)
+        return _no_xml(url)
+    fetch(dict(key="doi:10.1/abc", pmcid="", pmid="", doi="10.1/abc"), get, tmp_path, lambda u: b"", tmp_path)
+    assert any("api.openalex.org/works/doi:10.1/abc" in u for u in seen)

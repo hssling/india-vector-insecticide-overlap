@@ -38,3 +38,11 @@ T1022, T1045) had their reference lists read from Europe PMC (data/search/review
 T0816 and T1045 have no reference list in Europe PMC): 169 further records (cited PubMed records and citation-only
 records) were screened in batches T15-T16 by the same two readers. Total 1,522 records: 432 kept for full text, 1,090
 excluded; the two passes agreed on 94.9% of decisions.
+
+## Full text (src/09_fulltext.py), 16 December 2026
+
+Of 432 records kept at title and abstract, full text was obtained for 136 (Europe PMC 88, PMC 14, open-access PDF
+listed by OpenAlex 34, DEV-5) and not obtained for 296 (data/fulltext/not_obtained.csv; mostly older issues of the
+Indian Journal of Malariology, Journal of Communicable Diseases and Journal of Vector Borne Diseases). Before reading
+(DEV-6): one retracted paper (PMID 35025867) and two notices excluded; one text was a front page only (not obtained).
+132 papers in 32 extraction batches (data/extraction/batches.csv).

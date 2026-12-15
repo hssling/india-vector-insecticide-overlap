@@ -69,3 +69,13 @@ def test_a_search_that_shifts_while_paging_is_run_again_and_repeats_are_not_coun
     assert [r.pmid for r in search_europepmc("q", lambda u: json.dumps(replies.pop(0)))] == ["1", "2", "3"]
     with pytest.raises(RuntimeError, match="found 3 of 2"):
         search_europepmc("q", lambda u: json.dumps(first))
+
+
+def test_http_get_can_return_bytes_and_use_a_shorter_timeout():
+    seen, used = [], []
+
+    def open_(request, timeout):
+        used.append(timeout)
+        return Reply(b"%PDF-1.4 \xe2")
+    assert http_get("https://x", open_, lambda s: None, raw=True, timeout=45) == b"%PDF-1.4 \xe2"
+    assert used == [45]
