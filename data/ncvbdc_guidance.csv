@@ -1,0 +1,27 @@
+vector,target,target_level,intervention,operational_states,source_id,page,basis
+Anopheles,ddt,active,IRS,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Anopheles,malathion,active,IRS,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Anopheles,deltamethrin,active,IRS,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Anopheles,cyfluthrin,active,IRS,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Anopheles,lambda-cyhalothrin,active,IRS,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Anopheles,alpha-cypermethrin,active,IRS,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Anopheles,bifenthrin,active,IRS,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Anopheles,etofenprox,active,IRS,,ncvbdc_entomology_compendium,30,programme guidance
+Anopheles,3A,class,IRS,,ncvbdc_entomology_compendium,30,programme guidance
+Anopheles,3A,class,LLIN,,ncvbdc_entomology_compendium,12,programme guidance
+Anopheles,temephos,active,larviciding,,ncvbdc_dosage_irs_larvicide,2,programme guidance
+Anopheles,bacillus thuringiensis var. israelensis,active,larviciding,,ncvbdc_dosage_irs_larvicide,2,programme guidance
+Anopheles,diflubenzuron,active,larviciding,,ncvbdc_dosage_irs_larvicide,2,programme guidance
+Anopheles,pyriproxyfen,active,larviciding,,ncvbdc_dosage_irs_larvicide,2,programme guidance
+Aedes,temephos,active,larviciding,,ncvbdc_dengue_ecp,16,programme guidance
+Aedes,diflubenzuron,active,larviciding,,ncvbdc_dengue_ecp,16,programme guidance
+Aedes,pyriproxyfen,active,larviciding,,ncvbdc_dengue_ecp,16,programme guidance
+Aedes,bacillus thuringiensis var. israelensis,active,larviciding,,ncvbdc_dosage_irs_larvicide,2,programme guidance
+Aedes,malathion,active,outdoor fogging,,ncvbdc_entomology_compendium,32,programme guidance
+Aedes,cyphenothrin,active,outdoor fogging,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Aedes,pyrethrins,active,indoor space spray,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Aedes,cyphenothrin,active,indoor space spray,,ncvbdc_dosage_irs_larvicide,1,programme guidance
+Culex,malathion,active,outdoor fogging (JE),,ncvbdc_entomology_compendium,32,programme guidance
+Phlebotomus argentipes,alpha-cypermethrin,active,IRS (kala-azar),Bihar;Jharkhand;Uttar Pradesh;West Bengal,ncvbdc_ka_sp_2026,1,programme guidance
+Phlebotomus argentipes,3A,class,IRS (kala-azar),Bihar;Jharkhand;Uttar Pradesh;West Bengal,ncvbdc_ka_sp_2026,1,programme guidance
+Phlebotomus argentipes,ddt,active,"IRS (kala-azar; replaced by synthetic pyrethroid since 2015, per the 2026 letter)",Bihar;Jharkhand;Uttar Pradesh;West Bengal,ncvbdc_ka_opguideline_2015,31,programme guidance
