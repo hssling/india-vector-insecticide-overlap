@@ -14,7 +14,7 @@ CLASS = {"1A": "carbamate", "1B": "organophosphate", "2A": "cyclodiene organochl
          "3A": "pyrethroid", "3B": "DDT/methoxychlor", "4A": "neonicotinoid", "4C": "sulfoximine",
          "4D": "butenolide", "4E": "mesoionic", "4F": "pyridylidene", "5": "spinosyn", "6": "avermectin/milbemycin",
          "7A": "juvenile hormone analogue", "7C": "pyriproxyfen", "11A": "Bacillus thuringiensis",
-         "11B": "Lysinibacillus sphaericus", "15": "benzoylurea", "16": "buprofezin", "31": "baculovirus"}
+         "11B": "Lysinibacillus sphaericus", "13": "uncoupler (pyrrole)", "15": "benzoylurea", "16": "buprofezin", "31": "baculovirus"}
 IRAC_P = "IRAC v11.5 "
 OVERRIDES = {  # active: (group, class, source)
     "bacillus thuringiensis var. israelensis": ("11A", "", "override: IRAC v11.5 p.11 lists B. thuringiensis subsp. israelensis"),

@@ -32,7 +32,7 @@ carbosulfan,1A,carbamate,False,False,True,,3,7,5,True
 carboxin,none,fungicide,False,False,True,,1,1,1,True
 cartap hydrochloride,14,,False,False,True,,7,8,5,True
 chlorantraniliprole,28,,False,False,True,,34,86,27,True
-chlorfenapyr,12D,,False,False,True,,2,8,7,True
+chlorfenapyr,13,uncoupler (pyrrole),False,False,True,,2,8,7,True
 chlorfluazuron,15,benzoylurea,False,False,True,,1,5,5,True
 chlorpyrifos,1B,organophosphate,False,True,True,,10,29,19,True
 chlorpyrifos-methyl,1B,organophosphate,True,True,False,EC,0,0,0,False

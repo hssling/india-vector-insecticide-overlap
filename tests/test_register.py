@@ -161,3 +161,11 @@ def test_real_crop_map_carries_the_key():
     crops = load_crop_map(ROOT / "data" / "study24" / "crop_map.csv")
     assert crops["Adult Mosquito"]["key"] == "public health"
 
+
+
+@pytest.mark.skipif(not (ROOT / "data_raw" / "irac_moa.pdf").exists(), reason="IRAC PDF not fetched")
+def test_group_code_printed_with_spaced_asterisk_is_read():
+    # IRAC v11.5 p.11 prints group 13 as "13 *"; chlorfenapyr was read as 12D (tetradifon's row)
+    from vio.register import parse_irac
+    got = parse_irac(ROOT / "data_raw" / "irac_moa.pdf", ["chlorfenapyr", "tetradifon", "diafenthiuron"])
+    assert got["chlorfenapyr"][0] == "13" and got["tetradifon"][0] == "12D" and got["diafenthiuron"][0] == "12A"

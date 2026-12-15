@@ -114,3 +114,13 @@ def test_table1_rows_are_overlapping_actives_with_consumption_and_layers():
     assert m.at["transfluthrin", "consumption_status"] == "not reported"
     assert m.at["malathion", "mosquito_rps"] == "5/1/2" and m.at["malathion", "sand_fly_rps"] == "1/0/0"
     assert m.at["transfluthrin", "mosquito_rps"] == "0/0/0"
+
+
+def test_vector_unit_is_the_species():
+    for name in ("An. culicifacies", "An. culicifacies s.l.", "An. culicifacies species C", "Anopheles culicifacies"):
+        assert tables.vector_unit(name) == "Anopheles culicifacies"
+    assert tables.vector_unit("Cx. quinquefasciatus (field)") == "Culex quinquefasciatus"
+    assert tables.vector_unit("An. subpictus Form A") == "Anopheles subpictus"
+    assert tables.vector_unit("Cx. vishnui group") == "Culex vishnui"
+    assert tables.vector_unit("An. minimus s.s.") == "Anopheles minimus"
+    assert tables.vector_unit("P. argentipes") == "Phlebotomus argentipes"

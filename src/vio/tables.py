@@ -28,11 +28,20 @@ def period(year):
     return f"{start}-{start + 4}"
 
 
-def _frame(tests):
+def vector_unit(name):
+    """The species a record belongs to in Table 2 and Fig. 3: complex, sibling, form, 'group', 's.s.' and labels in
+    brackets are dropped (siblings stay separate records in tests.csv)."""
+    import re
     from vio.evidence import species_unit
+    base = species_unit(re.sub(r"\s*\(.*?\)", "", str(name)))[0]
+    base = re.sub(r"\s+(s\.l\.|s\.s\.|group|form\s+\w+)$", "", base, flags=re.I)
+    return re.sub(r"\s+(form\s+\w+)$", "", base, flags=re.I).strip()
+
+
+def _frame(tests):
     t = tests.copy()
     t["layer"] = t["vector_layer"].fillna("")
-    t["vector_unit"] = [species_unit(str(s))[0] for s in t["species"]]
+    t["vector_unit"] = [vector_unit(s) for s in t["species"]]
     t["irac_class"] = t["irac_group"].fillna("").astype(str).replace("", "no insecticide named")
     t["period"] = [period(y) for y in t["year"]]
     t["status"] = t["status"].fillna("")

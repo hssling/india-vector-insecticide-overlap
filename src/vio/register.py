@@ -136,8 +136,8 @@ def parse_irac(pdf_path, names):
             continue
         for line in lines[2:]:  # page number and running title
             line = line.strip()
-            if re.fullmatch(r"(?:\d{1,2}[A-H]?|UN[A-Z]?)\*?", line):  # "UN*": unknown mode of action
-                codes.append((len(text), line.rstrip("*"), page_no))
+            if re.fullmatch(r"(?:\d{1,2}[A-H]?|UN[A-Z]?)\s*\*?", line):  # "UN*": unknown mode of action
+                codes.append((len(text), line.rstrip("* "), page_no))
             text += line if line.endswith("-") else line + " "  # a name broken after its hyphen is rejoined
     out = {}
     for name in names:
