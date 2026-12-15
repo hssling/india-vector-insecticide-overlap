@@ -1,0 +1,53 @@
+name_raw,iso_name,parent_for_mrl,kind,source
+Alphamethrin,alpha-cypermethrin,alpha-cypermethrin,active,study 31: DPPQS name; alphamethrin = alpha-cypermethrin
+Lamda-cyhalothrin,lambda-cyhalothrin,lambda-cyhalothrin,active,study 31: DPPQS spelling
+Imidachloprid,imidacloprid,imidacloprid,active,study 31: DPPQS spelling
+Pyriproxifen,pyriproxyfen,pyriproxyfen,active,study 31: DPPQS spelling
+Primiphos methyl,pirimiphos-methyl,pirimiphos-methyl,active,study 31: DPPQS spelling
+Propatamphos,propetamphos,propetamphos,active,study 31: DPPQS spelling
+Pyrethrum (Pyrethrins),pyrethrins,pyrethrins,active,study 31: DPPQS name
+Diclorvos,dichlorvos,dichlorvos,active,study 31: DPPQS spelling
+Emamection Benzoate,emamectin benzoate,emamectin benzoate,active,study 31: DPPQS spelling
+Ethofenprox,etofenprox,etofenprox,active,study 31: DPPQS spelling
+Fenopropathrin,fenpropathrin,fenpropathrin,active,study 31: DPPQS spelling
+Fenobucarb(BPMC),fenobucarb,fenobucarb,active,study 31: DPPQS name
+Difenthiuron,diafenthiuron,diafenthiuron,active,study 31: DPPQS spelling
+Quinalophos,quinalphos,quinalphos,active,study 31: DPPQS spelling
+Thiaocloprid,thiacloprid,thiacloprid,active,study 31: DPPQS spelling
+Oxydemeton methyl,oxydemeton-methyl,oxydemeton-methyl,active,study 31: DPPQS spelling
+Metal Dehyde,metaldehyde,metaldehyde,active,study 31: DPPQS spelling
+Dazomate,dazomet,dazomet,active,study 31: DPPQS spelling
+Ethepon,ethephon,ethephon,active,study 31: DPPQS spelling (growth regulator)
+Fosetyl Aluminium,fosetyl-aluminium,fosetyl-aluminium,active,study 31: DPPQS name (fungicide)
+Pyroclostrobin,pyraclostrobin,pyraclostrobin,active,study 31: DPPQS spelling (fungicide)
+Metsulfuron,metsulfuron-methyl,metsulfuron-methyl,active,study 31: DPPQS name (herbicide in group i)
+Chlorimuron,chlorimuron-ethyl,chlorimuron-ethyl,active,study 31: DPPQS name (herbicide)
+Iodosulfuron,iodosulfuron-methyl-sodium,iodosulfuron-methyl-sodium,active,study 31: DPPQS name (herbicide)
+Azadirachin,azadirachtin,azadirachtin,biological,study 31: DPPQS spelling
+Azadirachin Granules,azadirachtin,azadirachtin,biological,study 31: DPPQS spelling
+Bacillus Thuringiensis,bacillus thuringiensis (subspecies not stated),bacillus thuringiensis,biological,study 31: DPPQS row without subspecies; never counted as Bti
+NPV (H),helicoverpa armigera nucleopolyhedrovirus,helicoverpa armigera nucleopolyhedrovirus,biological,study 31: DPPQS abbreviation
+NPV (S),spodoptera litura nucleopolyhedrovirus,spodoptera litura nucleopolyhedrovirus,biological,study 31: DPPQS abbreviation
+Metarhizium Rileyi,metarhizium rileyi,metarhizium rileyi,biological,study 31: DPPQS name
+Metarhizium robertsii,metarhizium robertsii,metarhizium robertsii,biological,study 31: DPPQS name
+Pescilomyces furmosorseus,isaria fumosorosea,isaria fumosorosea,biological,study 31: DPPQS spelling (Paecilomyces fumosoroseus)
+Pascilomysis Lilacinus,paecilomyces lilacinus,paecilomyces lilacinus,biological,study 31: DPPQS spelling
+Tricoderma Harzianum,trichoderma harzianum,trichoderma harzianum,biological,study 31: DPPQS spelling
+Tricoderma Viride,trichoderma viride,trichoderma viride,biological,study 31: DPPQS spelling
+Heterorhabditis indica,heterorhabditis indica,heterorhabditis indica,biological,study 31: entomopathogenic nematode
+Carbamate,,,not_a_pesticide,study 31: class name only; no single active
+Chloroantipola,,,not_a_pesticide,study 31: unclear DPPQS name; not resolved
+Chlorodust,,,not_a_pesticide,study 31: unclear DPPQS name; not resolved
+MP Dust,,,not_a_pesticide,study 31: abbreviation (probably methyl parathion dust); not resolved
+Neem based insecticides,,,not_a_pesticide,study 31: product group; not a single active
+EDCT Mixture,,,not_a_pesticide,study 31: fumigant mixture; not resolved
+Yellow Phosphorous,,,not_a_pesticide,study 31: rodenticide outside the study
+Others Chemical Pesticides,,,not_a_pesticide,study 31: residual category
+Other Bio-pesticides,,,not_a_pesticide,study 31: residual category
+Azospirillium,,,not_a_pesticide,study 31: biofertiliser
+Azotobacter chrococcum,,,not_a_pesticide,study 31: biofertiliser
+Bacillus Spp.,,,not_a_pesticide,study 31: genus only
+Nembicidine,,,not_a_pesticide,study 31: unclear trade-type name
+Pseudomonas sp,,,not_a_pesticide,study 31: genus only
+Tricoderma Spp.,,,not_a_pesticide,study 31: genus only
+Trichogramma sp,,,not_a_pesticide,study 31: parasitoid wasp
