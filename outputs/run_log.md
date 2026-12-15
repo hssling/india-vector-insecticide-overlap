@@ -66,3 +66,9 @@ Indian Journal of Malariology, Journal of Communicable Diseases and Journal of V
 
 - `match` now drops tests with no stated collection year before the window (it cast year to int); author- and CDC-based resistant counts are given beside each total.
 - `outputs/table3.csv`: 30 pairs (29 current, 1 history without counts), window collection start 2016-2026 (search year 2026); 14 current pairs have documented resistance in the window.
+
+## Figures and supplement (16 December 2026)
+
+- `src/14_figures.py`: Fig. 1 register overlap (UpSet-style), Fig. 2 reported national consumption of the 11 public-health actives also on crops (2025-26 dashed and open, provisional; "not reported" a gap), Fig. 3 evidence map (species x class x period; number = tests with a status, shade = share resistant, sequential blue), Fig. 4 PRISMA 2020 flow. PNG 600 dpi, TIFF 1200 dpi LZW, EPS; all 6.75 in wide or less. Each PNG read: year labels rotated (they touched), PRISMA "other methods" arrow routed at right angles.
+- `src/15_supplement.py`: `supp_S1.xlsx`, 16 sheets (1,403 test records; 256 with no collection year listed apart).
+- Committed text check: no quoted passage over 74 characters in any extraction or log file.
