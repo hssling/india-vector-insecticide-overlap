@@ -61,3 +61,8 @@ Indian Journal of Malariology, Journal of Communicable Diseases and Journal of V
 - Test actives normalised (`data/test_active_aliases.csv`: strain names of Bti and B. sphaericus, deltamethrin with PBO); three vector-control actives outside the register classed in `data/irac_vector_extra.csv` (bendiocarb 1A, fenthion 1B, dieldrin 2A with the reason).
 - Current States through `data/state_moves.csv` (Godda to Jharkhand; Khammam, Mahabubnagar, Warangal to Telangana).
 - Outputs: `tests.csv` (1,403 records), `table2.csv` (199 cells), `resistance_by_active.csv`, `table1.csv` (22 actives on crops and in public-health or household use), `q4.csv` (included papers: none 72, mentioned 21, measured 0, association tested 0).
+
+## Programme-guidance check (16 December 2026)
+
+- `match` now drops tests with no stated collection year before the window (it cast year to int); author- and CDC-based resistant counts are given beside each total.
+- `outputs/table3.csv`: 30 pairs (29 current, 1 history without counts), window collection start 2016-2026 (search year 2026); 14 current pairs have documented resistance in the window.

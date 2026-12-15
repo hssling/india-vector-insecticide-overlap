@@ -21,15 +21,18 @@ def _states(value):
 def match(pairs, tests, search_year, window=10):
     """One row per pair: resistant tests and States reporting them, nationally and in the operational area (NaN where
     the guidance names no area). Counted: tests of the pair's life stage, collection start year from
-    search_year - window, status "resistant" whatever set it (computed, author or CDC as reported). History pairs
+    search_year - window (a blank year is never counted), status "resistant" whatever set it (computed, author or CDC
+    as reported; author- and CDC-based counts are given beside the total). History pairs
     (molecules the programme has replaced) are listed with no counts. Vectors match on the expanded species name."""
-    recent = tests[(tests["year"].astype(int) >= search_year - window) & (tests["status"] == "resistant")].copy()
+    year = pd.to_numeric(tests["year"], errors="coerce")  # a test with no stated year is never counted
+    recent = tests[(year >= search_year - window) & (tests["status"] == "resistant")].copy()
     recent["_vector"] = [species_unit(str(v))[0].lower() for v in recent["vector"]]
     out = []
     for p in pairs.to_dict("records"):
         row = dict(vector=p["vector"], target=p["target"], intervention=p["intervention"], status=p["status"],
                    basis=p["basis"], resistant_tests=float("nan"), states_resistant=float("nan"),
-                   area_resistant_tests=float("nan"), area_states_resistant=float("nan"))
+                   area_resistant_tests=float("nan"), area_states_resistant=float("nan"), author_based=float("nan"),
+                   cdc_based=float("nan"))
         if p["status"] != "current":
             out.append(row)
             continue
@@ -38,7 +41,9 @@ def match(pairs, tests, search_year, window=10):
         column = "irac_group" if p["target_level"] == "class" else "active"
         mine = mine[mine[column] == p["target"]]
         states = set().union(*map(_states, mine["states"])) if len(mine) else set()
-        row.update(resistant_tests=len(mine), states_resistant=len(states))
+        source = mine["status_source"].fillna("") if "status_source" in mine else pd.Series("", index=mine.index)
+        row.update(resistant_tests=len(mine), states_resistant=len(states),
+                   author_based=int(source.str.contains("author").sum()), cdc_based=int(source.str.contains("cdc").sum()))
         area = _states(p["operational_states"])
         if area:
             inside = mine[[bool(_states(s) & area) for s in mine["states"]]]
