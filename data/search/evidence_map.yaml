@@ -1,0 +1,19 @@
+# Indian evidence on insecticide resistance in disease vectors (study 31). Run only after the analysis plan is
+# deposited. A record must name a vector, an insecticide or class, a resistance or susceptibility term, and India.
+mosquitoes: [Anopheles, Aedes, Culex, "mosquito*", "malaria vector*", "dengue vector*", "filaria* vector*",
+             "Japanese encephalitis vector*"]
+sandflies: [Phlebotomus, "sand fly", "sand flies", sandfly, sandflies, "kala-azar", "visceral leishmaniasis"]
+insecticides: ["insecticide*", "pyrethroid*", deltamethrin, "alpha-cypermethrin", alphacypermethrin, alphamethrin,
+               cypermethrin, permethrin, "lambda-cyhalothrin", cyfluthrin, bifenthrin, etofenprox, "organophosphate*",
+               malathion, temephos, fenitrothion, "pirimiphos-methyl", chlorpyrifos, "carbamate*", propoxur,
+               bendiocarb, "organochlorine*", DDT, dieldrin, "larvicid*", "insect growth regulator*",
+               "growth regulator*", pyriproxyfen, diflubenzuron, novaluron, spinosad, "Bacillus thuringiensis israelensis",
+               "Bti", "Bacillus sphaericus", "Lysinibacillus sphaericus", fipronil, chlorfenapyr, clothianidin,
+               "long-lasting insecticidal net*", "insecticide-treated net*", "indoor residual spray*"]
+resistance: ["resistan*", "susceptib*", "bioassay*", "knockdown resistance", kdr, "voltage-gated sodium channel",
+             "ace-1", "acetylcholinesterase", "esterase*", "glutathione S-transferase*", "cytochrome P450*",
+             "monooxygenase*", "LC50"]
+mosquito_pubmed: "({mosquitoes:tiab}) AND ({insecticides:tiab}) AND ({resistance:tiab}) AND (India[tiab] OR Indian[tiab] OR India[ad])"
+mosquito_europepmc: "({mosquitoes:epmc}) AND ({insecticides:epmc}) AND ({resistance:epmc}) AND (TITLE_ABS:India OR TITLE_ABS:Indian OR AFF:India)"
+sandfly_pubmed: "({sandflies:tiab}) AND ({insecticides:tiab}) AND ({resistance:tiab}) AND (India[tiab] OR Indian[tiab] OR India[ad])"
+sandfly_europepmc: "({sandflies:epmc}) AND ({insecticides:epmc}) AND ({resistance:epmc}) AND (TITLE_ABS:India OR TITLE_ABS:Indian OR AFF:India)"
