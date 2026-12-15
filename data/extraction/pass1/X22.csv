@@ -1,0 +1,11 @@
+paper,test_type,india,english,review,conference_abstract,preprint,multi_country,india_separable,field_population,cross_resistance,agri_household_use,eligibility,reason,species,vector_layer,active,concentration,diagnostic,exposure_min,holding_h,state,district,year,n_tested,mortality,control,rr50,author_status,mechanism_tested,mechanism_found,q_control_reported,q_abbott,q_n_adequate,q_standard,q_source_stated,notes
+pmid:40059629,paper,yes,yes,no,no,yes,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,
+pmid:40059629,mechanism_only,,,,,,,,yes,,,,,Ae. aegypti,mosquito,,,,,,Assam,Dibrugarh,2019,17,,,,,kdr S989P;V1016G,S989P 0.00;V1016G 0.53,,,,,,"Sequencing only, no bioassay; collected 2019-2020; allele frequencies from Table 1"
+pmid:40059629,mechanism_only,,,,,,,,yes,,,,,Ae. aegypti,mosquito,,,,,,Maharashtra,Aurangabad,2019,18,,,,,kdr S989P;V1016G,S989P 0.00;V1016G 0.03,,,,,,"Sequencing only, no bioassay; collected 2019-2020; allele frequencies from Table 1"
+pmid:40059629,mechanism_only,,,,,,,,yes,,,,,Ae. aegypti,mosquito,,,,,,Karnataka,Bengaluru,2019,22,,,,,kdr S989P;V1016G,S989P 0.09;V1016G 0.09,,,,,,"Sequencing only, no bioassay; collected 2019-2020; allele frequencies from Table 1"
+pmid:40059629,mechanism_only,,,,,,,,yes,,,,,Ae. aegypti,mosquito,,,,,,Madhya Pradesh,Bhopal,2019,22,,,,,kdr S989P;V1016G,S989P 0.00;V1016G 0.00,,,,,,"Sequencing only, no bioassay; collected 2019-2020; allele frequencies from Table 1"
+pmid:40059629,mechanism_only,,,,,,,,yes,,,,,Ae. aegypti,mosquito,,,,,,Uttar Pradesh,Ghaziabad,2019,11,,,,,kdr S989P;V1016G,S989P 0.00;V1016G 0.05,,,,,,"Sequencing only, no bioassay; collected 2019-2020; allele frequencies from Table 1"
+pmid:40059629,mechanism_only,,,,,,,,yes,,,,,Ae. aegypti,mosquito,,,,,,West Bengal,Kolkata,2019,19,,,,,kdr S989P;V1016G,S989P 0.00;V1016G 0.00,,,,,,"Sequencing only, no bioassay; collected 2019-2020; allele frequencies from Table 1"
+pmid:40059629,mechanism_only,,,,,,,,yes,,,,,Ae. aegypti,mosquito,,,,,,Odisha,Berhampur,2019,31,,,,,kdr S989P;V1016G,S989P 0.24;V1016G 0.31,,,,,,"Sequencing only, no bioassay; collected 2019-2020; allele frequencies from Table 1"
+doi:10.1101/2022.09.28.509862,paper,yes,yes,no,no,yes,no,,no,no,none,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,
+pmid:35145175,paper,yes,yes,no,no,no,no,,no,no,none,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,

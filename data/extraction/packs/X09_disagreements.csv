@@ -1,0 +1,17 @@
+key,field,pass1,pass2
+pmid:36855157,eligibility,exclude,include
+pmid:36855157|Anopheles stephensi||bendiocarb|0.1%|chennai;bangalore||who_tube#1,row,,present
+pmid:36855157|Anopheles stephensi||ddt|4%|chennai;bangalore||synergist#1,row,,present
+pmid:36855157|Anopheles stephensi||deltamethrin|0.05%|chennai;bangalore||synergist#1,row,,present
+pmid:36855157|Anopheles stephensi||dieldrin|4%|bangalore||who_tube#1,row,,present
+pmid:36855157|Anopheles stephensi||dieldrin|4%|bangalore||who_tube#2,row,,present
+pmid:36855157|Anopheles stephensi||dieldrin|4%|chennai||who_tube#1,row,,present
+pmid:36855157|Anopheles stephensi||dieldrin|4%|chennai||who_tube#2,row,,present
+pmid:36855157|Anopheles stephensi||fenitrothion|1%|bangalore||who_tube#1,row,,present
+pmid:36855157|Anopheles stephensi||fenitrothion|1%|chennai||who_tube#1,row,,present
+pmid:36855157|Anopheles stephensi||malathion|5%|bangalore||who_tube#1,row,,present
+pmid:36855157|Anopheles stephensi||malathion|5%|bangalore||who_tube#2,row,,present
+pmid:36855157|Anopheles stephensi||malathion|5%|chennai||who_tube#1,row,,present
+pmid:36855157|Anopheles stephensi||malathion|5%|chennai||who_tube#2,row,,present
+pmid:36855157|Anopheles stephensi||permethrin|0.75%|chennai;bangalore||synergist#1,row,,present
+pmid:36855157|Anopheles stephensi||propoxur|0.1%|chennai;bangalore||who_tube#1,row,,present

@@ -1,0 +1,39 @@
+key,field,pass1,pass2
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||bengaluru||mechanism_only#1,n_tested,561,
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||bhopal||mechanism_only#1,n_tested,162,
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||chennai||mechanism_only#1,n_tested,182,
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||khandwa||mechanism_only#1,n_tested,204,
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||kolkata||mechanism_only#1,n_tested,240,
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||new delhi||mechanism_only#1,n_tested,156,
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||raipur||mechanism_only#1,n_tested,54,
+doi:10.1101/2024.12.11.627862|Aedes aegypti||||ranchi||mechanism_only#1,n_tested,57,
+pmid:10777851|Culex tritaeniorhynchus||fenthion|0.6151mg/l|delhi||larval_rr50#1,row,,present
+pmid:10777851|Culex tritaeniorhynchus||temephos|0.1511mg/l|delhi||larval_rr50#1,row,,present
+pmid:25420660|Phlebotomus argentipes||malathion|5%|patna||who_tube#7,row,present,
+pmid:25420660|Phlebotomus argentipes||malathion|5%|samastipur||who_tube#6,row,,present
+pmid:26354219|Phlebotomus argentipes||ddt|4%|maldah||who_tube#1,mortality,53.71,
+pmid:26354219|Phlebotomus argentipes||ddt||maldah||cone#1,diagnostic,,no
+pmid:26354219|Phlebotomus argentipes||ddt||maldah||cone#1,n_tested,,80
+pmid:26354219|Phlebotomus argentipes||ddt||maldah||cone#1,author_status,,possible
+pmid:26354219|Phlebotomus argentipes||deltamethrin|55mg/m2|maldah||cone#1,diagnostic,,no
+pmid:26354219|Phlebotomus argentipes||deltamethrin|55mg/m2|maldah||cone#1,mortality,57.89,
+pmid:26354219|Phlebotomus argentipes||deltamethrin|55mg/m2|maldah||cone#1,author_status,,low effectiveness
+pmid:35953498|Aedes albopictus||ddt|4%|darjeeling||who_tube#1,n_tested,,140
+pmid:35953498|Aedes albopictus||ddt|4%|darjeeling||who_tube#2,n_tested,,140
+pmid:35953498|Aedes albopictus||ddt|4%|darjeeling||who_tube#3,n_tested,,140
+pmid:35953498|Aedes albopictus||ddt|4%|darjeeling||who_tube#4,n_tested,,140
+pmid:35953498|Aedes albopictus||deltamethrin|0.05%|darjeeling||who_tube#1,n_tested,,140
+pmid:35953498|Aedes albopictus||deltamethrin|0.05%|darjeeling||who_tube#2,n_tested,,140
+pmid:35953498|Aedes albopictus||deltamethrin|0.05%|darjeeling||who_tube#3,n_tested,,140
+pmid:35953498|Aedes albopictus||deltamethrin|0.05%|darjeeling||who_tube#4,n_tested,,140
+pmid:35953498|Aedes albopictus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#1,n_tested,,140
+pmid:35953498|Aedes albopictus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#2,n_tested,,140
+pmid:35953498|Aedes albopictus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#3,n_tested,,140
+pmid:35953498|Aedes albopictus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#4,n_tested,,140
+pmid:35953498|Aedes albopictus||permethrin|0.75%|darjeeling||who_tube#1,n_tested,,140
+pmid:35953498|Aedes albopictus||permethrin|0.75%|darjeeling||who_tube#2,n_tested,,140
+pmid:35953498|Aedes albopictus||permethrin|0.75%|darjeeling||who_tube#3,n_tested,,140
+pmid:35953498|Aedes albopictus||permethrin|0.75%|darjeeling||who_tube#4,n_tested,,140
+pmid:35953498|Aedes albopictus||||darjeeling||mechanism_only#1,n_tested,50,
+pmid:35953498|Aedes albopictus||||darjeeling||mechanism_only#3,row,present,
+pmid:35953498|Aedes albopictus||||darjeeling||mechanism_only#4,row,present,

@@ -1,0 +1,21 @@
+key,field,pass1,pass2
+pmid:26194648,eligibility,include,exclude
+pmid:21049013|Phlebotomus argentipes||ddt|4%|patna||who_tube#1,row,present,
+pmid:21049013|Phlebotomus argentipes||ddt|4%|||who_tube#1,row,present,
+pmid:21049013|Phlebotomus argentipes||ddt|4.0%|||who_tube#1,row,,present
+pmid:21049013|Phlebotomus argentipes||deltamethrin|0.05%|patna||who_tube#1,row,present,
+pmid:26194648|Anopheles culicifacies||bendiocarb||kondagaon||who_tube#1,row,present,
+pmid:26194648|Anopheles culicifacies||deltamethrin||kondagaon||who_tube#1,row,present,
+pmid:3507531|Anopheles culicifacies||ddt|4%|broach;panchmahal;rajkot;surat;belgaum;kolar;beed;aurangabad;buldana;chandrapur||who_tube#1,row,present,
+pmid:3507531|Anopheles culicifacies||ddt|4.0%|||who_tube#1,row,,present
+pmid:3507531|Anopheles culicifacies||deltamethrin|0.025%|broach;panchmahal;rajkot;surat;belgaum;kolar;beed;aurangabad;buldana;chandrapur||who_tube#1,row,present,
+pmid:3507531|Anopheles culicifacies||deltamethrin|0.025%|||who_tube#1,row,,present
+pmid:3507531|Anopheles culicifacies||deltamethrin|0.025%|||who_tube#2,row,,present
+pmid:3507531|Anopheles culicifacies||dieldrin|0.4%|broach;panchmahal;rajkot;surat;belgaum;kolar;beed;aurangabad;buldana;chandrapur||who_tube#1,row,present,
+pmid:3507531|Anopheles culicifacies||dieldrin|0.4%|||who_tube#1,row,,present
+pmid:3507531|Anopheles culicifacies||malathion|5%|belgaum||who_tube#1,row,present,
+pmid:3507531|Anopheles culicifacies||malathion|5%|broach;panchmahal;rajkot;surat;beed;aurangabad;buldana;chandrapur||who_tube#1,row,present,
+pmid:3507531|Anopheles culicifacies||malathion|5%|kolar||who_tube#1,row,present,
+pmid:3507531|Anopheles culicifacies||malathion|5.0%|belgaum||who_tube#1,row,,present
+pmid:3507531|Anopheles culicifacies||malathion|5.0%|kolar||who_tube#1,row,,present
+pmid:3507531|Anopheles culicifacies||malathion|5.0%|||who_tube#1,row,,present

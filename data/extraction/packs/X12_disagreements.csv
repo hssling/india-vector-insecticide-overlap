@@ -1,0 +1,11 @@
+key,field,pass1,pass2
+pmid:15669385|Anopheles culicifacies||ddt|4%|ghaziabad||who_tube#1,row,,present
+pmid:15669385|Anopheles culicifacies||deltamethrin|0.025%|ghaziabad||who_tube#1,year,,1989
+pmid:15669385|Anopheles culicifacies||deltamethrin|0.025%|ghaziabad||who_tube#1,diagnostic,yes,
+pmid:15669385|Anopheles culicifacies||malathion|5%|ghaziabad||who_tube#1,row,,present
+pmid:15669385|Culex quinquefasciatus||ddt|4%|ghaziabad||who_tube#1,row,,present
+pmid:15669385|Culex quinquefasciatus||deltamethrin|0.025%|ghaziabad||who_tube#1,year,,1989
+pmid:15669385|Culex quinquefasciatus||deltamethrin|0.025%|ghaziabad||who_tube#1,diagnostic,yes,
+pmid:15669385|Culex quinquefasciatus||malathion|5%|ghaziabad||who_tube#1,row,,present
+pmid:32365060|Phlebotomus argentipes||ddt|4%|vaishali||who_tube#1,mortality,47.7,48
+pmid:32365060|Phlebotomus argentipes||ddt|4%|vaishali||who_tube#2,row,present,

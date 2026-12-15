@@ -1,0 +1,23 @@
+key,field,pass1,pass2
+doi:10.1101/740829|Aedes aegypti||ddt|4%|bengaluru||who_tube#1,diagnostic,yes,no
+doi:10.1101/740829|Aedes aegypti||||bengaluru||mechanism_only#1,n_tested,572,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#1,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#10,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#2,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#3,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#4,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#5,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#6,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#7,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#8,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin|5%|mandla||cone#9,row,present,
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#1,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#10,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#2,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#3,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#4,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#5,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#6,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#7,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#8,row,,present
+pmid:33267870|Anopheles culicifacies||alpha-cypermethrin||mandla||cone#9,row,,present

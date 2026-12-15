@@ -1,0 +1,86 @@
+paper,test_type,india,english,review,conference_abstract,preprint,multi_country,india_separable,field_population,cross_resistance,agri_household_use,eligibility,reason,species,vector_layer,active,concentration,diagnostic,exposure_min,holding_h,state,district,year,n_tested,mortality,control,rr50,author_status,mechanism_tested,mechanism_found,q_control_reported,q_abbott,q_n_adequate,q_standard,q_source_stated,notes
+pmid:43171372,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,surveillance 2022-2024; per-site values only in S1 Appendix Tables A-K (not in text)
+pmid:43171372,who_tube,,,,,,,,,,,,,An. sundaicus,mosquito,ddt,4%,yes,60,24,Andaman and Nicobar Islands,Nicobar,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,corrected 98-100 pct per text; malathion not tested
+pmid:43171372,who_tube,,,,,,,,,,,,,An. sundaicus,mosquito,deltamethrin,0.05%,yes,60,24,Andaman and Nicobar Islands,Nicobar,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,corrected 98-100 pct per text
+pmid:43171372,who_tube,,,,,,,,,,,,,An. sundaicus,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Andaman and Nicobar Islands,Nicobar,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,corrected 98-100 pct per text
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Chhattisgarh,Bijapur,2022,,,,,resistant,none,,yes,yes,yes,yes,no,confirmed at 10 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Chhattisgarh,Bijapur,2022,,,,,resistant,none,,yes,yes,yes,yes,no,resistant at 9 of 12 sites; 3 susceptible
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Bijapur,2022,,,,,resistant,none,,yes,yes,yes,yes,no,resistant at 10 of 12 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Chhattisgarh,Bijapur,2022,,,,,mixed S 9 PR 1 R 2,none,,yes,yes,yes,yes,no,text gives 13 sites here and 12 in methods
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.25%,no,60,24,Chhattisgarh,Bijapur,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,5x in 2 populations
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,1.5%,no,60,24,Chhattisgarh,Bijapur,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,5x in one of two resistant populations
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Chhattisgarh,Sukma,2022,,,,,resistant,none,,yes,yes,yes,yes,no,confirmed; 8 sites tested
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Chhattisgarh,Sukma,2022,,,,,resistant,none,,yes,yes,yes,yes,no,confirmed; 12 sites tested
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Sukma,2022,,,,,resistant,none,,yes,yes,yes,yes,no,resistant at 7 of 12 sites; methods say 11 tested and 6 of 11
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Chhattisgarh,Sukma,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,susceptible at 11 of 12 sites; low intensity at one site
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.25%,no,60,24,Chhattisgarh,Sukma,2022,,,,,moderate at 1 site; low at 1 site,none,,yes,yes,unclear,yes,no,5x at 2 sites
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,1.5%,no,60,24,Chhattisgarh,Sukma,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,1 resistant site
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Jharkhand,Latehar,2022,,,,,resistant,none,,yes,yes,yes,yes,no,4 sites tested
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Jharkhand,Latehar,2022,,,,,mixed S 2 R 1 PR 2,none,,yes,yes,yes,yes,no,5 sites tested
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Jharkhand,Latehar,2022,,,,,mixed S 3 PR 3,none,,yes,yes,yes,yes,no,6 sites tested; PR not repeated
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Jharkhand,Latehar,2022,,,,,mixed R 1 PR 2,none,,yes,yes,yes,yes,no,3 sites tested
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.25%,no,60,24,Jharkhand,Latehar,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,1 resistant site
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Jharkhand,West Singhbhum,2022,,,,,resistant,none,,yes,yes,yes,yes,no,5 sites tested
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Jharkhand,West Singhbhum,2022,,,,,mixed R 3 PR 2,none,,yes,yes,yes,yes,no,5 sites tested
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Jharkhand,West Singhbhum,2022,,,,,resistant at 5 of 7 sites,none,,yes,yes,yes,yes,no,methods text says PR at 5 sites; conflicts with results
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Jharkhand,West Singhbhum,2022,,,,,mixed R 3 PR 2 S 1,none,,yes,yes,yes,yes,no,6 sites tested
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.25%,no,60,24,Jharkhand,West Singhbhum,2022,,90,,,mortality 90 pct at 5x; taken to 10x,none,,yes,yes,unclear,yes,no,one resistant site
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.5%,no,60,24,Jharkhand,West Singhbhum,2022,,,,,moderate intensity,none,,yes,yes,unclear,yes,no,10x at the same site
+pmid:43171372,who_tube,,,,,,,,,,,,,An. fluviatilis,mosquito,ddt,4%,yes,60,24,Jharkhand,West Singhbhum,2022,,,,,resistant,none,,yes,yes,yes,yes,no,site count not in text
+pmid:43171372,who_tube,,,,,,,,,,,,,An. fluviatilis,mosquito,deltamethrin,0.05%,yes,60,24,Jharkhand,West Singhbhum,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,site count not in text
+pmid:43171372,who_tube,,,,,,,,,,,,,An. fluviatilis,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Jharkhand,West Singhbhum,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,site count not in text
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Madhya Pradesh,Balaghat,2022,,,,,resistant,none,,yes,yes,yes,yes,no,3 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Madhya Pradesh,Balaghat,2022,,,,,resistant,none,,yes,yes,yes,yes,no,3 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Madhya Pradesh,Balaghat,2022,,,,,resistant,none,,yes,yes,yes,yes,no,3 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Madhya Pradesh,Balaghat,2022,,,,,resistant,none,,yes,yes,yes,yes,no,results summary says resistant; detailed text says PR at all 3 sites
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.25%,no,60,24,Madhya Pradesh,Balaghat,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,3 sites
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,1.5%,no,60,24,Madhya Pradesh,Balaghat,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,3 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Maharashtra,Gadchiroli,2022,,,,,resistant,none,,yes,yes,yes,yes,no,3 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Maharashtra,Gadchiroli,2022,,,,,resistant,none,,yes,yes,yes,yes,no,3 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Maharashtra,Gadchiroli,2022,,,,,resistant,none,,yes,yes,yes,yes,no,3 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Maharashtra,Gadchiroli,2022,,,,,mixed PR 2 S 1,none,,yes,yes,yes,yes,no,PR repeat unchanged
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.25%,no,60,24,Maharashtra,Gadchiroli,2022,,,,,low intensity (summary),none,,yes,yes,unclear,yes,no,summary only; per-site in Table H
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,1.5%,no,60,24,Maharashtra,Gadchiroli,2022,,,,,low intensity (summary),none,,yes,yes,unclear,yes,no,two PR populations; summary only
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Odisha,Malkangiri,2022,,,,,resistant,none,,yes,yes,yes,yes,no,all 18 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Odisha,Malkangiri,2022,,,,,resistant,none,,yes,yes,yes,yes,no,all 18 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Odisha,Malkangiri,2022,,,,,resistant,none,,yes,yes,yes,yes,no,all 18 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Odisha,Malkangiri,2022,,,,,possible resistance,none,,yes,yes,yes,yes,no,PR at all 18 sites; text also says low intensity at all 18
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.25%,no,60,24,Odisha,Malkangiri,2022,,,,,low 6 moderate 12,none,,yes,yes,unclear,yes,no,5x at 18 sites
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.5%,no,60,24,Odisha,Malkangiri,2022,,,,,moderate 12,none,,yes,yes,unclear,yes,no,10x at 12 sites
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,1.5%,no,60,24,Odisha,Malkangiri,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,18 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. fluviatilis,mosquito,ddt,4%,yes,60,24,Odisha,Malkangiri;Rayagada,2022,,,,,resistant,none,,yes,yes,yes,yes,no,pooled over two districts
+pmid:43171372,who_tube,,,,,,,,,,,,,An. fluviatilis,mosquito,malathion,5%,yes,60,24,Odisha,Malkangiri;Rayagada,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,pooled over two districts
+pmid:43171372,who_tube,,,,,,,,,,,,,An. fluviatilis,mosquito,deltamethrin,0.05%,yes,60,24,Odisha,Malkangiri;Rayagada,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,pooled over two districts
+pmid:43171372,who_tube,,,,,,,,,,,,,An. fluviatilis,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Odisha,Malkangiri;Rayagada,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,pooled over two districts
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Odisha,Rayagada,2022,,,,,resistant,none,,yes,yes,yes,yes,no,18 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Odisha,Rayagada,2022,,,,,resistant,none,,yes,yes,yes,yes,no,18 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Odisha,Rayagada,2022,,,,,resistant,none,,yes,yes,yes,yes,no,18 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Odisha,Rayagada,2022,,,,,possible resistance,none,,yes,yes,yes,yes,no,PR at all 18 sites; text summary says resistant
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.25%,no,60,24,Odisha,Rayagada,2022,,,,,low 17 moderate 1,none,,yes,yes,unclear,yes,no,5x at 18 sites
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.5%,no,60,24,Odisha,Rayagada,2022,,,,,moderate,none,,yes,yes,unclear,yes,no,10x at 1 site
+pmid:43171372,intensity,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,1.5%,no,60,24,Odisha,Rayagada,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,18 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,60,24,Uttar Pradesh,Sonbhadra,2022,,,,,resistant,none,,yes,yes,yes,yes,no,2 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Uttar Pradesh,Sonbhadra,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,2 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Uttar Pradesh,Sonbhadra,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,2 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Uttar Pradesh,Sonbhadra,2022,,,,,susceptible,none,,yes,yes,yes,yes,no,2 sites
+pmid:43171372,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,ddt,4%,yes,60,24,Karnataka,Mangalore;Udupi,2022,,,,,resistant,none,,yes,yes,yes,yes,no,Mangalore and Udupi
+pmid:43171372,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,malathion,5%,yes,60,24,Karnataka,Mangalore;Udupi,2022,,,,,resistant,none,,yes,yes,yes,yes,no,Mangalore and Udupi
+pmid:43171372,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,alpha-cypermethrin,0.3%,yes,60,24,Karnataka,Mangalore;Udupi,2022,,,,,possible resistance,none,,yes,yes,yes,yes,no,PR on repeat test
+pmid:43171372,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,deltamethrin,0.05%,yes,60,24,Karnataka,Mangalore;Udupi,2022,,,,,possible resistance,none,,yes,yes,yes,yes,no,PR on repeat test; no intensity test
+pmid:43171372,intensity,,,,,,,,,,,,,An. stephensi,mosquito,alpha-cypermethrin,1.5%,no,60,24,Karnataka,Mangalore;Udupi,2022,,,,,low intensity,none,,yes,yes,unclear,yes,no,5x in both districts
+pmid:43171372,larval_rr50,,,,,,,,,,,,,An. stephensi,mosquito,temephos,0.001-0.1mg/L,no,1440,,Karnataka,Mangalore,2022,,,,,susceptible,none,,unclear,no,yes,yes,no,probit LC50 0.0254 and LC99.9 0.0660 mg/L; DC 0.143 vs WHO 0.25 mg/L; no RR stated; unfed 24 h
+pmid:43171372,larval_rr50,,,,,,,,,,,,,An. stephensi,mosquito,temephos,0.001-0.1mg/L,no,1440,,Karnataka,Udupi,2022,,,,,susceptible,none,,unclear,no,yes,yes,no,probit LC50 0.0213 and LC99.9 0.0540 mg/L; DC 0.117 vs WHO 0.25 mg/L; no RR stated; unfed 24 h
+pmid:28250251,paper,yes,yes,no,no,no,no,,no,no,mentioned,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,DDT-resistant colony reared 12 generations; only DDT time-exposure tested; no cross-resistance
+pmid:33172495,paper,yes,yes,no,no,no,no,,yes,no,none,include,,,,,,,,,,,,,,,,,,,,,,,,phase II hut trial; only field-caught cone rows extracted; An. stephensi lab cone rows excluded; study year not stated
+pmid:33172495,cone,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,86,,,,none,,yes,yes,yes,yes,no,Veeralin LN unwashed; after hut trial; pyrethroid resistant field-caught; mortality is CM per Table 2; PBO net; CI 73.3-94.2
+pmid:33172495,cone,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,76,,,,none,,yes,yes,yes,yes,no,Veeralin LN 20 washes; after hut trial; pyrethroid resistant field-caught; mortality is CM per Table 2; PBO net; CI 61.8-86.9
+pmid:33172495,cone,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,72,,,,none,,yes,yes,yes,yes,no,MAGNet LN unwashed; after hut trial; pyrethroid resistant field-caught; mortality is CM per Table 2; positive control; CI 57.5-83.8
+pmid:33172495,cone,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,78,,,,none,,yes,yes,yes,yes,no,MAGNet LN 20 washes; after hut trial; pyrethroid resistant field-caught; mortality is CM per Table 2; CI 64.0-88.5
+pmid:33172495,cone,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,68,,,,none,,yes,yes,yes,yes,no,Veeralin LN 25 washes; after hut trial; pyrethroid resistant field-caught; mortality is CM per Table 2; PBO net; CI 53.3-80.5
+pmid:33172495,cone,,,,,,,,,,,,,An. culicifacies,mosquito,none,,,3,24,Odisha,Malkangiri,,50,0,,,,none,,yes,yes,yes,yes,no,Untreated polyester net; after hut trial; pyrethroid resistant field-caught; mortality is CM per Table 2; negative control; CI 0.0-7.1
+pmid:33172495,cone,,,,,,,,,,,,,An. jeyporiensis,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,100,,,,none,,yes,yes,yes,yes,no,Veeralin LN unwashed; after hut trial; pyrethroid susceptible field-caught; mortality is CM per Table 2
+pmid:33172495,cone,,,,,,,,,,,,,An. jeyporiensis,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,100,,,,none,,yes,yes,yes,yes,no,Veeralin LN 20 washes; after hut trial; pyrethroid susceptible field-caught; mortality is CM per Table 2
+pmid:33172495,cone,,,,,,,,,,,,,An. jeyporiensis,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,100,,,,none,,yes,yes,yes,yes,no,MAGNet LN unwashed; after hut trial; pyrethroid susceptible field-caught; mortality is CM per Table 2
+pmid:33172495,cone,,,,,,,,,,,,,An. jeyporiensis,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,100,,,,none,,yes,yes,yes,yes,no,MAGNet LN 20 washes; after hut trial; pyrethroid susceptible field-caught; mortality is CM per Table 2
+pmid:33172495,cone,,,,,,,,,,,,,An. jeyporiensis,mosquito,alpha-cypermethrin,,,3,24,Odisha,Malkangiri,,50,100,,,,none,,yes,yes,yes,yes,no,Veeralin LN 25 washes; after hut trial; pyrethroid susceptible field-caught; mortality is CM per Table 2
+pmid:33172495,cone,,,,,,,,,,,,,An. jeyporiensis,mosquito,none,,,3,24,Odisha,Malkangiri,,50,0,,,,none,,yes,yes,yes,yes,no,Untreated polyester net; after hut trial; pyrethroid susceptible field-caught; mortality is CM per Table 2

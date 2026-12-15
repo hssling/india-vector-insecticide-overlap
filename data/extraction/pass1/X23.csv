@@ -1,0 +1,10 @@
+paper,test_type,india,english,review,conference_abstract,preprint,multi_country,india_separable,field_population,cross_resistance,agri_household_use,eligibility,reason,species,vector_layer,active,concentration,diagnostic,exposure_min,holding_h,state,district,year,n_tested,mortality,control,rr50,author_status,mechanism_tested,mechanism_found,q_control_reported,q_abbott,q_n_adequate,q_standard,q_source_stated,notes
+pmid:35992676,paper,yes,yes,no,no,no,no,,yes,no,none,include,,,,,,,,,,,,,,,,,,,,,,,,
+pmid:35992676,who_tube,,,,,,,,yes,,,,,Ae. aegypti,mosquito,ddt,4%,yes,,,Puducherry,Puducherry,,300,3.7,0,,resistant,,,yes,no,yes,unclear,no,Wild-type (Pud) line from F1 of Puducherry ovitrap eggs; year not stated; exposure/holding times not stated.
+pmid:35992676,who_tube,,,,,,,,yes,,,,,Ae. aegypti,mosquito,malathion,0.8%,yes,,,Puducherry,Puducherry,,300,0.6,0,,resistant,,,yes,no,yes,unclear,no,Methods print 0.08% but Results/Table 5 print 0.8% (WHO dose); wild-type (Pud) F1.
+pmid:35992676,who_tube,,,,,,,,yes,,,,,Ae. aegypti,mosquito,deltamethrin,0.03%,yes,,,Puducherry,Puducherry,,280,83.2,0,,resistant,,,yes,no,yes,unclear,no,Wild-type (Pud) F1; 12 replicates.
+pmid:35992676,intensity,,,,,,,,yes,,,,,Ae. aegypti,mosquito,malathion,4%,no,,,Puducherry,Puducherry,,300,99.7,0,,,,,yes,no,yes,unclear,no,5x diagnostic concentration; wild-type (Pud) F1.
+pmid:35992676,intensity,,,,,,,,yes,,,,,Ae. aegypti,mosquito,deltamethrin,0.15%,no,,,Puducherry,Puducherry,,300,100,0,,,,,yes,no,yes,unclear,no,5x diagnostic concentration; wild-type (Pud) F1.
+pmid:35992676,larval_diagnostic,,,,,,,,yes,,,,,Ae. aegypti,mosquito,temephos,0.02mg/L,yes,,,Puducherry,Puducherry,,,,,,resistant,,,no,no,unclear,unclear,no,Mortality for wild-type not given separately; text gives 61.0-70.0% across the two Wolbachia lines and wild line; n not stated.
+pmid:22332021,paper,yes,yes,no,no,no,no,,no,no,none,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,
+pmid:40476664,paper,yes,yes,no,no,no,no,,yes,no,none,exclude,no_eligible_test,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,257 @@
+key,field,pass1,pass2
+pmid:21266037|Anopheles stephensi Goa strain||bendiocarb|0.1%|||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Goa strain||chlorfenapyr|5%|||synergist#1,row,present,
+pmid:21266037|Anopheles stephensi Goa strain||chlorfenapyr|5%|||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Goa strain||ddt|4%|||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Goa strain||deltamethrin|0.05%|||synergist#1,row,present,
+pmid:21266037|Anopheles stephensi Goa strain||deltamethrin|0.05%|||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Goa strain||malathion|5%|||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Nadiad strain||bendiocarb|0.1%|nadiad||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Nadiad strain||chlorfenapyr|5%|nadiad||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Nadiad strain||ddt|4%|nadiad||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Nadiad strain||deltamethrin|0.05%|nadiad||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Nadiad strain||malathion|5%|nadiad||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Sonepat strain||bendiocarb|0.1%|sonepat||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Sonepat strain||chlorfenapyr|5%|sonepat||synergist#1,row,present,
+pmid:21266037|Anopheles stephensi Sonepat strain||chlorfenapyr|5%|sonepat||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Sonepat strain||ddt|4%|sonepat||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Sonepat strain||deltamethrin|0.05%|sonepat||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi Sonepat strain||malathion|5%|sonepat||who_tube#1,row,present,
+pmid:21266037|Anopheles stephensi||bendiocarb|0.1%|nadiad||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||bendiocarb|0.1%|sonepat||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||bendiocarb|0.1%|||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||chlorfenapyr|5%|nadiad||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||chlorfenapyr|5%|sonepat||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||chlorfenapyr|5%|||synergist#1,row,,present
+pmid:21266037|Anopheles stephensi||chlorfenapyr|5%|||synergist#2,row,,present
+pmid:21266037|Anopheles stephensi||chlorfenapyr|5%|||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||ddt|4%|nadiad||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||ddt|4%|sonepat||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||ddt|4%|||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||deltamethrin|0.05%|nadiad||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||deltamethrin|0.05%|sonepat||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||deltamethrin|0.05%|||synergist#1,row,,present
+pmid:21266037|Anopheles stephensi||deltamethrin|0.05%|||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||malathion|5%|nadiad||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||malathion|5%|sonepat||who_tube#1,row,,present
+pmid:21266037|Anopheles stephensi||malathion|5%|||who_tube#1,row,,present
+pmid:22561626|Anopheles culicifacies||alpha-cypermethrin|0.1%|sundargarh||who_tube#1,row,present,
+pmid:22561626|Anopheles culicifacies||alpha-cypermethrin|25mg/m2|sundargarh||cone#1,row,present,
+pmid:22561626|Anopheles culicifacies||alphacypermethrin|0.1%|sundargarh||who_tube#1,row,,present
+pmid:22561626|Anopheles culicifacies||alphacypermethrin|25mg/m2|sundargarh||cone#1,row,,present
+pmid:22561626|Anopheles culicifacies||ddt|1g/m2|sundargarh||cone#1,diagnostic,,no
+pmid:22561626|Anopheles culicifacies||ddt|1g/m2|sundargarh||cone#1,author_status,failed,resistant
+pmid:22561626|Anopheles fluviatilis||alpha-cypermethrin|0.1%|sundargarh||who_tube#1,row,present,
+pmid:22561626|Anopheles fluviatilis||alphacypermethrin|0.1%|sundargarh||who_tube#1,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|alipur||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|ashram||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|azadpur||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|badarpur||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|bara hindu rao||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|base hospital||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|cannt. place||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|chanakyapuri||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|civil lines||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi gate||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#1,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#10,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#11,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#12,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#13,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#14,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#15,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#16,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#17,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#18,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#19,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#2,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#20,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#21,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#22,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#23,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#24,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#25,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#26,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#27,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#28,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#29,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#3,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#30,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#31,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#32,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#33,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#34,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#35,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#36,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#37,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#38,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#39,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#4,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#5,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#6,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#7,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#8,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|delhi||larval_diagnostic#9,row,,present
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|dilshad garden||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|east of kailash||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|gulabi bagh||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|janak puri||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|kamala market||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|kashmiri gate||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|mahipalpur||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|mayur vihar||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|meharuli||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|moti bagh||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|nand nagari||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|narayana||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|narela||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|nirman vihar||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|paharganj||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|palam||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|paschim vihar||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|pitampura||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|pusa road||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|r.k. puram||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|rohini||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|sadar bazar||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|sant nagar||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|shahabad dairy||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|shahdara||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|sonia vihar||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|subroto park||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|tughlakabad||larval_diagnostic#1,row,present,
+pmid:23698487|Culex quinquefasciatus||temephos|0.02mg/l|vikaspuri||larval_diagnostic#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||ddt|4%|chilka||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||ddt|4%|chilka||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||ddt|4%|chilka||who_tube#3,row,present,
+pmid:36730315|Anopheles subpictus Form A||ddt|4%|chilka||who_tube#4,row,present,
+pmid:36730315|Anopheles subpictus Form A||ddt|4%|nuh||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||ddt|4%|nuh||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||ddt|4%|puducherry||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||ddt|4%|puducherry||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||deltamethrin|0.05%|chilka||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||deltamethrin|0.05%|chilka||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||deltamethrin|0.05%|chilka||who_tube#3,row,present,
+pmid:36730315|Anopheles subpictus Form A||deltamethrin|0.05%|chilka||who_tube#4,row,present,
+pmid:36730315|Anopheles subpictus Form A||deltamethrin|0.05%|nuh||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||deltamethrin|0.05%|nuh||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||deltamethrin|0.05%|puducherry||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||deltamethrin|0.05%|puducherry||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||permethrin|0.75%|chilka||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||permethrin|0.75%|chilka||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||permethrin|0.75%|chilka||who_tube#3,row,present,
+pmid:36730315|Anopheles subpictus Form A||permethrin|0.75%|chilka||who_tube#4,row,present,
+pmid:36730315|Anopheles subpictus Form A||permethrin|0.75%|nuh||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||permethrin|0.75%|nuh||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||permethrin|0.75%|puducherry||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||permethrin|0.75%|puducherry||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form A||||chilka||mechanism_only#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||||nuh||mechanism_only#1,row,present,
+pmid:36730315|Anopheles subpictus Form A||||puducherry||mechanism_only#1,row,present,
+pmid:36730315|Anopheles subpictus Form B||ddt|4%|chilka||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form B||ddt|4%|chilka||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form B||ddt|4%|chilka||who_tube#3,row,present,
+pmid:36730315|Anopheles subpictus Form B||ddt|4%|chilka||who_tube#4,row,present,
+pmid:36730315|Anopheles subpictus Form B||ddt|4%|puducherry||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form B||ddt|4%|puducherry||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form B||deltamethrin|0.05%|chilka||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form B||deltamethrin|0.05%|chilka||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form B||deltamethrin|0.05%|chilka||who_tube#3,row,present,
+pmid:36730315|Anopheles subpictus Form B||deltamethrin|0.05%|chilka||who_tube#4,row,present,
+pmid:36730315|Anopheles subpictus Form B||deltamethrin|0.05%|puducherry||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form B||deltamethrin|0.05%|puducherry||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form B||permethrin|0.75%|chilka||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form B||permethrin|0.75%|chilka||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form B||permethrin|0.75%|chilka||who_tube#3,row,present,
+pmid:36730315|Anopheles subpictus Form B||permethrin|0.75%|chilka||who_tube#4,row,present,
+pmid:36730315|Anopheles subpictus Form B||permethrin|0.75%|puducherry||who_tube#1,row,present,
+pmid:36730315|Anopheles subpictus Form B||permethrin|0.75%|puducherry||who_tube#2,row,present,
+pmid:36730315|Anopheles subpictus Form B||||chilka||mechanism_only#1,row,present,
+pmid:36730315|Anopheles subpictus Form B||||puducherry||mechanism_only#1,row,present,
+pmid:36730315|Anopheles subpictus form A||ddt|4%|chilka lake (villages)||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||ddt|4%|chilka lake (villages)||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||ddt|4%|chilka lake (villages)||who_tube#3,row,,present
+pmid:36730315|Anopheles subpictus form A||ddt|4%|chilka lake (villages)||who_tube#4,row,,present
+pmid:36730315|Anopheles subpictus form A||ddt|4%|nuh||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||ddt|4%|nuh||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||ddt|4%|puducherry||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||ddt|4%|puducherry||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||deltamethrin|0.05%|chilka lake (villages)||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||deltamethrin|0.05%|chilka lake (villages)||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||deltamethrin|0.05%|chilka lake (villages)||who_tube#3,row,,present
+pmid:36730315|Anopheles subpictus form A||deltamethrin|0.05%|chilka lake (villages)||who_tube#4,row,,present
+pmid:36730315|Anopheles subpictus form A||deltamethrin|0.05%|nuh||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||deltamethrin|0.05%|nuh||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||deltamethrin|0.05%|puducherry||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||deltamethrin|0.05%|puducherry||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||permethrin|0.75%|chilka lake (villages)||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||permethrin|0.75%|chilka lake (villages)||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||permethrin|0.75%|chilka lake (villages)||who_tube#3,row,,present
+pmid:36730315|Anopheles subpictus form A||permethrin|0.75%|chilka lake (villages)||who_tube#4,row,,present
+pmid:36730315|Anopheles subpictus form A||permethrin|0.75%|nuh||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||permethrin|0.75%|nuh||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||permethrin|0.75%|puducherry||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form A||permethrin|0.75%|puducherry||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form A||||chilka lake (villages)||mechanism_only#1,row,,present
+pmid:36730315|Anopheles subpictus form A||||nuh||mechanism_only#1,row,,present
+pmid:36730315|Anopheles subpictus form A||||puducherry||mechanism_only#1,row,,present
+pmid:36730315|Anopheles subpictus form B||ddt|4%|chilka lake (villages)||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form B||ddt|4%|chilka lake (villages)||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form B||ddt|4%|chilka lake (villages)||who_tube#3,row,,present
+pmid:36730315|Anopheles subpictus form B||ddt|4%|chilka lake (villages)||who_tube#4,row,,present
+pmid:36730315|Anopheles subpictus form B||ddt|4%|puducherry||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form B||ddt|4%|puducherry||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form B||deltamethrin|0.05%|chilka lake (villages)||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form B||deltamethrin|0.05%|chilka lake (villages)||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form B||deltamethrin|0.05%|chilka lake (villages)||who_tube#3,row,,present
+pmid:36730315|Anopheles subpictus form B||deltamethrin|0.05%|chilka lake (villages)||who_tube#4,row,,present
+pmid:36730315|Anopheles subpictus form B||deltamethrin|0.05%|puducherry||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form B||deltamethrin|0.05%|puducherry||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form B||permethrin|0.75%|chilka lake (villages)||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form B||permethrin|0.75%|chilka lake (villages)||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form B||permethrin|0.75%|chilka lake (villages)||who_tube#3,row,,present
+pmid:36730315|Anopheles subpictus form B||permethrin|0.75%|chilka lake (villages)||who_tube#4,row,,present
+pmid:36730315|Anopheles subpictus form B||permethrin|0.75%|puducherry||who_tube#1,row,,present
+pmid:36730315|Anopheles subpictus form B||permethrin|0.75%|puducherry||who_tube#2,row,,present
+pmid:36730315|Anopheles subpictus form B||||chilka lake (villages)||mechanism_only#1,row,,present
+pmid:36730315|Anopheles subpictus form B||||puducherry||mechanism_only#1,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#1,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#10,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#11,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#12,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#13,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#14,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#15,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#16,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#17,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#18,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#19,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#2,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#20,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#3,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#4,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#5,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#6,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#7,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#8,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3ug/ml|muzaffarpur||cdc_bottle#9,row,present,
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#1,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#10,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#11,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#12,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#13,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#14,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#15,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#16,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#17,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#18,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#19,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#2,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#20,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#3,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#4,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#5,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#6,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#7,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#8,row,,present
+pmid:39639391|Phlebotomus argentipes||alpha-cypermethrin|3µg/ml|muzaffarpur||cdc_bottle#9,row,,present

@@ -20,8 +20,8 @@ COMPARED_PAPER = ["eligibility"]
 COMPARED_TEST = ["year", "diagnostic", "n_tested", "mortality", "control", "rr50", "author_status", "state"]
 NUMERIC = ["exposure_min", "holding_h", "year", "n_tested", "mortality", "control", "rr50"]
 FREE = {"notes", "reason", "author_status", "mechanism_found"}
-LISTS = {"state", "district"}  # several values separated by ";"
-SHORT = 40
+LISTS = {"state", "district", "mechanism_tested", "active"}  # several values separated by ";"
+SHORT = 50  # longest real code seen: "bacillus thuringiensis israelensis IPS-82"
 YES = ("yes", "y", "true", "1")
 
 
@@ -220,3 +220,15 @@ def readable(status, pre_read):
     decided = set(pre_read.key)
     ok = (status.source != "not_obtained") & (status.chars.astype(int) >= MIN_CHARS) & ~status.key.isin(decided)
     return list(status[ok].key)
+
+
+def row_log(disagreements, settled):
+    """Log rows for tests only one reader wrote: "keep" when the re-reader's settled rows contain that test (same
+    paper and record key without the year), otherwise "drop"."""
+    _, tests = split(settled)
+    have = set(_keyed(tests).key) if len(tests) else set()
+    rows = disagreements[disagreements.field == "row"].copy()
+    rows["decision"] = ["keep" if k in have else "drop" for k in rows.key]
+    rows["reason"] = "settled from the full text: the re-reader's rows for this paper " + rows.decision.map(
+        {"keep": "include this test", "drop": "do not include this test"})
+    return rows.reset_index(drop=True)

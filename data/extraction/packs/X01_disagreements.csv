@@ -1,0 +1,71 @@
+key,field,pass1,pass2
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|mahabubnagar||who_tube#3,year,1987,1986
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|mahabubnagar||who_tube#3,n_tested,119,79
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|mahabubnagar||who_tube#3,mortality,52,77
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|mahabubnagar||who_tube#4,year,1986,1985
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|mahabubnagar||who_tube#4,n_tested,79,100
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|mahabubnagar||who_tube#4,mortality,77,94.5
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|mahabubnagar||who_tube#5,row,present,
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|surat||who_tube#4,n_tested,144,226
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|surat||who_tube#4,mortality,16.5,26
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|surat||who_tube#5,row,present,
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|warangal||who_tube#3,year,1987,1986
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|warangal||who_tube#3,n_tested,66,122
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|warangal||who_tube#3,mortality,15,57
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|warangal||who_tube#4,n_tested,127,727
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|warangal||who_tube#4,mortality,49,
+pmid:1895083|Anopheles culicifacies s.l.||malathion|5%|warangal||who_tube#5,row,present,
+pmid:19594947|Anopheles culicifacies s.l. ( s.l.|B|||surat||mechanism_only#1,row,present,
+pmid:19594947|Anopheles culicifacies s.l.||||surat||mechanism_only#1,row,,present
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|15mg/m2|koraput||cone#1,year,,2011
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|15mg/m2|koraput||cone#1,author_status,WHOPES criteria met,passed WHOPES criteria
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|15mg/m2|koraput||cone#2,year,,2011
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|15mg/m2|koraput||cone#2,author_status,WHOPES criteria met,passed WHOPES criteria
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|15mg/m2|koraput||cone#3,year,,2011
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|15mg/m2|koraput||cone#3,author_status,WHOPES criteria met,passed WHOPES criteria
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|50mg/m2|koraput||cone#1,year,,2011
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|50mg/m2|koraput||cone#1,author_status,WHOPES criteria met,passed WHOPES criteria
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|50mg/m2|koraput||cone#2,year,,2011
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|50mg/m2|koraput||cone#2,author_status,WHOPES criteria met,passed WHOPES criteria
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|50mg/m2|koraput||cone#3,year,,2011
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|50mg/m2|koraput||cone#3,author_status,WHOPES criteria met,passed WHOPES criteria
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|50mg/m2|koraput||cone#4,year,,2011
+pmid:28125134|Anopheles fluviatilis||lambda-cyhalothrin|50mg/m2|koraput||cone#4,author_status,WHOPES criteria met,passed WHOPES criteria
+pmid:28125134|Anopheles stephensi||lambda-cyhalothrin|50mg/m2|koraput||cone#1,year,,2011
+pmid:28125134|Anopheles stephensi||lambda-cyhalothrin|50mg/m2|koraput||cone#1,author_status,24/30 nets passed WHOPES,80 percent of nets passed
+pmid:28125134|Anopheles stephensi||lambda-cyhalothrin|50mg/m2|koraput||cone#2,year,,2011
+pmid:28125134|Anopheles stephensi||lambda-cyhalothrin|50mg/m2|koraput||cone#2,author_status,58.8% nets passed WHOPES,56 percent of nets passed
+pmid:28125134|Anopheles stephensi||lambda-cyhalothrin|50mg/m2|koraput||cone#3,year,,2011
+pmid:28125134|Anopheles stephensi||lambda-cyhalothrin|50mg/m2|koraput||cone#3,author_status,WHOPES criteria met,passed WHOPES criteria
+pmid:33806071|Anopheles culicifacies s.l.||alpha-cypermethrin|0.05%|bastar||who_tube#1,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||alpha-cypermethrin|0.05%|bastar||who_tube#2,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||alpha-cypermethrin|0.05%|korea||who_tube#1,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||alpha-cypermethrin|0.05%|korea||who_tube#2,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||alpha-cypermethrin|0.05%|korea||who_tube#3,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||ddt|4%|bastar||who_tube#1,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||ddt|4%|korea||who_tube#1,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||ddt|4%|korea||who_tube#2,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||deltamethrin|0.05%|bastar||who_tube#1,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||deltamethrin|0.05%|bastar||who_tube#2,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||deltamethrin|0.05%|korea||who_tube#1,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||deltamethrin|0.05%|korea||who_tube#2,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||deltamethrin|0.05%|korea||who_tube#3,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||malathion|5%|bastar||who_tube#1,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||malathion|5%|korea||who_tube#1,row,present,
+pmid:33806071|Anopheles culicifacies s.l.||malathion|5%|korea||who_tube#2,row,present,
+pmid:33806071|Anopheles culicifacies||alpha-cypermethrin|0.05%|bastar||who_tube#1,row,,present
+pmid:33806071|Anopheles culicifacies||alpha-cypermethrin|0.05%|bastar||who_tube#2,row,,present
+pmid:33806071|Anopheles culicifacies||alpha-cypermethrin|0.05%|korea||who_tube#1,row,,present
+pmid:33806071|Anopheles culicifacies||alpha-cypermethrin|0.05%|korea||who_tube#2,row,,present
+pmid:33806071|Anopheles culicifacies||alpha-cypermethrin|0.05%|korea||who_tube#3,row,,present
+pmid:33806071|Anopheles culicifacies||ddt|4%|bastar||who_tube#1,row,,present
+pmid:33806071|Anopheles culicifacies||ddt|4%|korea||who_tube#1,row,,present
+pmid:33806071|Anopheles culicifacies||ddt|4%|korea||who_tube#2,row,,present
+pmid:33806071|Anopheles culicifacies||deltamethrin|0.05%|bastar||who_tube#1,row,,present
+pmid:33806071|Anopheles culicifacies||deltamethrin|0.05%|bastar||who_tube#2,row,,present
+pmid:33806071|Anopheles culicifacies||deltamethrin|0.05%|korea||who_tube#1,row,,present
+pmid:33806071|Anopheles culicifacies||deltamethrin|0.05%|korea||who_tube#2,row,,present
+pmid:33806071|Anopheles culicifacies||deltamethrin|0.05%|korea||who_tube#3,row,,present
+pmid:33806071|Anopheles culicifacies||malathion|5%|bastar||who_tube#1,row,,present
+pmid:33806071|Anopheles culicifacies||malathion|5%|korea||who_tube#1,row,,present
+pmid:33806071|Anopheles culicifacies||malathion|5%|korea||who_tube#2,row,,present

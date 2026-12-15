@@ -1,0 +1,24 @@
+key,field,pass1,pass2
+doi:10.21203/rs.3.rs-148764/v1|Anopheles culicifacies||alpha-cypermethrin||keshkal||who_tube#1,row,,present
+doi:10.21203/rs.3.rs-148764/v1|Anopheles culicifacies||bendiocarb|0.1%|keshkal||who_tube#1,row,,present
+doi:10.21203/rs.3.rs-148764/v1|Anopheles culicifacies||bendiocarb|0.1%|kondagaon||who_tube#1,row,present,
+doi:10.21203/rs.3.rs-148764/v1|Anopheles culicifacies||ddt||keshkal||who_tube#1,row,,present
+doi:10.21203/rs.3.rs-148764/v1|Anopheles culicifacies||deltamethrin|0.05%|keshkal||who_tube#1,row,,present
+doi:10.21203/rs.3.rs-148764/v1|Anopheles culicifacies||deltamethrin|0.05%|kondagaon||who_tube#1,row,present,
+doi:10.21203/rs.3.rs-148764/v1|Anopheles culicifacies||malathion||keshkal||who_tube#1,row,,present
+pmid:24521646|Ma. indiana||ddt|4%|sibsagar||who_tube#1,row,,present
+pmid:24521646|Ma. indiana||deltamethrin|0.05%|sibsagar||who_tube#1,row,,present
+pmid:24521646|Ma. uniformis||ddt|4%|sibsagar||who_tube#1,row,,present
+pmid:24521646|Ma. uniformis||deltamethrin|0.05%|sibsagar||who_tube#1,row,,present
+pmid:24981885|Aedes albopictus||ddt|4%|military station area||who_tube#1,row,present,
+pmid:24981885|Aedes albopictus||deltamethrin|0.05%|military station area||who_tube#1,row,present,
+pmid:24981885|Aedes albopictus||malathion|5%|military station area||who_tube#1,row,present,
+pmid:24981885|Aedes albopictus||temephos||military station area||larval_rr50#1,row,present,
+pmid:24981885|St. albopicta||ddt|4%|||who_tube#1,row,,present
+pmid:24981885|St. albopicta||deltamethrin|0.05%|||who_tube#1,row,,present
+pmid:24981885|St. albopicta||malathion|5%|||who_tube#1,row,,present
+pmid:24981885|St. albopicta||temephos|0.0035mg/l|||larval_rr50#1,row,,present
+pmid:7997809|Aedes albopictus (field)||alpha-cypermethrin||||who_tube#1,row,present,
+pmid:7997809|Aedes albopictus (field)||alphamethrin||||who_tube#1,row,,present
+pmid:7997809|Culex quinquefasciatus (field)||alpha-cypermethrin||||who_tube#1,row,present,
+pmid:7997809|Culex quinquefasciatus (field)||alphamethrin||||who_tube#1,row,,present

@@ -1,0 +1,32 @@
+key,field,pass1,pass2
+pmid:31439002|Phlebotomus argentipes||alpha-cypermethrin|0.05%|vaishali||who_tube#1,year,2015,
+pmid:31439002|Phlebotomus argentipes||alpha-cypermethrin|25mg/m2|vaishali||cone#1,author_status,residual efficacy below WHO 80%,
+pmid:31439002|Phlebotomus argentipes||alpha-cypermethrin|25mg/m2|vaishali||cone#2,author_status,residual efficacy below WHO 80%,
+pmid:31439002|Phlebotomus argentipes||alpha-cypermethrin|25mg/m2|vaishali||cone#3,author_status,satisfactory residual efficacy,
+pmid:31439002|Phlebotomus argentipes||ddt|1g/m2|vaishali||cone#1,author_status,residual efficacy below WHO 80%,
+pmid:31439002|Phlebotomus argentipes||ddt|1g/m2|vaishali||cone#2,author_status,residual efficacy below WHO 80%,
+pmid:31439002|Phlebotomus argentipes||ddt|1g/m2|vaishali||cone#3,author_status,residual efficacy below WHO 80%,
+pmid:31439002|Phlebotomus argentipes||ddt|4%|vaishali||who_tube#1,year,2015,
+pmid:37038509|Anopheles culicifacies s.l.||alpha-cypermethrin|0.05%|kheda||who_tube#1,year,2017,
+pmid:37038509|Anopheles culicifacies s.l.||alpha-cypermethrin|0.05%|panchmahal||who_tube#1,year,2017,
+pmid:37038509|Anopheles culicifacies s.l.||deltamethrin|0.05%|kheda||who_tube#1,year,2017,
+pmid:37038509|Anopheles culicifacies s.l.||deltamethrin|0.05%|panchmahal||who_tube#1,year,2017,
+pmid:37038509|Anopheles culicifacies s.l.||deltamethrin|0.05%|panchmahal||who_tube#1,author_status,not stated,
+pmid:37038509|Anopheles culicifacies s.l.||malathion|5%|kheda||who_tube#1,year,2017,
+pmid:37038509|Anopheles culicifacies s.l.||malathion|5%|panchmahal||who_tube#1,year,2017,
+pmid:37038509|Anopheles culicifacies s.l.||permethrin|0.75%|kheda||who_tube#1,year,2017,
+pmid:37038509|Anopheles culicifacies s.l.||permethrin|0.75%|kheda||who_tube#1,author_status,not stated,
+pmid:37038509|Anopheles culicifacies s.l.||permethrin|0.75%|panchmahal||who_tube#1,year,2017,
+pmid:37038509|Anopheles culicifacies s.l.||permethrin|0.75%|panchmahal||who_tube#1,author_status,not stated,
+pmid:41827045|Culex quinquefasciatus||cyphenothrin|lc50=0.286mg/l|alipurduar||larval_rr50#1,row,,present
+pmid:41827045|Culex quinquefasciatus||cyphenothrin|lc50=0.644mg/l|alipurduar||larval_rr50#1,row,,present
+pmid:41827045|Culex quinquefasciatus||cyphenothrin|lc50=0.766mg/l|uttar dinajpur||larval_rr50#1,row,,present
+pmid:41827045|Culex quinquefasciatus||cyphenothrin|lc50=1.071mg/l|uttar dinajpur||larval_rr50#1,row,,present
+pmid:41827045|Culex quinquefasciatus||cyphenothrin||alipurduar||larval_rr50#1,row,present,
+pmid:41827045|Culex quinquefasciatus||cyphenothrin||alipurduar||larval_rr50#2,row,present,
+pmid:41827045|Culex quinquefasciatus||cyphenothrin||uttar dinajpur||larval_rr50#1,row,present,
+pmid:41827045|Culex quinquefasciatus||cyphenothrin||uttar dinajpur||larval_rr50#2,row,present,
+pmid:41827045|Culex quinquefasciatus||||alipurduar||mechanism_only#1,row,,present
+pmid:41827045|Culex quinquefasciatus||||alipurduar||mechanism_only#2,row,,present
+pmid:41827045|Culex quinquefasciatus||||uttar dinajpur||mechanism_only#1,row,,present
+pmid:41827045|Culex quinquefasciatus||||uttar dinajpur||mechanism_only#2,row,,present

@@ -1,0 +1,22 @@
+key,field,pass1,pass2
+pmid:39260695,eligibility,exclude,include
+pmid:11804456|Anopheles culicifacies||ddt|4%|shahbad daulatpur colony (rohini zone)||who_tube#1,row,present,
+pmid:11804456|Anopheles culicifacies||ddt|4%|shahbad daulatpur colony||who_tube#1,row,,present
+pmid:11804456|Anopheles stephensi||ddt|4%|shahbad daulatpur colony (rohini zone)||who_tube#1,row,present,
+pmid:11804456|Anopheles stephensi||ddt|4%|shahbad daulatpur colony||who_tube#1,row,,present
+pmid:28414744|Phlebotomus argentipes||alpha-cypermethrin|0.05%|patna;vaishali||who_tube#1,row,,present
+pmid:28414744|Phlebotomus argentipes||alpha-cypermethrin|0.05%|||who_tube#1,row,present,
+pmid:28414744|Phlebotomus argentipes||ddt|4%|patna;vaishali||who_tube#1,row,,present
+pmid:28414744|Phlebotomus argentipes||ddt|4%|||who_tube#1,row,present,
+pmid:28414744|Phlebotomus argentipes||deltamethrin|0.05%|patna;vaishali||who_tube#1,row,,present
+pmid:28414744|Phlebotomus argentipes||deltamethrin|0.05%|||who_tube#1,row,present,
+pmid:28414744|Phlebotomus argentipes||||patna;vaishali||mechanism_only#1,row,,present
+pmid:28414744|Phlebotomus argentipes||||patna||mechanism_only#1,row,present,
+pmid:28414744|Phlebotomus argentipes||||vaishali||mechanism_only#1,row,present,
+pmid:39260695|Anopheles stephensi||deltamethrin|0.05%|chennai||who_tube#1,row,,present
+pmid:39260695|Anopheles stephensi||deltamethrin|0.05%|mewat||who_tube#1,row,,present
+pmid:39260695|Anopheles stephensi||deltamethrin|0.05%|||who_tube#1,row,,present
+pmid:39260695|Anopheles stephensi||malathion|5%|chennai||who_tube#1,row,,present
+pmid:39260695|Anopheles stephensi||malathion|5%|mewat||who_tube#1,row,,present
+pmid:39260695|Anopheles stephensi||malathion|5%|||who_tube#1,row,,present
+pmid:39260695|Anopheles stephensi||||mewat;chennai||mechanism_only#1,row,,present

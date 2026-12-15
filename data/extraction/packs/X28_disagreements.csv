@@ -1,0 +1,32 @@
+key,field,pass1,pass2
+pmid:27010649|Anopheles vagus||lambda-cyhalothrin|0.05%|sonitpur||who_tube#1,author_status,resistant,susceptible
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.05%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#1,diagnostic,yes,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.05%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#2,diagnostic,yes,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.05%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#3,diagnostic,yes,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.05%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#4,diagnostic,yes,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.0675%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#1,diagnostic,no,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.0675%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#2,diagnostic,no,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.0675%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#3,diagnostic,no,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.0675%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#4,diagnostic,no,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.1%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#1,diagnostic,no,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.1%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#2,diagnostic,no,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.1%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#3,diagnostic,no,
+pmid:34370731|Phlebotomus argentipes||alpha-cypermethrin|0.1%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#4,diagnostic,no,
+pmid:34370731|Phlebotomus argentipes||bendiocarb|0.1%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#1,year,,2017
+pmid:34370731|Phlebotomus argentipes||bendiocarb|0.1%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#2,year,,2016
+pmid:34370731|Phlebotomus argentipes||bendiocarb|0.1%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#3,year,,2018
+pmid:34370731|Phlebotomus argentipes||deltamethrin|0.05%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#1,year,,2017
+pmid:34370731|Phlebotomus argentipes||deltamethrin|0.05%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#2,year,,2016
+pmid:34370731|Phlebotomus argentipes||deltamethrin|0.05%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#3,year,,2018
+pmid:34370731|Phlebotomus argentipes||malathion|5%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#1,year,,2016
+pmid:34370731|Phlebotomus argentipes||malathion|5%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#2,year,,2017
+pmid:34370731|Phlebotomus argentipes||malathion|5%|darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||who_tube#3,year,,2018
+pmid:42057786|Aedes aegypti||alpha-cypermethrin|0.05%|kathirkamam||who_tube#1,diagnostic,,yes
+pmid:42057786|Aedes aegypti||alpha-cypermethrin|0.05%|kosapalayam||who_tube#1,diagnostic,,yes
+pmid:42057786|Aedes aegypti||alpha-cypermethrin|0.05%|lawspet||who_tube#1,diagnostic,,yes
+pmid:42057786|Aedes aegypti||alpha-cypermethrin|0.05%|||who_tube#1,row,,present
+pmid:42057786|Aedes aegypti||alpha-cypermethrin|0.05%|||who_tube#2,row,,present
+pmid:42057786|Aedes aegypti||alpha-cypermethrin|0.05%|||who_tube#3,row,,present
+pmid:43010077|Aedes aegypti||||bengaluru urban;chennai||mechanism_only#1,row,,present
+pmid:43010077|Aedes aegypti||||bengaluru urban||mechanism_only#1,row,present,
+pmid:43010077|Aedes aegypti||||chennai||mechanism_only#1,row,present,

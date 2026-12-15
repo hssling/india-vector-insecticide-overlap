@@ -1,0 +1,34 @@
+key,field,pass1,pass2
+pmid:16642785|Aedes aegypti||ddt|4%|east godavari||who_tube#1,author_status,,not stated
+pmid:16642785|Aedes aegypti||fenitrothion|0.025mg/l|east godavari||larval_diagnostic#1,author_status,,not stated
+pmid:16642785|Aedes aegypti||fenitrothion|0.125mg/l|east godavari||larval_diagnostic#1,author_status,,not stated
+pmid:16642785|Aedes aegypti||malathion|0.125mg/l|east godavari||larval_diagnostic#1,author_status,,not stated
+pmid:16642785|Aedes aegypti||malathion|3.125mg/l|east godavari||larval_diagnostic#1,author_status,,not stated
+pmid:16642785|Culex quinquefasciatus||ddt|4%|east godavari||who_tube#1,author_status,resistant,not responding to recommended dose (authors)
+pmid:16642785|Culex quinquefasciatus||fenitrothion|0.025mg/l|east godavari||larval_diagnostic#1,author_status,,not stated
+pmid:16642785|Culex quinquefasciatus||fenitrothion|0.125mg/l|east godavari||larval_diagnostic#1,author_status,,not stated
+pmid:16642785|Culex quinquefasciatus||malathion|0.125mg/l|east godavari||larval_diagnostic#1,author_status,,not stated
+pmid:16642785|Culex quinquefasciatus||malathion|3.125mg/l|east godavari||larval_diagnostic#1,author_status,,not stated
+pmid:16642785|Culex quinquefasciatus||malathion|5%|east godavari||who_tube#1,author_status,resistant,not responding to recommended dose (authors)
+pmid:21811510|Phlebotomus argentipes||ddt|4%|muzaffarpur;vaishali;samastipur||who_tube#1,row,,present
+pmid:21811510|Phlebotomus argentipes||ddt|4%|||who_tube#1,row,present,
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#1,row,present,
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#2,row,present,
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#3,row,present,
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#4,row,present,
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#5,row,present,
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin||malkangiri||cone#1,row,,present
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin||malkangiri||cone#2,row,,present
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin||malkangiri||cone#3,row,,present
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin||malkangiri||cone#4,row,,present
+pmid:30841885|Anopheles fluviatilis||alpha-cypermethrin||malkangiri||cone#5,row,,present
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#1,row,present,
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#2,row,present,
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#3,row,present,
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#4,row,present,
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin|5.8g/kg|malkangiri||cone#5,row,present,
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#1,row,,present
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#2,row,,present
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#3,row,,present
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#4,row,,present
+pmid:30841885|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#5,row,,present

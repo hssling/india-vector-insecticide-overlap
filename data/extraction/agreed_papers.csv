@@ -1,0 +1,126 @@
+paper,test_type,india,english,review,conference_abstract,preprint,multi_country,india_separable,field_population,cross_resistance,agri_household_use,eligibility,reason,species,vector_layer,active,concentration,diagnostic,exposure_min,holding_h,state,district,year,n_tested,mortality,control,rr50,author_status,mechanism_tested,mechanism_found,q_control_reported,q_abbott,q_n_adequate,q_standard,q_source_stated,notes,key
+pmid:28125134,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:28125134
+pmid:19594947,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:19594947
+pmid:1895083,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:1895083
+pmid:33806071,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:33806071
+pmid:31873171,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:31873171
+pmid:41507985,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:41507985
+pmid:30409140,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:30409140
+pmid:20858290,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:20858290
+pmid:31158225,paper,no,yes,no,no,no,no,,no,no,,exclude,not_india,,,,,,,,,,,,,,,,,,,,,,,,pmid:31158225
+pmid:16642785,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:16642785
+pmid:30841885,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:30841885
+pmid:27308289,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:27308289
+pmid:21811510,paper,yes,yes,no,no,no,yes,yes,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:21811510
+doi:10.1101/740829,paper,yes,yes,no,no,yes,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,doi:10.1101/740829
+pmid:15332481,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:15332481
+pmid:33267870,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:33267870
+pmid:36506377,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:36506377
+pmid:37939123,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:37939123
+doi:10.1101/2024.12.04.626773,paper,yes,yes,no,no,yes,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,doi:10.1101/2024.12.04.626773
+pmid:11804456,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:11804456
+pmid:28414744,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:28414744
+doi:10.17638/03006097,paper,yes,yes,no,no,no,no,,yes,yes,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,Doctoral thesis (Liverpool 2016); An. stephensi from Alwar (Rajasthan) F1 tested pre-selection; DEL-selected lab line tested for cross-resistance.,doi:10.17638/03006097
+pmid:26905244,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:26905244
+doi:10.21203/rs.3.rs-148764/v1,paper,yes,yes,no,no,yes,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,doi:10.21203/rs.3.rs-148764/v1
+pmid:19820823,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:19820823
+pmid:7997809,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:7997809
+pmid:24521646,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:24521646
+pmid:24981885,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:24981885
+doi:10.21203/rs.3.rs-1850726/v2,paper,yes,yes,no,no,yes,yes,no,no,no,,exclude,no_eligible_test,,,,,,,,,,,,,,,,,,,,,,,,doi:10.21203/rs.3.rs-1850726/v2
+pmid:38223354,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:38223354
+pmid:20573246,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:20573246
+pmid:36670470,paper,yes,yes,no,no,no,yes,yes,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,"Multi-centre bottle assay method validation on susceptible laboratory colonies; Indian labs (VCRC, NIMR) used lab strains only.",pmid:36670470
+pmid:30986273,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:30986273
+pmid:39123254,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,Kdr genotyping only; IRS vs non-IRS villages compared (public health IRS).,pmid:39123254
+pmid:43171372,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:43171372
+pmid:28250251,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:28250251
+pmid:33172495,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:33172495
+pmid:32365060,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:32365060
+pmid:40057536,paper,yes,yes,no,no,no,no,,yes,no,,exclude,no_eligible_test,,,,,,,,,,,,,,,,,,,,,,,,pmid:40057536
+pmid:15669385,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:15669385
+pmid:27906961,paper,no,yes,yes,no,no,yes,no,no,no,,exclude,review,,,,,,,,,,,,,,,,,,,,,,,,pmid:27906961
+pmid:29279446,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:29279446
+pmid:7616173,paper,yes,yes,no,no,no,no,,yes,yes,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:7616173
+pmid:24718406,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:24718406
+doi:10.1101/2020.05.08.083949,paper,yes,yes,no,no,yes,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,doi:10.1101/2020.05.08.083949
+pmid:26905243,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:26905243
+pmid:32600469,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:32600469
+pmid:27439398,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:27439398
+pmid:25886449,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:25886449
+pmid:22682024,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:22682024
+doi:10.1101/2025.01.21.634214,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,doi:10.1101/2025.01.21.634214
+pmid:26905237,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:26905237
+pmid:37038509,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:37038509
+pmid:31439002,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:31439002
+pmid:41827045,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:41827045
+pmid:15669384,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:15669384
+pmid:25861478,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:25861478
+doi:10.1101/2025.08.05.668611,paper,yes,yes,no,no,yes,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,doi:10.1101/2025.08.05.668611
+pmid:31973734,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:31973734
+pmid:29309419,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:29309419
+pmid:3507531,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:3507531
+pmid:26022085,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:26022085
+pmid:21049013,paper,yes,yes,no,no,no,yes,yes,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:21049013
+pmid:33568145,paper,no,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:33568145
+pmid:35035491,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:35035491
+doi:10.21203/rs.3.rs-1433936/v1,paper,yes,yes,no,no,yes,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,doi:10.21203/rs.3.rs-1433936/v1
+pmid:40512720,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:40512720
+pmid:41309930,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:41309930
+pmid:41163207,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:41163207
+pmid:30348209,paper,yes,yes,no,no,no,yes,yes,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:30348209
+pmid:10777851,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,Larvae field-collected at Delhi zoo; adults reared from field larvae,pmid:10777851
+doi:10.1101/2024.12.11.627862,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,Text is the published PLOS NTD version; mechanism-only kdr genotyping; collection year not stated,doi:10.1101/2024.12.11.627862
+pmid:27391146,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,Plant-extract bioassays on laboratory-reared larvae from NCDC; no insecticide resistance test,pmid:27391146
+pmid:35953498,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,"Four populations NAX, SUK, BAG, MAT; F1 of field collection",pmid:35953498
+pmid:26354219,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,Susceptibility test plus cone bioassays on net and sprayed wall,pmid:26354219
+pmid:25420660,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,"42 villages 6 districts, Bihar, 2004-2007; village rows below",pmid:25420660
+pmid:37874391,paper,yes,yes,no,no,yes,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,Lab-selected permethrin strain of Cx. quinquefasciatus; gene expression only; no cross-resistance test.,pmid:37874391
+pmid:20539051,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:20539051
+pmid:37163529,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,CDC bottle bioassay on closed laboratory colony of P. argentipes (Muzaffarpur); baseline LC values only.,pmid:37163529
+pmid:42932040,paper,yes,yes,no,no,yes,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,F1 of field-collected larvae.,pmid:42932040
+pmid:41056312,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,WHO tube test only on laboratory-reared susceptible An. culicifacies A; SAP gene expression study.,pmid:41056312
+pmid:39737340,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,Borderline: diflubenzuron IE50 with verapamil synergist factor on wild-caught Delhi Ae. aegypti plus enzyme assays; no resistance ratio.,pmid:39737340
+pmid:40059629,paper,yes,yes,no,no,yes,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:40059629
+doi:10.1101/2022.09.28.509862,paper,yes,yes,no,no,yes,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,doi:10.1101/2022.09.28.509862
+pmid:35145175,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:35145175
+pmid:35992676,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:35992676
+pmid:22332021,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:22332021
+pmid:40476664,paper,yes,yes,no,no,no,no,,yes,no,,exclude,no_eligible_test,,,,,,,,,,,,,,,,,,,,,,,,pmid:40476664
+pmid:33312190,paper,yes,yes,no,no,no,yes,no,no,no,,exclude,no_eligible_test,,,,,,,,,,,,,,,,,,,,,,,,pmid:33312190
+pmid:31906924,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:31906924
+pmid:40555918,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:40555918
+pmid:25569164,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:25569164
+pmid:41918020,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:41918020
+pmid:21266037,paper,yes,yes,no,no,no,no,,yes,yes,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:21266037
+pmid:39639391,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:39639391
+pmid:23698487,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:23698487
+pmid:41254679,paper,yes,yes,yes,no,no,no,,,no,,exclude,review,,,,,,,,,,,,,,,,,,,,,,,,pmid:41254679
+pmid:36730315,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:36730315
+pmid:22561626,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:22561626
+pmid:39949897,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:39949897
+pmid:25742511,paper,,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:25742511
+pmid:29650424,paper,yes,yes,no,no,no,yes,yes,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:29650424
+pmid:36707886,paper,yes,yes,no,no,no,yes,,no,no,,exclude,no_eligible_test,,,,,,,,,,,,,,,,,,,,,,,Study protocol; net bio-efficacy tests on laboratory-reared strains only,pmid:36707886
+pmid:41152307,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,Olfactory gene study; deltamethrin tube test on laboratory-adapted An. stephensi strain only,pmid:41152307
+pmid:21870971,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,Tables 1-5 absent from text; ranges taken from running text,pmid:21870971
+pmid:42057786,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:42057786
+pmid:43010077,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:43010077
+pmid:27010649,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:27010649
+pmid:34370731,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:34370731
+pmid:28582562,paper,yes,yes,no,no,no,no,,,no,,exclude,no_eligible_test,,,,,,,,,,,,,,,,,,,,,,,,pmid:28582562
+pmid:28268096,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:28268096
+pmid:36249735,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:36249735
+pmid:38632650,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:38632650
+pmid:26082160,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:26082160
+pmid:34900604,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:34900604
+pmid:31141548,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:31141548
+pmid:20509922,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:20509922
+pmid:21401946,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:21401946
+pmid:36284104,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:36284104
+pmid:39592649,paper,yes,yes,no,no,no,no,,yes,no,,exclude,no_eligible_test,,,,,,,,,,,,,,,,,,,,,,,,pmid:39592649
+pmid:30199543,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:30199543
+pmid:35199631,paper,yes,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:35199631
+pmid:36281399,paper,no,yes,no,no,no,no,,no,no,,exclude,laboratory_strain,,,,,,,,,,,,,,,,,,,,,,,,pmid:36281399
+pmid:38885497,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:38885497
+pmid:31937301,paper,yes,yes,no,no,no,no,,yes,no,,include,,,,,,,,,,,,,,,,,,,,,,,,,pmid:31937301

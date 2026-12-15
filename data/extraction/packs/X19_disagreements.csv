@@ -1,0 +1,81 @@
+key,field,pass1,pass2
+doi:10.21203/rs.3.rs-1433936/v1|Aedes albopictus||||darjeeling||mechanism_only#1,n_tested,,200
+doi:10.21203/rs.3.rs-1433936/v1|Aedes albopictus||||darjeeling||mechanism_only#2,row,present,
+doi:10.21203/rs.3.rs-1433936/v1|Aedes albopictus||||darjeeling||mechanism_only#3,row,present,
+doi:10.21203/rs.3.rs-1433936/v1|Aedes albopictus||||darjeeling||mechanism_only#4,row,present,
+pmid:30348209|Anopheles culicifacies||deltamethrin|0.05%|keshkal (kondagaon)||who_tube#1,row,,present
+pmid:30348209|Anopheles culicifacies||deltamethrin|0.05%|kondagaon||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|alirajpur||who_tube#1,mortality,85.7,87.6
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|alirajpur||who_tube#2,row,present,
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|anuppur;panna;tikamgarh||who_tube#1,row,,present
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|anuppur;umaria;bhind||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|dhar||who_tube#1,mortality,82.9,84.2
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|dhar||who_tube#2,row,present,
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|panna;hoshangabad;singrauli;khargone;dhar;alirajpur;shivpuri||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|singrauli;umaria;hoshangabad;khargone;datia;shivpuri;bhind||who_tube#1,row,,present
+pmid:35035491|Anopheles culicifacies||alpha-cypermethrin|0.05%|tikamgarh;datia||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||ddt|4%|anuppur;umaria;bhind||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||ddt|4%|panna;hoshangabad;singrauli;khargone;dhar;alirajpur;shivpuri||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||ddt|4%|tikamgarh;datia||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||ddt|4%|umaria;singrauli;anuppur;panna;tikamgarh;hoshangabad;khargone;dhar;alirajpur;bhind;datia;shivpuri||who_tube#1,row,,present
+pmid:35035491|Anopheles culicifacies||deltamethrin|0.05%|anuppur;panna;tikamgarh;datia||who_tube#1,row,,present
+pmid:35035491|Anopheles culicifacies||deltamethrin|0.05%|anuppur;umaria;bhind||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||deltamethrin|0.05%|datia||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||deltamethrin|0.05%|panna;hoshangabad;singrauli;khargone;dhar;alirajpur;shivpuri||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||deltamethrin|0.05%|singrauli;umaria;hoshangabad;khargone;alirajpur;dhar;shivpuri;bhind||who_tube#1,row,,present
+pmid:35035491|Anopheles culicifacies||deltamethrin|0.05%|tikamgarh;datia||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||malathion|5%|anuppur;umaria;bhind||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||malathion|5%|datia||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||malathion|5%|panna;hoshangabad;singrauli;khargone;dhar;alirajpur;shivpuri||who_tube#1,row,present,
+pmid:35035491|Anopheles culicifacies||malathion|5%|singrauli;umaria;anuppur;panna;tikamgarh;hoshangabad;khargone;dhar;alirajpur;bhind;shivpuri||who_tube#1,row,,present
+pmid:35035491|Anopheles culicifacies||malathion|5%|tikamgarh;datia||who_tube#1,row,present,
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|216mg/m2|||cone#1,row,present,
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|216mg/m2|||cone#2,row,present,
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|216mg/m2|||cone#3,row,present,
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|216mg/m2|||cone#4,row,present,
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|216mg/m2|||cone#5,row,present,
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|216mg/m2|||cone#6,row,present,
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|6.0g/kg|kurnool||cone#1,row,,present
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|6.0g/kg|kurnool||cone#2,row,,present
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|6.0g/kg|kurnool||cone#3,row,,present
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|6.0g/kg|kurnool||cone#4,row,,present
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|6.0g/kg|kurnool||cone#5,row,,present
+pmid:41163207|Anopheles culicifacies||alpha-cypermethrin|6.0g/kg|kurnool||cone#6,row,,present
+pmid:41163207|Anopheles culicifacies||permethrin|20g/kg|kurnool||cone#1,row,,present
+pmid:41163207|Anopheles culicifacies||permethrin|20g/kg|kurnool||cone#2,row,,present
+pmid:41163207|Anopheles culicifacies||permethrin|20g/kg|kurnool||cone#3,row,,present
+pmid:41163207|Anopheles culicifacies||permethrin|20g/kg|kurnool||cone#4,row,,present
+pmid:41163207|Anopheles culicifacies||permethrin|20g/kg|kurnool||cone#5,row,,present
+pmid:41163207|Anopheles culicifacies||permethrin|20g/kg|kurnool||cone#6,row,,present
+pmid:41163207|Anopheles culicifacies||permethrin|20g/kg|kurnool||cone#7,row,,present
+pmid:41163207|Anopheles culicifacies||permethrin|800mg/m2|||cone#1,row,present,
+pmid:41163207|Anopheles culicifacies||permethrin|800mg/m2|||cone#2,row,present,
+pmid:41163207|Anopheles culicifacies||permethrin|800mg/m2|||cone#3,row,present,
+pmid:41163207|Anopheles culicifacies||permethrin|800mg/m2|||cone#4,row,present,
+pmid:41163207|Anopheles culicifacies||permethrin|800mg/m2|||cone#5,row,present,
+pmid:41163207|Anopheles culicifacies||permethrin|800mg/m2|||cone#6,row,present,
+pmid:41163207|Anopheles culicifacies||permethrin|800mg/m2|||cone#7,row,present,
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||synergist#1,n_tested,,300
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||synergist#1,author_status,susceptible,complete restoration
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||synergist#2,n_tested,,300
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||synergist#2,author_status,susceptible,complete restoration
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||who_tube#1,n_tested,,300
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|darjeeling||who_tube#2,n_tested,,300
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||synergist#1,n_tested,,300
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||synergist#1,author_status,susceptible,partial restoration (90-98%)
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||synergist#2,n_tested,,300
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||synergist#2,author_status,susceptible,complete restoration
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||who_tube#1,n_tested,,300
+pmid:41309930|Aedes albopictus||lambda-cyhalothrin|0.08%|uttar dinajpur||who_tube#2,n_tested,,300
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||synergist#1,n_tested,,300
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||synergist#1,author_status,susceptible,partial restoration (90-98%)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||synergist#2,n_tested,,300
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||synergist#2,author_status,susceptible,complete restoration (>98%)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||who_tube#1,n_tested,,300
+pmid:41309930|Aedes albopictus||permethrin|0.4%|darjeeling||who_tube#2,n_tested,,300
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||synergist#1,n_tested,,300
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||synergist#1,author_status,susceptible,complete restoration (>98%)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||synergist#2,n_tested,,300
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||synergist#2,author_status,susceptible,complete restoration (>98%)
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||who_tube#1,n_tested,,300
+pmid:41309930|Aedes albopictus||permethrin|0.4%|uttar dinajpur||who_tube#2,n_tested,,300

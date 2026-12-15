@@ -1,0 +1,22 @@
+key,field,pass1,pass2
+doi:10.21203/rs.3.rs-4129981/v1,eligibility,exclude,include
+doi:10.21203/rs.3.rs-4129981/v1|Anopheles stephensi||||bangalore;mangalore||mechanism_only#1,row,,present
+pmid:24718406|Anopheles culicifacies||deltamethrin|0.05%|10 southern districts||who_tube#1,row,,present
+pmid:24718406|Anopheles culicifacies||deltamethrin|0.05%|nuapada;koraput||who_tube#1,row,present,
+pmid:24718406|Anopheles culicifacies||deltamethrin|0.05%|other 8 districts||who_tube#1,row,present,
+pmid:24718406|Anopheles culicifacies||malathion|5%|10 southern districts||who_tube#1,row,,present
+pmid:24718406|Anopheles culicifacies||malathion|5%|kalahandi;gajapati||who_tube#1,row,present,
+pmid:24718406|Anopheles culicifacies||malathion|5%|other 8 districts||who_tube#1,row,present,
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 1593m|0.007-0.17mg/l|kochi||larval_rr50#1,row,,present
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 1593m|0.36mg/l|kochi||larval_rr50#1,row,,present
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 1593m|7.3mg/l|kochi||larval_rr50#1,row,,present
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 1593m||kochi (gandhinagar)||larval_rr50#1,row,present,
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 1593m||kochi (gandhinagar)||larval_rr50#2,row,present,
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 1593m||kochi (vytilla)||larval_rr50#1,row,present,
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 2362 (sph-88)|0.008-0.015mg/l|kochi||larval_rr50#1,row,,present
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 2362 (sph-88)|0.070mg/l|kochi||larval_rr50#1,row,,present
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 2362 (sph-88)|49.78mg/l|kochi||larval_rr50#1,row,,present
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 2362||kochi (gandhinagar)||larval_rr50#1,row,present,
+pmid:7616173|Culex quinquefasciatus||bacillus sphaericus 2362||kochi (vytilla)||larval_rr50#1,row,present,
+pmid:7616173|Culex quinquefasciatus||bacillus thuringiensis israelensis ips-82|0.001mg/l|kochi||larval_rr50#1,row,,present
+pmid:7616173|Culex quinquefasciatus||bacillus thuringiensis israelensis||kochi (gandhinagar)||larval_rr50#1,row,present,

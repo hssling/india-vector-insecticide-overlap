@@ -1,0 +1,21 @@
+key,field,pass1,pass2
+pmid:30986273|Aedes aegypti||alpha-cypermethrin|0.05%|u. dinajpur||who_tube#1,row,,present
+pmid:30986273|Aedes aegypti||alpha-cypermethrin|0.05%|uttar dinajpur||who_tube#1,row,present,
+pmid:30986273|Aedes aegypti||ddt|4%|u. dinajpur||who_tube#1,row,,present
+pmid:30986273|Aedes aegypti||ddt|4%|uttar dinajpur||who_tube#1,row,present,
+pmid:30986273|Aedes aegypti||deltamethrin|0.05%|u. dinajpur||who_tube#1,row,,present
+pmid:30986273|Aedes aegypti||deltamethrin|0.05%|uttar dinajpur||who_tube#1,row,present,
+pmid:30986273|Aedes aegypti||malathion|5%|u. dinajpur||who_tube#1,row,,present
+pmid:30986273|Aedes aegypti||malathion|5%|uttar dinajpur||who_tube#1,row,present,
+pmid:30986273|Aedes aegypti||temephos|0.0079mg/l|u. dinajpur||larval_rr50#1,row,,present
+pmid:30986273|Aedes aegypti||temephos|0.0099mg/l|jalpaiguri||larval_rr50#1,row,,present
+pmid:30986273|Aedes aegypti||temephos|0.0168mg/l|darjeeling||larval_rr50#1,row,,present
+pmid:30986273|Aedes aegypti||temephos||darjeeling||larval_rr50#1,row,present,
+pmid:30986273|Aedes aegypti||temephos||jalpaiguri||larval_rr50#1,row,present,
+pmid:30986273|Aedes aegypti||temephos||uttar dinajpur||larval_rr50#1,row,present,
+pmid:30986273|Aedes aegypti||||darjeeling;jalpaiguri;u. dinajpur||mechanism_only#1,row,,present
+pmid:30986273|Aedes aegypti||||darjeeling;jalpaiguri;uttar dinajpur||mechanism_only#1,row,present,
+pmid:39123254|Phlebotomus argentipes||||nalanda||mechanism_only#1,n_tested,42,
+pmid:39123254|Phlebotomus argentipes||||nalanda||mechanism_only#2,n_tested,77,
+pmid:39123254|Phlebotomus argentipes||||saran||mechanism_only#1,n_tested,85,
+pmid:39123254|Phlebotomus argentipes||||saran||mechanism_only#2,n_tested,106,

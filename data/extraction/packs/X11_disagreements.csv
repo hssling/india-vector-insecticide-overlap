@@ -1,0 +1,66 @@
+key,field,pass1,pass2
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin|5.8g/kg|malkangiri||cone#1,row,present,
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin|5.8g/kg|malkangiri||cone#2,row,present,
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin|6g/kg|malkangiri||cone#1,row,present,
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin|6g/kg|malkangiri||cone#2,row,present,
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin|6g/kg|malkangiri||cone#3,row,present,
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin||malkangiri||cone#1,row,,present
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin||malkangiri||cone#2,row,,present
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin||malkangiri||cone#3,row,,present
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin||malkangiri||cone#4,row,,present
+pmid:33172495|Anopheles culicifacies||alpha-cypermethrin||malkangiri||cone#5,row,,present
+pmid:33172495|Anopheles culicifacies||||malkangiri||cone#1,row,,present
+pmid:33172495|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#1,row,,present
+pmid:33172495|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#2,row,,present
+pmid:33172495|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#3,row,,present
+pmid:33172495|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#4,row,,present
+pmid:33172495|Anopheles jeyporiensis||alpha-cypermethrin||malkangiri||cone#5,row,,present
+pmid:33172495|Anopheles jeyporiensis||||malkangiri||cone#1,row,,present
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|0.3%|bijapur||who_tube#1,author_status,susceptible,mixed S 9 PR 1 R 2
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|0.3%|gadchiroli||who_tube#1,author_status,possible,mixed PR 2 S 1
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|0.3%|latehar||who_tube#1,author_status,possible,mixed S 3 PR 3
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|0.3%|malkangiri||who_tube#1,author_status,resistant,possible
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|0.3%|rayagada||who_tube#1,author_status,resistant,possible
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|0.3%|west singhbhum||who_tube#1,author_status,susceptible,resistant
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|1.5%|balaghat||intensity#1,author_status,resistant,low intensity
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|1.5%|bijapur||intensity#1,author_status,resistant,low intensity
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|1.5%|gadchiroli||intensity#1,author_status,resistant,low intensity (summary)
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|1.5%|malkangiri||intensity#1,author_status,resistant,low intensity
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|1.5%|rayagada||intensity#1,author_status,resistant,low intensity
+pmid:43171372|Anopheles culicifacies||alpha-cypermethrin|1.5%|sukma||intensity#1,author_status,resistant,low intensity
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.05%|latehar||who_tube#1,author_status,possible,mixed R 1 PR 2
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.05%|west singhbhum||who_tube#1,author_status,possible,mixed R 3 PR 2 S 1
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|balaghat||intensity#1,author_status,resistant,low intensity
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|bijapur||intensity#1,author_status,resistant,low intensity
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|gadchiroli||intensity#1,author_status,resistant,low intensity (summary)
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|latehar||intensity#1,author_status,resistant,low intensity
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|malkangiri||intensity#1,author_status,low to moderate intensity,low 6 moderate 12
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|rayagada||intensity#1,author_status,low to moderate intensity,low 17 moderate 1
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|sukma||intensity#1,author_status,low to moderate intensity,moderate at 1 site; low at 1 site
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|west singhbhum||intensity#1,mortality,,90
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.25%|west singhbhum||intensity#1,author_status,further testing needed,mortality 90 pct at 5x; taken to 10x
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.5%|malkangiri||intensity#1,author_status,resistant,moderate 12
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.5%|rayagada||intensity#1,author_status,resistant,moderate
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.5%|sukma||intensity#1,row,present,
+pmid:43171372|Anopheles culicifacies||deltamethrin|0.5%|west singhbhum||intensity#1,author_status,resistant,moderate intensity
+pmid:43171372|Anopheles culicifacies||malathion|5%|latehar||who_tube#1,author_status,variable,mixed S 2 R 1 PR 2
+pmid:43171372|Anopheles culicifacies||malathion|5%|west singhbhum||who_tube#1,author_status,possible,mixed R 3 PR 2
+pmid:43171372|Anopheles stephensi||alpha-cypermethrin|0.3%|mangalore;udupi||who_tube#1,row,,present
+pmid:43171372|Anopheles stephensi||alpha-cypermethrin|0.3%|mangalore||who_tube#1,row,present,
+pmid:43171372|Anopheles stephensi||alpha-cypermethrin|0.3%|udupi||who_tube#1,row,present,
+pmid:43171372|Anopheles stephensi||alpha-cypermethrin|1.5%|mangalore;udupi||intensity#1,row,,present
+pmid:43171372|Anopheles stephensi||alpha-cypermethrin|1.5%|mangalore||intensity#1,row,present,
+pmid:43171372|Anopheles stephensi||alpha-cypermethrin|1.5%|udupi||intensity#1,row,present,
+pmid:43171372|Anopheles stephensi||ddt|4%|mangalore;udupi||who_tube#1,row,,present
+pmid:43171372|Anopheles stephensi||ddt|4%|mangalore||who_tube#1,row,present,
+pmid:43171372|Anopheles stephensi||ddt|4%|udupi||who_tube#1,row,present,
+pmid:43171372|Anopheles stephensi||deltamethrin|0.05%|mangalore;udupi||who_tube#1,row,,present
+pmid:43171372|Anopheles stephensi||deltamethrin|0.05%|mangalore||who_tube#1,row,present,
+pmid:43171372|Anopheles stephensi||deltamethrin|0.05%|udupi||who_tube#1,row,present,
+pmid:43171372|Anopheles stephensi||malathion|5%|mangalore;udupi||who_tube#1,row,,present
+pmid:43171372|Anopheles stephensi||malathion|5%|mangalore||who_tube#1,row,present,
+pmid:43171372|Anopheles stephensi||malathion|5%|udupi||who_tube#1,row,present,
+pmid:43171372|Anopheles stephensi||temephos|0.001-0.1mg/l|mangalore||larval_rr50#1,row,,present
+pmid:43171372|Anopheles stephensi||temephos|0.001-0.1mg/l|udupi||larval_rr50#1,row,,present
+pmid:43171372|Anopheles stephensi||temephos||mangalore||larval_rr50#1,row,present,
+pmid:43171372|Anopheles stephensi||temephos||udupi||larval_rr50#1,row,present,

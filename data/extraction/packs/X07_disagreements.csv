@@ -1,0 +1,16 @@
+key,field,pass1,pass2
+doi:10.17638/03006097|Anopheles stephensi||cyfluthrin|0.15%|alwar||who_tube#1,year,2012,
+doi:10.17638/03006097|Anopheles stephensi||ddt|4%|alwar||synergist#1,row,present,
+doi:10.17638/03006097|Anopheles stephensi||ddt|4%|alwar||who_tube#1,year,2012,
+doi:10.17638/03006097|Anopheles stephensi||ddt|4%|alwar||who_tube#2,mortality,0,77.5
+doi:10.17638/03006097|Anopheles stephensi||ddt|4%|alwar||who_tube#3,row,present,
+doi:10.17638/03006097|Anopheles stephensi||deltamethrin|0.05%|alwar||synergist#1,row,present,
+doi:10.17638/03006097|Anopheles stephensi||deltamethrin|0.05%|alwar||who_tube#1,mortality,0,97.5
+doi:10.17638/03006097|Anopheles stephensi||deltamethrin|0.05%|alwar||who_tube#1,author_status,resistant,possible
+doi:10.17638/03006097|Anopheles stephensi||deltamethrin|0.05%|alwar||who_tube#2,row,present,
+doi:10.17638/03006097|Anopheles stephensi||permethrin|0.75%|alwar||who_tube#1,year,2012,
+doi:10.17638/03006097|Anopheles stephensi||permethrin|0.75%|alwar||who_tube#2,author_status,susceptible,
+doi:10.17638/03006097|Anopheles stephensi||||alwar||mechanism_only#2,row,present,
+doi:10.17638/03006097|Anopheles stephensi||||alwar||mechanism_only#3,row,present,
+doi:10.17638/03006097|Anopheles stephensi||||||mechanism_only#1,row,,present
+doi:10.17638/03006097|Anopheles stephensi||||||mechanism_only#2,row,,present

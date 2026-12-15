@@ -1,0 +1,80 @@
+key,field,pass1,pass2
+pmid:26082160|Anopheles culicifacies s.l.|A|||sonepat||mechanism_only#1,row,,present
+pmid:26082160|Anopheles culicifacies s.l.|B|||koraput||mechanism_only#1,row,,present
+pmid:26082160|Anopheles culicifacies s.l.||ddt|4%|malkangiri||who_tube#1,mortality,53.3,
+pmid:26082160|Anopheles culicifacies s.l.||deltamethrin|0.05%|dantewada||who_tube#1,mortality,83,
+pmid:26082160|Anopheles culicifacies s.l.||||koraput||mechanism_only#1,row,present,
+pmid:26082160|Anopheles culicifacies s.l.||||sonepat||mechanism_only#1,row,present,
+pmid:28268096|Anopheles culicifacies||deltamethrin|0.05%|kondagaon||who_tube#2,author_status,possible,resistant
+pmid:36249735|Anopheles culicifacies s.l.||ddt|4%|bastar||who_tube#1,row,present,
+pmid:36249735|Anopheles culicifacies s.l.||ddt|4%|dindori||who_tube#1,row,present,
+pmid:36249735|Anopheles culicifacies s.l.||ddt|4%|kanker||who_tube#1,row,present,
+pmid:36249735|Anopheles culicifacies s.l.||ddt|4.0%|bastar||who_tube#1,row,,present
+pmid:36249735|Anopheles culicifacies s.l.||ddt|4.0%|dindori||who_tube#1,row,,present
+pmid:36249735|Anopheles culicifacies s.l.||ddt|4.0%|kanker||who_tube#1,row,,present
+pmid:36249735|Anopheles culicifacies s.l.||malathion|5%|bastar||who_tube#1,row,present,
+pmid:36249735|Anopheles culicifacies s.l.||malathion|5%|dindori||who_tube#1,row,present,
+pmid:36249735|Anopheles culicifacies s.l.||malathion|5%|kanker||who_tube#1,row,present,
+pmid:36249735|Anopheles culicifacies s.l.||malathion|5.0%|bastar||who_tube#1,row,,present
+pmid:36249735|Anopheles culicifacies s.l.||malathion|5.0%|dindori||who_tube#1,row,,present
+pmid:36249735|Anopheles culicifacies s.l.||malathion|5.0%|kanker||who_tube#1,row,,present
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh (mewat)||who_tube#1,row,,present
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh (mewat)||who_tube#2,row,,present
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh (mewat)||who_tube#3,row,,present
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh (mewat)||who_tube#4,row,,present
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh (mewat)||who_tube#5,row,,present
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh||who_tube#1,row,present,
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh||who_tube#2,row,present,
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh||who_tube#3,row,present,
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh||who_tube#4,row,present,
+pmid:38632650|Anopheles culicifacies||ddt|4%|nuh||who_tube#5,row,present,
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh (mewat)||who_tube#1,row,,present
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh (mewat)||who_tube#2,row,,present
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh (mewat)||who_tube#3,row,,present
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh (mewat)||who_tube#4,row,,present
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh (mewat)||who_tube#5,row,,present
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh||who_tube#1,row,present,
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh||who_tube#2,row,present,
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh||who_tube#3,row,present,
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh||who_tube#4,row,present,
+pmid:38632650|Anopheles culicifacies||deltamethrin|0.05%|nuh||who_tube#5,row,present,
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh (mewat)||who_tube#1,row,,present
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh (mewat)||who_tube#2,row,,present
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh (mewat)||who_tube#3,row,,present
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh (mewat)||who_tube#4,row,,present
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh (mewat)||who_tube#5,row,,present
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh||who_tube#1,row,present,
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh||who_tube#2,row,present,
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh||who_tube#3,row,present,
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh||who_tube#4,row,present,
+pmid:38632650|Anopheles culicifacies||malathion|5%|nuh||who_tube#5,row,present,
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh (mewat)||who_tube#1,row,,present
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh (mewat)||who_tube#2,row,,present
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh (mewat)||who_tube#3,row,,present
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh (mewat)||who_tube#4,row,,present
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh (mewat)||who_tube#5,row,,present
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh||who_tube#1,row,present,
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh||who_tube#2,row,present,
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh||who_tube#3,row,present,
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh||who_tube#4,row,present,
+pmid:38632650|Anopheles stephensi||ddt|4%|nuh||who_tube#5,row,present,
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh (mewat)||who_tube#1,row,,present
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh (mewat)||who_tube#2,row,,present
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh (mewat)||who_tube#3,row,,present
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh (mewat)||who_tube#4,row,,present
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh (mewat)||who_tube#5,row,,present
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh||who_tube#1,row,present,
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh||who_tube#2,row,present,
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh||who_tube#3,row,present,
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh||who_tube#4,row,present,
+pmid:38632650|Anopheles stephensi||deltamethrin|0.05%|nuh||who_tube#5,row,present,
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh (mewat)||who_tube#1,row,,present
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh (mewat)||who_tube#2,row,,present
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh (mewat)||who_tube#3,row,,present
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh (mewat)||who_tube#4,row,,present
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh (mewat)||who_tube#5,row,,present
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh||who_tube#1,row,present,
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh||who_tube#2,row,present,
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh||who_tube#3,row,present,
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh||who_tube#4,row,present,
+pmid:38632650|Anopheles stephensi||malathion|5%|nuh||who_tube#5,row,present,

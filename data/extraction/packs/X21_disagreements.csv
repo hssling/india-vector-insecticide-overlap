@@ -1,0 +1,17 @@
+key,field,pass1,pass2
+pmid:20539051|Anopheles annularis||ddt|4%|gumla||who_tube#1,row,present,
+pmid:20539051|Anopheles annularis||ddt|4.0%|gumla||who_tube#1,row,,present
+pmid:20539051|Anopheles annularis||malathion|5%|gumla||who_tube#1,row,present,
+pmid:20539051|Anopheles annularis||malathion|5.0%|gumla||who_tube#1,row,,present
+pmid:20539051|Anopheles culicifacies||ddt|4%|gumla||who_tube#1,row,present,
+pmid:20539051|Anopheles culicifacies||ddt|4.0%|gumla||who_tube#1,row,,present
+pmid:20539051|Anopheles culicifacies||malathion|5%|gumla||who_tube#1,row,present,
+pmid:20539051|Anopheles culicifacies||malathion|5.0%|gumla||who_tube#1,row,,present
+pmid:20539051|Anopheles fluviatilis||ddt|4%|gumla||who_tube#1,row,present,
+pmid:20539051|Anopheles fluviatilis||ddt|4.0%|gumla||who_tube#1,row,,present
+pmid:20539051|Anopheles fluviatilis||malathion|5%|gumla||who_tube#1,row,present,
+pmid:20539051|Anopheles fluviatilis||malathion|5.0%|gumla||who_tube#1,row,,present
+pmid:39737340|Aedes aegypti||diflubenzuron+verapamil|0.46ug/l|southeast delhi||synergist#1,row,,present
+pmid:39737340|Aedes aegypti||diflubenzuron|0.0625-16ug/l|govindpuri (south east delhi)||synergist#1,row,present,
+pmid:39737340|Aedes aegypti||diflubenzuron|0.0625-16ug/l|||synergist#1,row,present,
+pmid:39737340|Aedes aegypti||diflubenzuron|0.63ug/l|southeast delhi||synergist#1,row,,present

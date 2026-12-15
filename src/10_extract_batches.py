@@ -72,5 +72,23 @@ def disagreements():
           listed.key.str.split("|").str[0].nunique(), "papers")
 
 
+def packs():
+    """One pack per batch with disputed papers, for the re-reader: the disagreements (values to decide, and the tests
+    only one reader wrote) and both readers' rows for those papers (data/extraction/packs/Xnn_*.csv)."""
+    plan = pd.read_csv(OUT / "batches.csv", dtype=str)
+    listed = pd.read_csv(OUT / "disagreements.csv", dtype=str).fillna("")
+    listed["paper"] = listed.key.str.split("|").str[0]
+    (OUT / "packs").mkdir(exist_ok=True)
+    for name, papers in plan.groupby("batch"):
+        mine = listed[listed.paper.isin(papers.paper)]
+        if mine.empty:
+            continue
+        mine.drop(columns="paper").to_csv(OUT / "packs" / f"{name}_disagreements.csv", index=False)
+        for n in (1, 2):
+            rows = pd.read_csv(OUT / f"pass{n}" / f"{name}.csv", dtype=str).fillna("")
+            rows[rows.paper.isin(mine.paper)].to_csv(OUT / "packs" / f"{name}_pass{n}.csv", index=False)
+        print(name, mine.paper.nunique(), "papers,", len(mine), "disagreements")
+
+
 if __name__ == "__main__":
-    disagreements() if sys.argv[1:] == ["disagreements"] else batches()
+    {"disagreements": disagreements, "packs": packs}.get((sys.argv[1:] or [""])[0], batches)()

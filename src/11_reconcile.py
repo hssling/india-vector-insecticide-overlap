@@ -1,8 +1,10 @@
 """Final papers and tests. Run: PYTHONPATH=src python src/11_reconcile.py
 
 Reads the agreed rows (src/10_extract_batches.py disagreements), the re-reading agent's settled rows
-(data/extraction/adjudicated/*.csv: every row of each paper it settled) and its log (data/extraction/adjudication.csv:
-key, field, pass1, pass2, decision, reason). Every disagreement must be in the log. Then applies
+(data/extraction/adjudicated/Xnn.csv: every row of each paper it settled) and its log of value decisions
+(data/extraction/adjudication/Xnn.csv: key, field, pass1, pass2, decision, reason); tests only one reader wrote are
+logged from the settled rows (`vio.extraction.row_log`). The whole log is written to data/extraction/adjudication.csv;
+every disagreement must be in it. Then applies
 `vio.evidence.eligible`, recomputes every status with `vio.evidence.status_of` and joins linked reports with
 `vio.evidence.dedupe_tests`. Values that linked reports give differently are settled from data/extraction/conflicts.csv
 (key, field, value, reason), which the re-reading agent writes after reading both reports (listed in the supplement
@@ -15,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 
 from vio.evidence import dedupe_tests, life_stage
-from vio.extraction import COLUMNS, apply_eligibility, check_adjudicated, combine, with_status
+from vio.extraction import COLUMNS, apply_eligibility, check_adjudicated, combine, row_log, with_status
 
 ROOT = Path(__file__).resolve().parents[1]
 EX = ROOT / "data" / "extraction"
@@ -27,10 +29,12 @@ def _read(path, columns=None):
 
 def main():
     disagreements = _read(EX / "disagreements.csv", ["key", "field", "pass1", "pass2"])
-    log = _read(EX / "adjudication.csv", ["key", "field", "pass1", "pass2", "decision", "reason"])
-    check_adjudicated(disagreements, log[~log.field.str.startswith("conflict")])
     files = sorted((EX / "adjudicated").glob("*.csv"))
     adjudicated = pd.concat([_read(f) for f in files], ignore_index=True) if files else pd.DataFrame(columns=COLUMNS)
+    logs = sorted((EX / "adjudication").glob("*.csv"))
+    log = pd.concat([_read(f) for f in logs] + [row_log(disagreements, adjudicated)], ignore_index=True)
+    log.to_csv(EX / "adjudication.csv", index=False)
+    check_adjudicated(disagreements, log)
     papers, tests = combine(_read(EX / "agreed_papers.csv"), _read(EX / "agreed_tests.csv"), adjudicated)
     papers, tests = apply_eligibility(papers, tests)
     tests = dedupe_tests(with_status(tests))

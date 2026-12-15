@@ -1,0 +1,165 @@
+key,field,pass1,pass2
+pmid:20509922|Anopheles culicifacies s.l.||||malkangiri||mechanism_only#1,row,present,
+pmid:20509922|Anopheles culicifacies||||malkangiri||mechanism_only#1,row,,present
+pmid:21401946|Anopheles stephensi||||alwar||mechanism_only#1,n_tested,121,
+pmid:21401946|Anopheles stephensi||||alwar||mechanism_only#1,author_status,,kdr-like mutations present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|bdn||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||ddt|4%|cpr||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||ddt|4%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#2,row,,present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#3,row,,present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#4,row,,present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#5,row,,present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#6,row,,present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#7,row,,present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|darjeeling||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||ddt|4%|dpg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||ddt|4%|flb||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||ddt|4%|isl||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||ddt|4%|jpt||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||ddt|4%|shm||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||ddt|4%|slg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|bdn||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|cpr||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#2,row,,present
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#3,row,,present
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#4,row,,present
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#5,row,,present
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#6,row,,present
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#7,row,,present
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|darjeeling||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|dpg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|flb||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|isl||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|jpt||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|shm||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||deltamethrin|0.05%|slg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|bdn||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|cpr||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#2,row,,present
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#3,row,,present
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#4,row,,present
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#5,row,,present
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#6,row,,present
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#7,row,,present
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|darjeeling||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|dpg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|flb||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|isl||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|jpt||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|shm||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||lambda-cyhalothrin|0.05%|slg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||malathion|5%|bdn||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||malathion|5%|cpr||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||malathion|5%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||malathion|5%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#2,row,,present
+pmid:31141548|Culex quinquefasciatus||malathion|5%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#3,row,,present
+pmid:31141548|Culex quinquefasciatus||malathion|5%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#4,row,,present
+pmid:31141548|Culex quinquefasciatus||malathion|5%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#5,row,,present
+pmid:31141548|Culex quinquefasciatus||malathion|5%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#6,row,,present
+pmid:31141548|Culex quinquefasciatus||malathion|5%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#7,row,,present
+pmid:31141548|Culex quinquefasciatus||malathion|5%|darjeeling||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||malathion|5%|dpg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||malathion|5%|flb||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||malathion|5%|isl||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||malathion|5%|jpt||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||malathion|5%|shm||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||malathion|5%|slg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|bdn||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|cpr||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#2,row,,present
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#3,row,,present
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#4,row,,present
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#5,row,,present
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#6,row,,present
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#7,row,,present
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|darjeeling||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|dpg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|flb||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|isl||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|jpt||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|shm||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||permethrin|0.75%|slg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|bdn||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|cpr||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#2,row,,present
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#3,row,,present
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#4,row,,present
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#5,row,,present
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#6,row,,present
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|darjeeling;jalpaiguri;uttar dinajpur||who_tube#7,row,,present
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|darjeeling||who_tube#1,row,,present
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|dpg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|flb||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|isl||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|jpt||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|shm||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||propoxur|0.1%|slg||who_tube#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|bdn||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|cpr||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#1,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#2,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#3,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#4,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#5,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#6,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#7,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|darjeeling||larval_diagnostic#1,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|dpg||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|flb||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|isl||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|jpt||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|shm||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.0125mg/l|slg||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|bdn||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|cpr||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#1,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#2,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#3,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#4,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#5,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#6,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|darjeeling;jalpaiguri;uttar dinajpur||larval_diagnostic#7,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|darjeeling||larval_diagnostic#1,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|dpg||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|flb||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|isl||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|jpt||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|shm||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos|0.02mg/l|slg||larval_diagnostic#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos||bdn||larval_rr50#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos||cpr||larval_rr50#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos||darjeeling;jalpaiguri;uttar dinajpur||larval_rr50#1,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos||darjeeling;jalpaiguri;uttar dinajpur||larval_rr50#2,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos||darjeeling;jalpaiguri;uttar dinajpur||larval_rr50#3,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos||darjeeling;jalpaiguri;uttar dinajpur||larval_rr50#4,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos||darjeeling;jalpaiguri;uttar dinajpur||larval_rr50#5,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos||darjeeling;jalpaiguri;uttar dinajpur||larval_rr50#6,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos||darjeeling;jalpaiguri;uttar dinajpur||larval_rr50#7,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos||darjeeling||larval_rr50#1,row,,present
+pmid:31141548|Culex quinquefasciatus||temephos||dpg||larval_rr50#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos||flb||larval_rr50#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos||isl||larval_rr50#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos||jpt||larval_rr50#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos||shm||larval_rr50#1,row,present,
+pmid:31141548|Culex quinquefasciatus||temephos||slg||larval_rr50#1,row,present,
+pmid:31141548|Culex quinquefasciatus||||bdn||mechanism_only#1,row,present,
+pmid:31141548|Culex quinquefasciatus||||cpr||mechanism_only#1,row,present,
+pmid:31141548|Culex quinquefasciatus||||darjeeling;jalpaiguri;uttar dinajpur||mechanism_only#1,row,,present
+pmid:31141548|Culex quinquefasciatus||||darjeeling;jalpaiguri;uttar dinajpur||mechanism_only#2,row,,present
+pmid:31141548|Culex quinquefasciatus||||darjeeling;jalpaiguri;uttar dinajpur||mechanism_only#3,row,,present
+pmid:31141548|Culex quinquefasciatus||||darjeeling;jalpaiguri;uttar dinajpur||mechanism_only#4,row,,present
+pmid:31141548|Culex quinquefasciatus||||darjeeling;jalpaiguri;uttar dinajpur||mechanism_only#5,row,,present
+pmid:31141548|Culex quinquefasciatus||||darjeeling;jalpaiguri;uttar dinajpur||mechanism_only#6,row,,present
+pmid:31141548|Culex quinquefasciatus||||darjeeling;jalpaiguri;uttar dinajpur||mechanism_only#7,row,,present
+pmid:31141548|Culex quinquefasciatus||||darjeeling||mechanism_only#1,row,,present
+pmid:31141548|Culex quinquefasciatus||||dpg||mechanism_only#1,row,present,
+pmid:31141548|Culex quinquefasciatus||||flb||mechanism_only#1,row,present,
+pmid:31141548|Culex quinquefasciatus||||isl||mechanism_only#1,row,present,
+pmid:31141548|Culex quinquefasciatus||||jpt||mechanism_only#1,row,present,
+pmid:31141548|Culex quinquefasciatus||||shm||mechanism_only#1,row,present,
+pmid:31141548|Culex quinquefasciatus||||slg||mechanism_only#1,row,present,

@@ -1,0 +1,120 @@
+key,field,pass1,pass2
+pmid:40355632,eligibility,exclude,include
+pmid:36506377|Anopheles aconitus||ddt|4%|||who_tube#1,n_tested,,80
+pmid:36506377|Anopheles annularis||ddt|4%|||who_tube#1,n_tested,,2310
+pmid:36506377|Anopheles annularis||ddt|4%|||who_tube#1,author_status,resistant,susceptible
+pmid:36506377|Anopheles annularis||ddt|4%|||who_tube#1,state,Jharkhand,
+pmid:36506377|Anopheles annularis||ddt|4%|||who_tube#2,n_tested,,2500
+pmid:36506377|Anopheles annularis||ddt|4%|||who_tube#2,author_status,susceptible,resistant
+pmid:36506377|Anopheles annularis||ddt|4%|||who_tube#2,state,Arunachal Pradesh;Assam;Manipur;Meghalaya;Mizoram;Nagaland;Tripura,Jharkhand
+pmid:36506377|Anopheles annularis||deltamethrin|0.05%|||who_tube#1,row,present,
+pmid:36506377|Anopheles annularis||deltamethrin|0.05%|||who_tube#2,row,present,
+pmid:36506377|Anopheles annularis||malathion|5%|||who_tube#1,n_tested,,2310
+pmid:36506377|Anopheles annularis||malathion|5%|||who_tube#1,author_status,possible,susceptible
+pmid:36506377|Anopheles annularis||malathion|5%|||who_tube#1,state,Jharkhand,Meghalaya;Tripura
+pmid:36506377|Anopheles annularis||malathion|5%|||who_tube#2,n_tested,,2500
+pmid:36506377|Anopheles annularis||malathion|5%|||who_tube#2,author_status,susceptible,possible
+pmid:36506377|Anopheles annularis||malathion|5%|||who_tube#2,state,Meghalaya;Tripura,Jharkhand
+pmid:36506377|Anopheles annularis||permethrin|0.75%|||who_tube#1,row,present,
+pmid:36506377|Anopheles baimaii||ddt|4%|||who_tube#1,n_tested,,365
+pmid:36506377|Anopheles baimaii||ddt|4%|||who_tube#1,state,Arunachal Pradesh;Assam;Meghalaya;Mizoram;Nagaland;Manipur;Tripura,
+pmid:36506377|Anopheles culicifacies||alpha-cypermethrin|0.05%|alirajpur||who_tube#1,n_tested,,5740
+pmid:36506377|Anopheles culicifacies||alpha-cypermethrin|0.05%|dhar||who_tube#1,n_tested,,5740
+pmid:36506377|Anopheles culicifacies||alpha-cypermethrin|0.05%|gadchiroli||who_tube#1,n_tested,,1490
+pmid:36506377|Anopheles culicifacies||alpha-cypermethrin|0.05%|kalaburgi||who_tube#1,n_tested,,203
+pmid:36506377|Anopheles culicifacies||alpha-cypermethrin|0.05%|kheda;panchmahal||who_tube#1,row,,present
+pmid:36506377|Anopheles culicifacies||alpha-cypermethrin|0.05%|kheda||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||alpha-cypermethrin|0.05%|panchmahal||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||alpha-cypermethrin|0.05%|||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||cyfluthrin|0.15%|gadchiroli||who_tube#1,n_tested,,1490
+pmid:36506377|Anopheles culicifacies||cyfluthrin|0.15%|gautam budh nagar;saharanpur;badaun;hathras;jhansi;banda;kanpur dehat;prayagraj;mirzapur;sonebhadra||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||cyfluthrin|0.15%|||who_tube#1,n_tested,,1380
+pmid:36506377|Anopheles culicifacies||cyfluthrin|0.15%|||who_tube#2,n_tested,,5030
+pmid:36506377|Anopheles culicifacies||cyfluthrin|0.15%|||who_tube#2,state,Jharkhand,Uttar Pradesh
+pmid:36506377|Anopheles culicifacies||cyfluthrin|0.15%|||who_tube#3,row,,present
+pmid:36506377|Anopheles culicifacies||ddt|4%|gadchiroli||who_tube#1,n_tested,,1490
+pmid:36506377|Anopheles culicifacies||ddt|4%|gautam budh nagar;saharanpur;badaun;hathras;jhansi;banda;kanpur dehat;prayag raj;mirzapur;sonebhadra||who_tube#1,row,,present
+pmid:36506377|Anopheles culicifacies||ddt|4%|gautam budh nagar;saharanpur;badaun;hathras;jhansi;banda;kanpur dehat;prayagraj;mirzapur;sonebhadra||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||ddt|4%|kalaburgi||who_tube#1,n_tested,,203
+pmid:36506377|Anopheles culicifacies||ddt|4%|nuh||who_tube#1,n_tested,,805
+pmid:36506377|Anopheles culicifacies||ddt|4%|palwal||who_tube#1,n_tested,,805
+pmid:36506377|Anopheles culicifacies||ddt|4%|simdega;gumla;khunti;west singhbhum;giridih;latehar;palamu;koderma;chatra;dhanbad;godda;sahibganj||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||ddt|4%|udalguri;kamrup (r)||who_tube#1,n_tested,,442
+pmid:36506377|Anopheles culicifacies||ddt|4%|umaria;bhind;anuppur;khargone;shivpuri;hoshangabad;panna;singrouli;alirajpur;dhar;sidhi;tikamgarh;datia||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||ddt|4%|||who_tube#1,n_tested,,1380
+pmid:36506377|Anopheles culicifacies||ddt|4%|||who_tube#2,row,,present
+pmid:36506377|Anopheles culicifacies||ddt|4%|||who_tube#3,row,,present
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|angul;kalahandi||who_tube#1,n_tested,,1380
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|banda||who_tube#1,n_tested,,5030
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|gadchiroli||who_tube#1,n_tested,,1490
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|gautam budh nagar;saharanpur;badaun;hathras;jhansi;banda;kanpur dehat;prayagraj;mirzapur;sonebhadra||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|kalaburgi||who_tube#1,n_tested,,203
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|kheda||who_tube#1,n_tested,,1280
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|nuh||who_tube#1,n_tested,,805
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|palwal||who_tube#1,n_tested,,805
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|panchmahal||who_tube#1,n_tested,,1280
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|||who_tube#1,n_tested,,5030
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|||who_tube#1,state,Jharkhand,Uttar Pradesh
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|||who_tube#2,n_tested,,10194
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|||who_tube#2,author_status,possible,resistant
+pmid:36506377|Anopheles culicifacies||deltamethrin|0.05%|||who_tube#2,state,Madhya Pradesh,Jharkhand
+pmid:36506377|Anopheles culicifacies||lambda-cyhalothrin|0.05%|gadchiroli||who_tube#1,n_tested,,1490
+pmid:36506377|Anopheles culicifacies||lambda-cyhalothrin|0.05%|||who_tube#1,n_tested,,10194
+pmid:36506377|Anopheles culicifacies||lambda-cyhalothrin|0.05%|||who_tube#1,author_status,possible,resistant
+pmid:36506377|Anopheles culicifacies||malathion|5%|angul||who_tube#1,n_tested,,1380
+pmid:36506377|Anopheles culicifacies||malathion|5%|badaun||who_tube#1,n_tested,,5030
+pmid:36506377|Anopheles culicifacies||malathion|5%|gadchiroli||who_tube#1,n_tested,,1490
+pmid:36506377|Anopheles culicifacies||malathion|5%|gautam budh nagar||who_tube#1,n_tested,,5030
+pmid:36506377|Anopheles culicifacies||malathion|5%|kalaburgi||who_tube#1,n_tested,,203
+pmid:36506377|Anopheles culicifacies||malathion|5%|kalahandi||who_tube#1,n_tested,,1380
+pmid:36506377|Anopheles culicifacies||malathion|5%|kheda||who_tube#1,n_tested,,1280
+pmid:36506377|Anopheles culicifacies||malathion|5%|nuh||who_tube#1,n_tested,,805
+pmid:36506377|Anopheles culicifacies||malathion|5%|palwal||who_tube#1,n_tested,,805
+pmid:36506377|Anopheles culicifacies||malathion|5%|palwal||who_tube#1,author_status,possible,resistant
+pmid:36506377|Anopheles culicifacies||malathion|5%|panchmahal||who_tube#1,n_tested,,1280
+pmid:36506377|Anopheles culicifacies||malathion|5%|saharanpur;hathras;jhansi;banda;kanpur dehat;prayagraj;mirzapur;sonebhadra||who_tube#1,row,present,
+pmid:36506377|Anopheles culicifacies||malathion|5%|||who_tube#1,n_tested,,5030
+pmid:36506377|Anopheles culicifacies||malathion|5%|||who_tube#1,state,Jharkhand,Uttar Pradesh
+pmid:36506377|Anopheles culicifacies||malathion|5%|||who_tube#2,n_tested,,5740
+pmid:36506377|Anopheles culicifacies||malathion|5%|||who_tube#2,author_status,possible,resistant
+pmid:36506377|Anopheles culicifacies||malathion|5%|||who_tube#3,row,,present
+pmid:36506377|Anopheles culicifacies||permethrin|0.75%|gadchiroli||who_tube#1,n_tested,,1490
+pmid:36506377|Anopheles culicifacies||permethrin|0.75%|kheda||who_tube#1,n_tested,,1280
+pmid:36506377|Anopheles culicifacies||permethrin|0.75%|panchmahal||who_tube#1,n_tested,,1280
+pmid:36506377|Anopheles culicifacies||permethrin|0.75%|||who_tube#1,n_tested,,10194
+pmid:36506377|Anopheles culicifacies||permethrin|0.75%|||who_tube#1,author_status,possible,resistant
+pmid:36506377|Anopheles fluviatilis||cyfluthrin|0.15%|||who_tube#1,n_tested,,800
+pmid:36506377|Anopheles fluviatilis||ddt|4%|||who_tube#1,n_tested,,800
+pmid:36506377|Anopheles fluviatilis||ddt|4%|||who_tube#2,n_tested,,3155
+pmid:36506377|Anopheles fluviatilis||deltamethrin|0.05%|||who_tube#1,n_tested,,800
+pmid:36506377|Anopheles fluviatilis||deltamethrin|0.05%|||who_tube#2,row,present,
+pmid:36506377|Anopheles fluviatilis||malathion|5%|||who_tube#1,n_tested,,800
+pmid:36506377|Anopheles fluviatilis||malathion|5%|||who_tube#2,row,present,
+pmid:36506377|Anopheles fluviatilis||permethrin|0.75%|||who_tube#1,row,present,
+pmid:36506377|Anopheles minimus||ddt|4%|||who_tube#1,n_tested,,120
+pmid:36506377|Anopheles minimus||ddt|4%|||who_tube#2,n_tested,,244
+pmid:36506377|Anopheles minimus||ddt|4%|||who_tube#2,state,Arunachal Pradesh;Assam;Meghalaya;Mizoram;Nagaland;Manipur;Tripura,
+pmid:36506377|Anopheles minimus||deltamethrin|0.05%|||who_tube#1,row,present,
+pmid:36506377|Anopheles minimus||malathion|5%|||who_tube#1,row,present,
+pmid:36506377|Anopheles minimus||permethrin|0.75%|||who_tube#1,row,present,
+pmid:36506377|Anopheles philippinensis/nivepes||ddt|4%|||who_tube#1,row,,present
+pmid:36506377|Anopheles philippinensis/nivepes||deltamethrin|0.05%|||who_tube#1,row,,present
+pmid:36506377|Anopheles philippinensis/nivepes||fenitrothion|1%|||who_tube#1,row,,present
+pmid:36506377|Anopheles philippinensis/nivepes||lambda-cyhalothrin|0.05%|||who_tube#1,row,,present
+pmid:36506377|Anopheles philippinensis/nivepes||malathion|5%|||who_tube#1,row,,present
+pmid:36506377|Anopheles philippinensis/nivepes||permethrin|0.75%|||who_tube#1,row,,present
+pmid:36506377|Anopheles philippinensis/nivipes||ddt|4%|||who_tube#1,row,present,
+pmid:36506377|Anopheles philippinensis/nivipes||deltamethrin|0.05%|||who_tube#1,row,present,
+pmid:36506377|Anopheles philippinensis/nivipes||fenitrothion|1%|||who_tube#1,row,present,
+pmid:36506377|Anopheles philippinensis/nivipes||lambda-cyhalothrin|0.05%|||who_tube#1,row,present,
+pmid:36506377|Anopheles philippinensis/nivipes||malathion|5%|||who_tube#1,row,present,
+pmid:36506377|Anopheles philippinensis/nivipes||permethrin|0.75%|||who_tube#1,row,present,
+pmid:36506377|Anopheles stephensi||ddt|4%|nuh||who_tube#1,n_tested,,795
+pmid:36506377|Anopheles stephensi||ddt|4%|palwal||who_tube#1,n_tested,,795
+pmid:36506377|Anopheles stephensi||deltamethrin|0.05%|nuh||who_tube#1,n_tested,,795
+pmid:36506377|Anopheles stephensi||deltamethrin|0.05%|palwal||who_tube#1,n_tested,,795
+pmid:36506377|Anopheles stephensi||malathion|5%|nuh||who_tube#1,n_tested,,795
+pmid:36506377|Anopheles stephensi||malathion|5%|palwal||who_tube#1,n_tested,,795
+pmid:37939123|Phlebotomus argentipes||||darjeeling;east champaran;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||mechanism_only#1,row,,present
+pmid:37939123|Phlebotomus argentipes||||east champaran;darjeeling;godda;gopalganj;katihar;muzaffarpur;purnia;samastipur||mechanism_only#1,row,present,
+pmid:40355632|Anopheles stephensi||||bangalore;mangalore||mechanism_only#1,row,,present

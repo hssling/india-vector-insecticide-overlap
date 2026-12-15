@@ -1,0 +1,32 @@
+key,field,pass1,pass2
+pmid:25569164|Aedes aegypti||ddt|4%|south delhi ii||who_tube#1,row,present,
+pmid:25569164|Aedes aegypti||ddt|4%|south delhi i||who_tube#1,row,present,
+pmid:25569164|Aedes aegypti||ddt|4%|south delhi||who_tube#1,row,,present
+pmid:25569164|Aedes aegypti||ddt|4%|south delhi||who_tube#2,row,,present
+pmid:25569164|Aedes aegypti||deltamethrin|0.05%|south delhi ii||who_tube#1,row,present,
+pmid:25569164|Aedes aegypti||deltamethrin|0.05%|south delhi i||who_tube#1,row,present,
+pmid:25569164|Aedes aegypti||deltamethrin|0.05%|south delhi||who_tube#1,row,,present
+pmid:25569164|Aedes aegypti||deltamethrin|0.05%|south delhi||who_tube#2,row,,present
+pmid:25569164|Aedes aegypti||permethrin|0.75%|south delhi ii||who_tube#1,row,present,
+pmid:25569164|Aedes aegypti||permethrin|0.75%|south delhi i||who_tube#1,row,present,
+pmid:25569164|Aedes aegypti||permethrin|0.75%|south delhi||who_tube#1,row,,present
+pmid:25569164|Aedes aegypti||permethrin|0.75%|south delhi||who_tube#2,row,,present
+pmid:25569164|Aedes aegypti||||south delhi ii||mechanism_only#1,row,present,
+pmid:25569164|Aedes aegypti||||south delhi i||mechanism_only#1,row,present,
+pmid:25569164|Aedes aegypti||||south delhi;west delhi||mechanism_only#1,n_tested,203,
+pmid:25569164|Aedes aegypti||||south delhi||mechanism_only#1,row,,present
+pmid:25569164|Aedes aegypti||||south delhi||mechanism_only#2,row,,present
+pmid:31906924|Phlebotomus argentipes||||sheikhpura||cone#1,author_status,below 80% (poor IRS effectiveness),poor IRS effectiveness
+pmid:31906924|Phlebotomus argentipes||||sheikhpura||cone#2,author_status,below 80% (poor IRS effectiveness),poor IRS effectiveness
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||cooch behar||larval_rr50#1,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||cooch behar||larval_rr50#2,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||darjeeling||larval_rr50#1,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||darjeeling||larval_rr50#2,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||jalpaiguri||larval_rr50#1,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||cyphenothrin||jalpaiguri||larval_rr50#2,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||temephos||cooch behar||larval_rr50#1,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||temephos||cooch behar||larval_rr50#2,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||temephos||darjeeling||larval_rr50#1,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||temephos||darjeeling||larval_rr50#2,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||temephos||jalpaiguri||larval_rr50#1,diagnostic,,no
+pmid:40555918|Culex quinquefasciatus||temephos||jalpaiguri||larval_rr50#2,diagnostic,,no

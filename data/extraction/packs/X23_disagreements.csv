@@ -1,0 +1,23 @@
+key,field,pass1,pass2
+pmid:35992676|Aedes aegypti||ddt|4%|puducherry||who_tube#1,row,present,
+pmid:35992676|Aedes aegypti||ddt|4%|||who_tube#1,row,,present
+pmid:35992676|Aedes aegypti||ddt|4%|||who_tube#2,row,,present
+pmid:35992676|Aedes aegypti||ddt|4%|||who_tube#3,row,,present
+pmid:35992676|Aedes aegypti||deltamethrin|0.03%|puducherry||who_tube#1,row,present,
+pmid:35992676|Aedes aegypti||deltamethrin|0.03%|||who_tube#1,row,,present
+pmid:35992676|Aedes aegypti||deltamethrin|0.03%|||who_tube#2,row,,present
+pmid:35992676|Aedes aegypti||deltamethrin|0.03%|||who_tube#3,row,,present
+pmid:35992676|Aedes aegypti||deltamethrin|0.15%|puducherry||intensity#1,row,present,
+pmid:35992676|Aedes aegypti||deltamethrin|0.15%|||intensity#1,row,,present
+pmid:35992676|Aedes aegypti||deltamethrin|0.15%|||intensity#2,row,,present
+pmid:35992676|Aedes aegypti||deltamethrin|0.15%|||intensity#3,row,,present
+pmid:35992676|Aedes aegypti||malathion|0.8%|puducherry||who_tube#1,row,present,
+pmid:35992676|Aedes aegypti||malathion|0.8%|||who_tube#1,row,,present
+pmid:35992676|Aedes aegypti||malathion|0.8%|||who_tube#2,row,,present
+pmid:35992676|Aedes aegypti||malathion|0.8%|||who_tube#3,row,,present
+pmid:35992676|Aedes aegypti||malathion|4%|puducherry||intensity#1,row,present,
+pmid:35992676|Aedes aegypti||malathion|4%|||intensity#1,row,,present
+pmid:35992676|Aedes aegypti||malathion|4%|||intensity#2,row,,present
+pmid:35992676|Aedes aegypti||malathion|4%|||intensity#3,row,,present
+pmid:35992676|Aedes aegypti||temephos|0.02mg/l|puducherry||larval_diagnostic#1,row,present,
+pmid:35992676|Aedes aegypti||temephos|0.02mg/l|||larval_diagnostic#1,row,,present

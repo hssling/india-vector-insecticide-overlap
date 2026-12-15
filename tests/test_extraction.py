@@ -135,3 +135,22 @@ def test_a_missing_year_is_a_value_disagreement_not_a_missing_test():
     papers, tests, pd_, td = reconcile_passes(p1, p2)
     listed = to_disagreements(pd_, td)
     assert list(listed.field) == ["year"] and list(listed.pass1) == ["2015"]
+
+
+def test_mechanism_lists_are_codes_not_prose():
+    rows = frame(dict(TEST, test_type="mechanism_only", mechanism_tested="kdr L1014S;L1014F;ace-1;GSTs;esterases;P450s"))
+    assert free_text_cells(rows) == []
+
+
+def test_one_sided_tests_are_logged_from_the_settled_rows():
+    from vio.extraction import row_log
+    listed = pd.DataFrame(dict(key=["pmid:1|Anopheles culicifacies s.l.|C|ddt|4%|koraput||who_tube#1",
+                                    "pmid:1|Anopheles culicifacies s.l.|C|malathion|5%|koraput||who_tube#1",
+                                    "pmid:1|Anopheles culicifacies s.l.|C|ddt|4%|koraput||who_tube#1"],
+                               field=["row", "row", "mortality"], pass1=["present", "", "42"],
+                               pass2=["", "present", "40"]))
+    settled = frame(PAPER, TEST)
+    log = row_log(listed, settled)
+    assert list(log.field) == ["row", "row"]
+    assert list(log.decision) == ["keep", "drop"]
+    assert log.reason.str.len().min() > 10

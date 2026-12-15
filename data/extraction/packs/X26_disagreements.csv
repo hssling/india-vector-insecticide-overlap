@@ -1,0 +1,10 @@
+key,field,pass1,pass2
+pmid:29650424|Anopheles culicifacies s.l.||deltamethrin||keshkal (kondagaon)||who_tube#1,row,,present
+pmid:29650424|Anopheles culicifacies s.l.||deltamethrin||keshkal (kondagaon)||who_tube#2,row,,present
+pmid:29650424|Anopheles culicifacies s.l.||deltamethrin||kondagaon (keshkal subdistrict)||who_tube#1,row,present,
+pmid:29650424|Anopheles culicifacies s.l.||deltamethrin||kondagaon (keshkal subdistrict)||who_tube#2,row,present,
+pmid:39949897|Anopheles culicifacies||bendiocarb|0.1%|kheda;vadodara;panchmahal||who_tube#1,year,2016,2016;2017
+pmid:39949897|Anopheles culicifacies||bendiocarb|0.1%|kheda;vadodara;panchmahal||who_tube#1,diagnostic,yes,
+pmid:39949897|Anopheles culicifacies||deltamethrin|0.05%|kheda;vadodara;panchmahal||who_tube#1,year,2016,2016;2017
+pmid:39949897|Anopheles culicifacies||deltamethrin|0.05%|kheda;vadodara;panchmahal||who_tube#1,diagnostic,yes,
+pmid:39949897|Anopheles culicifacies||deltamethrin|0.05%|kheda;vadodara;panchmahal||who_tube#1,mortality,,68.3;75

@@ -1,0 +1,98 @@
+key,field,pass1,pass2
+pmid:30409140|Anopheles culicifacies s.l.|B|malathion|5%|kondagaon||who_tube#1,mortality,66,
+pmid:30409140|Anopheles culicifacies s.l.|B|malathion|5%|kondagaon||who_tube#1,author_status,resistant,
+pmid:30409140|Anopheles culicifacies s.l.|B|malathion|5%|kondagaon||who_tube#2,mortality,77,
+pmid:30409140|Anopheles culicifacies s.l.|B|malathion|5%|kondagaon||who_tube#2,author_status,resistant,
+pmid:30409140|Anopheles culicifacies s.l.|C|malathion|5%|kondagaon||who_tube#1,mortality,25,
+pmid:30409140|Anopheles culicifacies s.l.|C|malathion|5%|kondagaon||who_tube#1,author_status,resistant,
+pmid:30409140|Anopheles culicifacies s.l.|C|malathion|5%|kondagaon||who_tube#2,mortality,71,
+pmid:30409140|Anopheles culicifacies s.l.|C|malathion|5%|kondagaon||who_tube#2,author_status,resistant,
+pmid:30409140|Anopheles culicifacies||deltamethrin|0.05%|kondagaon||who_tube#5,year,2015,2014
+pmid:30409140|Anopheles culicifacies||deltamethrin|0.05%|kondagaon||who_tube#6,year,2014,2015
+pmid:30409140|Anopheles culicifacies||deltamethrin||kondagaon||mechanism_only#1,row,present,
+pmid:30409140|Anopheles culicifacies||deltamethrin||kondagaon||mechanism_only#2,row,present,
+pmid:30409140|Anopheles culicifacies||deltamethrin||kondagaon||mechanism_only#3,row,present,
+pmid:30409140|Anopheles culicifacies||deltamethrin||kondagaon||mechanism_only#4,row,present,
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#1,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#10,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#11,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#12,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#13,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#14,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#15,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#16,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#17,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#18,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#19,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#2,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#20,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#3,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#4,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#5,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#6,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#7,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#8,row,,present
+pmid:30409140|Anopheles culicifacies||||kondagaon||mechanism_only#9,row,,present
+pmid:31873171|Phlebotomus argentipes||ddt||patna||mechanism_only#1,row,present,
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|bareilly||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|barmer||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|bastar||who_tube#1,row,present,
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|bikaner||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|dahod||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|jagdalpur/bastar||who_tube#1,row,,present
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|kanker||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|south tripura||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||alpha-cypermethrin|0.05%|surendranagar||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||cyfluthrin|0.15%|dahod||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||cyfluthrin|0.15%|surendranagar||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||ddt|4%|bareilly||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||ddt|4%|barmer||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||ddt|4%|bastar||who_tube#1,row,present,
+pmid:41507985|Anopheles culicifacies||ddt|4%|bikaner||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||ddt|4%|jagdalpur/bastar||who_tube#1,row,,present
+pmid:41507985|Anopheles culicifacies||ddt|4%|kanker||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||ddt|4%|south tripura||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|bareilly||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|barmer||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|bastar||who_tube#1,row,present,
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|bikaner||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|dahod||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|jagdalpur/bastar||who_tube#1,row,,present
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|kanker||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|south tripura||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||deltamethrin|0.05%|surendranagar||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||etofenprox|0.5%|dahod||who_tube#1,row,present,
+pmid:41507985|Anopheles culicifacies||etofenprox|0.5%|surendranagar||who_tube#1,row,present,
+pmid:41507985|Anopheles culicifacies||etofenprox|0.50%|dahod||who_tube#1,row,,present
+pmid:41507985|Anopheles culicifacies||etofenprox|0.50%|surendranagar||who_tube#1,row,,present
+pmid:41507985|Anopheles culicifacies||malathion|5%|bareilly||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||malathion|5%|barmer||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||malathion|5%|bastar||who_tube#1,row,present,
+pmid:41507985|Anopheles culicifacies||malathion|5%|bikaner||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||malathion|5%|jagdalpur/bastar||who_tube#1,row,,present
+pmid:41507985|Anopheles culicifacies||malathion|5%|kanker||who_tube#1,year,2021,
+pmid:41507985|Anopheles culicifacies||malathion|5%|south tripura||who_tube#1,year,2021,
+pmid:41507985|Anopheles minimus||alpha-cypermethrin|0.05%|udalguri||who_tube#1,year,2021,
+pmid:41507985|Anopheles minimus||cyfluthrin|0.15%|udalguri||who_tube#1,year,2021,
+pmid:41507985|Anopheles minimus||malathion|5%|udalguri||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||alpha-cypermethrin|0.05%|barmer||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||alpha-cypermethrin|0.05%|bikaner||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||alpha-cypermethrin|0.05%|dahod||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||alpha-cypermethrin|0.05%|north goa||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||alpha-cypermethrin|0.05%|surendranagar||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||cyfluthrin|0.15%|north goa||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||ddt|4%|barmer||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||ddt|4%|bikaner||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||ddt|4%|north goa||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||deltamethrin|0.05%|barmer||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||deltamethrin|0.05%|bikaner||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||deltamethrin|0.05%|north goa||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||etofenprox|0.5%|dahod||who_tube#1,row,present,
+pmid:41507985|Anopheles stephensi||etofenprox|0.5%|north goa||who_tube#1,row,present,
+pmid:41507985|Anopheles stephensi||etofenprox|0.5%|surendranagar||who_tube#1,row,present,
+pmid:41507985|Anopheles stephensi||etofenprox|0.50%|dahod||who_tube#1,row,,present
+pmid:41507985|Anopheles stephensi||etofenprox|0.50%|north goa||who_tube#1,row,,present
+pmid:41507985|Anopheles stephensi||etofenprox|0.50%|surendranagar||who_tube#1,row,,present
+pmid:41507985|Anopheles stephensi||malathion|5%|barmer||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||malathion|5%|bikaner||who_tube#1,year,2021,
+pmid:41507985|Anopheles stephensi||malathion|5%|north goa||who_tube#1,year,2021,

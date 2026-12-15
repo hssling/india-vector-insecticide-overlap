@@ -1,0 +1,60 @@
+key,field,pass1,pass2
+doi:10.21203/rs.3.rs-7201858/v1,eligibility,include,exclude
+doi:10.21203/rs.3.rs-7201858/v1|Culex quinquefasciatus||deltamethrin|0.02%|guwahati||cdc_bottle#1,row,present,
+pmid:22682024|Anopheles culicifacies||alpha-cypermethrin|200mg/m2net(interceptor)|kanker||cone#1,row,present,
+pmid:22682024|Anopheles culicifacies||alpha-cypermethrin|200mg/m2net(interceptor)|kanker||cone#2,row,present,
+pmid:22682024|Anopheles culicifacies||alpha-cypermethrin|200mg/m2net(interceptor)|kanker||cone#3,row,present,
+pmid:22682024|Anopheles culicifacies||alpha-cypermethrin|200mg/m2net(interceptor)|kanker||cone#4,row,present,
+pmid:22682024|Anopheles culicifacies||alpha-cypermethrin|200mg/m2net(interceptor)|kanker||cone#5,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||ddt|4%|gohpur||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||ddt|4%|kusumtola||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||ddt|4%|serajuli||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||deltamethrin|0.05%|gohpur||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||deltamethrin|0.05%|kusumtola||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||deltamethrin|0.05%|serajuli||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||malathion|5%|gohpur||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||malathion|5%|kusumtola||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||malathion|5%|serajuli||who_tube#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||temephos|0.001-0.05mg/l|borgong||larval_rr50#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||temephos|0.001-0.05mg/l|kusumtola||larval_rr50#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||temephos|0.001-0.05mg/l|rajgarh||larval_rr50#1,row,present,
+pmid:25886449|St. aegypti (Ae. aegypti)||temephos|0.001-0.05mg/l|serajuli||larval_rr50#1,row,present,
+pmid:25886449|St. aegypti||ddt|4%|gohpur||who_tube#1,row,,present
+pmid:25886449|St. aegypti||ddt|4%|kusumtola||who_tube#1,row,,present
+pmid:25886449|St. aegypti||ddt|4%|serajuli||who_tube#1,row,,present
+pmid:25886449|St. aegypti||deltamethrin|0.05%|gohpur||who_tube#1,row,,present
+pmid:25886449|St. aegypti||deltamethrin|0.05%|kusumtola||who_tube#1,row,,present
+pmid:25886449|St. aegypti||deltamethrin|0.05%|serajuli||who_tube#1,row,,present
+pmid:25886449|St. aegypti||malathion|5%|gohpur||who_tube#1,row,,present
+pmid:25886449|St. aegypti||malathion|5%|kusumtola||who_tube#1,row,,present
+pmid:25886449|St. aegypti||malathion|5%|serajuli||who_tube#1,row,,present
+pmid:25886449|St. aegypti||temephos||borgong||larval_rr50#1,row,,present
+pmid:25886449|St. aegypti||temephos||kusumtola||larval_rr50#1,row,,present
+pmid:25886449|St. aegypti||temephos||rajgarh||larval_rr50#1,row,,present
+pmid:25886449|St. aegypti||temephos||serajuli||larval_rr50#1,row,,present
+pmid:25886449|St. albopicta (Ae. albopictus)||ddt|4%|hawajan||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||ddt|4%|kathulbari||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||ddt|4%|sotia||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||deltamethrin|0.05%|hawajan||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||deltamethrin|0.05%|kathulbari||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||deltamethrin|0.05%|sotia||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||malathion|5%|hawajan||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||malathion|5%|kathulbari||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||malathion|5%|sotia||who_tube#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||temephos|0.001-0.05mg/l|baghmari||larval_rr50#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||temephos|0.001-0.05mg/l|hawajan||larval_rr50#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||temephos|0.001-0.05mg/l|kathulbari||larval_rr50#1,row,present,
+pmid:25886449|St. albopicta (Ae. albopictus)||temephos|0.001-0.05mg/l|sotia||larval_rr50#1,row,present,
+pmid:25886449|St. albopicta||ddt|4%|hawajan||who_tube#1,row,,present
+pmid:25886449|St. albopicta||ddt|4%|kathulbari||who_tube#1,row,,present
+pmid:25886449|St. albopicta||ddt|4%|sotia||who_tube#1,row,,present
+pmid:25886449|St. albopicta||deltamethrin|0.05%|hawajan||who_tube#1,row,,present
+pmid:25886449|St. albopicta||deltamethrin|0.05%|kathulbari||who_tube#1,row,,present
+pmid:25886449|St. albopicta||deltamethrin|0.05%|sotia||who_tube#1,row,,present
+pmid:25886449|St. albopicta||malathion|5%|hawajan||who_tube#1,row,,present
+pmid:25886449|St. albopicta||malathion|5%|kathulbari||who_tube#1,row,,present
+pmid:25886449|St. albopicta||malathion|5%|sotia||who_tube#1,row,,present
+pmid:25886449|St. albopicta||temephos||baghmari||larval_rr50#1,row,,present
+pmid:25886449|St. albopicta||temephos||hawajan||larval_rr50#1,row,,present
+pmid:25886449|St. albopicta||temephos||kathulbari||larval_rr50#1,row,,present
+pmid:25886449|St. albopicta||temephos||sotia||larval_rr50#1,row,,present
