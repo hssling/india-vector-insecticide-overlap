@@ -47,3 +47,13 @@ def test_table3_has_every_pair_and_history_without_counts():
     t3 = pd.read_csv(ROOT / "outputs" / "table3.csv")
     assert len(t3) == 30
     assert t3[t3.status == "history"].resistant_tests.isna().all()
+
+
+def test_rows_behind_each_count_are_the_counted_rows():
+    from vio.programme import rows_behind
+    t = rows_fx([("P. argentipes", "ddt", "3B", "adult", "2018", "resistant", "Jharkhand", "computed"),
+                 ("P. argentipes", "ddt", "3B", "adult", "2010", "resistant", "Bihar", "computed"),
+                 ("P. argentipes", "ddt", "3B", "adult", "2019", "susceptible", "Bihar", "computed")])
+    rows = rows_behind(pair(), t, search_year=2026)
+    assert list(rows.index) == [0]
+    assert match(pair(), t, 2026).iloc[0].resistant_tests == len(rows)
