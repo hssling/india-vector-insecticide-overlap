@@ -118,3 +118,20 @@ def test_notices_short_texts_and_retracted_papers_are_not_read():
                                chars=[5000, 300, 0, 9000]))
     pre = pd.DataFrame(dict(key=["d"], eligibility=["exclude"], reason=["retracted"]))
     assert readable(status, pre) == ["a"]
+
+
+def test_author_wording_and_row_order_do_not_make_disagreements():
+    p1 = frame(PAPER, dict(TEST, mortality="49", author_status="resistance reported"),
+               dict(TEST, mortality="80", author_status="tolerant"))
+    p2 = frame(PAPER, dict(TEST, mortality="80", author_status="possible resistance"),
+               dict(TEST, mortality="49", author_status="resistant"))
+    papers, tests, pd_, td = reconcile_passes(p1, p2)
+    assert td.empty and len(tests) == 2
+
+
+def test_a_missing_year_is_a_value_disagreement_not_a_missing_test():
+    p1 = frame(PAPER, TEST)
+    p2 = frame(PAPER, dict(TEST, year=""))
+    papers, tests, pd_, td = reconcile_passes(p1, p2)
+    listed = to_disagreements(pd_, td)
+    assert list(listed.field) == ["year"] and list(listed.pass1) == ["2015"]

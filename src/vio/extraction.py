@@ -7,7 +7,7 @@ import re
 
 import pandas as pd
 
-from vio.evidence import eligible, record_key, status_of
+from vio.evidence import _author, eligible, record_key, status_of
 from vio.review import reconcile
 
 PAPER_FIELDS = ["india", "english", "review", "conference_abstract", "preprint", "multi_country", "india_separable",
@@ -17,7 +17,7 @@ TEST_FIELDS = ["species", "vector_layer", "active", "concentration", "diagnostic
                "mechanism_found", "q_control_reported", "q_abbott", "q_n_adequate", "q_standard", "q_source_stated"]
 COLUMNS = ["paper", "test_type"] + PAPER_FIELDS + [f for f in TEST_FIELDS if f not in PAPER_FIELDS] + ["notes"]
 COMPARED_PAPER = ["eligibility"]
-COMPARED_TEST = ["diagnostic", "n_tested", "mortality", "control", "rr50", "author_status", "state"]
+COMPARED_TEST = ["year", "diagnostic", "n_tested", "mortality", "control", "rr50", "author_status", "state"]
 NUMERIC = ["exposure_min", "holding_h", "year", "n_tested", "mortality", "control", "rr50"]
 FREE = {"notes", "reason", "author_status", "mechanism_found"}
 LISTS = {"state", "district"}  # several values separated by ";"
@@ -49,11 +49,29 @@ def split(frame):
     return frame[paper].reset_index(drop=True), frame[~paper].reset_index(drop=True)
 
 
+def _num(value):
+    try:
+        return float(value)
+    except ValueError:
+        return float("inf")
+
+
 def _keyed(tests):
+    """Key = paper and record key without the year (compared as a value instead); tests sharing a key are numbered in order of mortality, then number tested, then
+    resistance ratio (not reading order, which shifts when one reader writes an extra row)."""
     tests = tests.copy()
-    tests["key"] = [r["paper"] + "|" + "|".join(record_key(r)) for r in tests.to_dict("records")]
+    tests["key"] = [r["paper"] + "|" + "|".join(record_key(dict(r, year=""))) for r in tests.to_dict("records")]
+    order = pd.DataFrame({c: tests[c].map(_num) for c in ("mortality", "n_tested", "rr50")})
+    tests = tests.assign(**{"_" + c: order[c] for c in order}).sort_values(
+        ["key", "_mortality", "_n_tested", "_rr50"], kind="stable")
     tests["key"] = tests["key"] + "#" + (tests.groupby("key").cumcount() + 1).astype(str)
-    return tests
+    return tests.drop(columns=["_mortality", "_n_tested", "_rr50"]).sort_index()
+
+
+def _verdicts(frame):
+    out = frame.copy()
+    out["author_status"] = [(_author(v) or v) if v else "" for v in out.author_status]
+    return out
 
 
 def reconcile_passes(pass1, pass2):
@@ -65,7 +83,7 @@ def reconcile_passes(pass1, pass2):
     t1, t2 = _keyed(t1).assign(present="yes"), _keyed(t2).assign(present="yes")
     cols = ["key", "present"] + COLUMNS
     agreed_p, dis_p = reconcile(p1[cols], p2[cols], ["key"], ["present"] + COMPARED_PAPER)
-    agreed_t, dis_t = reconcile(t1[cols], t2[cols], ["key"], ["present"] + COMPARED_TEST)
+    agreed_t, dis_t = reconcile(_verdicts(t1[cols]), _verdicts(t2[cols]), ["key"], ["present"] + COMPARED_TEST)
     keep = lambda agreed, source: source[source.key.isin(agreed.key)].drop(  # noqa: E731
         columns="present").reset_index(drop=True)
     return keep(agreed_p, p1), keep(agreed_t, t1), dis_p, dis_t

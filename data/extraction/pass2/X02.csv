@@ -1,0 +1,141 @@
+paper,test_type,india,english,review,conference_abstract,preprint,multi_country,india_separable,field_population,cross_resistance,agri_household_use,eligibility,reason,species,vector_layer,active,concentration,diagnostic,exposure_min,holding_h,state,district,year,n_tested,mortality,control,rr50,author_status,mechanism_tested,mechanism_found,q_control_reported,q_abbott,q_n_adequate,q_standard,q_source_stated,notes
+pmid:31873171,paper,yes,yes,no,no,no,no,,yes,no,none,include,,,,,,,,,,,,,,,,,,,,,,,,
+pmid:31873171,who_tube,,,,,,,,,,,,,P. argentipes,sand fly,ddt,4%,yes,60,24,Bihar,Gaya,,100,100,,,susceptible,none,,no,no,yes,yes,unclear,Kaler Gaya; wild-collected sandflies; year not stated; 5 tubes of 20
+pmid:31873171,who_tube,,,,,,,,,,,,,P. argentipes,sand fly,ddt,4%,yes,60,24,Bihar,Patna,2014,,,,,resistant,none,,no,no,unclear,yes,unclear,Vikram village; wild-collected Apr-Jun 2014; over 60 pct survived at 24 h so mortality under 40; exact values not given
+pmid:41507985,paper,yes,yes,no,no,no,no,,yes,no,none,include,,,,,,,,,,,,,,,,,,,,,,,,
+pmid:41507985,who_tube,,,,,,,,,,,,,An. minimus,mosquito,alpha-cypermethrin,0.05%,yes,,,Assam,Udalguri,,,98,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. minimus,mosquito,malathion,5%,yes,,,Assam,Udalguri,,,98,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. minimus,mosquito,cyfluthrin,0.15%,yes,,,Assam,Udalguri,,,98,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.05%,yes,,,Chhattisgarh,Jagdalpur/Bastar,,,82.5,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,,,Chhattisgarh,Jagdalpur/Bastar,,,91.3,,,possible resistance,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,,,Chhattisgarh,Jagdalpur/Bastar,,,16.3,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,,,Chhattisgarh,Jagdalpur/Bastar,,,75.0,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.05%,yes,,,Chhattisgarh,Kanker,,,72.9,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,,,Chhattisgarh,Kanker,,,69.9,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,,,Chhattisgarh,Kanker,,,44.4,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,,,Chhattisgarh,Kanker,,,63.5,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,alpha-cypermethrin,0.05%,yes,,,Goa,North Goa,,,80,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,deltamethrin,0.05%,yes,,,Goa,North Goa,,,93,,,possible resistance,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,ddt,4%,yes,,,Goa,North Goa,,,25,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,malathion,5%,yes,,,Goa,North Goa,,,33,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,cyfluthrin,0.15%,yes,,,Goa,North Goa,,,89,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,etofenprox,0.50%,yes,,,Goa,North Goa,,,99,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.05%,yes,,,Gujarat,Surendranagar,,,99,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,,,Gujarat,Surendranagar,,,88,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,cyfluthrin,0.15%,yes,,,Gujarat,Surendranagar,,,76,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,etofenprox,0.50%,yes,,,Gujarat,Surendranagar,,,72,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,alpha-cypermethrin,0.05%,yes,,,Gujarat,Surendranagar,,,99,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,etofenprox,0.50%,yes,,,Gujarat,Surendranagar,,,76,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.05%,yes,,,Gujarat,Dahod,,,98,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,,,Gujarat,Dahod,,,87,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,cyfluthrin,0.15%,yes,,,Gujarat,Dahod,,,72,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,etofenprox,0.50%,yes,,,Gujarat,Dahod,,,80,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,alpha-cypermethrin,0.05%,yes,,,Gujarat,Dahod,,,99,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,etofenprox,0.50%,yes,,,Gujarat,Dahod,,,64,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.05%,yes,,,Rajasthan,Barmer,,,97,,,possible resistance,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,,,Rajasthan,Barmer,,,99.2,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,,,Rajasthan,Barmer,,,46.8,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,,,Rajasthan,Barmer,,,87,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,alpha-cypermethrin,0.05%,yes,,,Rajasthan,Barmer,,,96,,,possible resistance,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,deltamethrin,0.05%,yes,,,Rajasthan,Barmer,,,91,,,possible resistance,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,ddt,4%,yes,,,Rajasthan,Barmer,,,66,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,malathion,5%,yes,,,Rajasthan,Barmer,,,62,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.05%,yes,,,Rajasthan,Bikaner,,,98,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,,,Rajasthan,Bikaner,,,100,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,,,Rajasthan,Bikaner,,,100,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,,,Rajasthan,Bikaner,,,100,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,alpha-cypermethrin,0.05%,yes,,,Rajasthan,Bikaner,,,97,,,possible resistance,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,deltamethrin,0.05%,yes,,,Rajasthan,Bikaner,,,94,,,possible resistance,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,ddt,4%,yes,,,Rajasthan,Bikaner,,,68,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. stephensi,mosquito,malathion,5%,yes,,,Rajasthan,Bikaner,,,76,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.05%,yes,,,Uttar Pradesh,Bareilly,,,99.17,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,,,Uttar Pradesh,Bareilly,,,99.09,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,,,Uttar Pradesh,Bareilly,,,76.85,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,,,Uttar Pradesh,Bareilly,,,71.84,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.05%,yes,,,Tripura,South Tripura,,,100,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,,,Tripura,South Tripura,,,99.17,,,susceptible,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,ddt,4%,yes,,,Tripura,South Tripura,,,67.5,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:41507985,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,,,Tripura,South Tripura,,,62.73,,,resistant,none,,no,no,unclear,unclear,unclear,Table 5
+pmid:30409140,paper,yes,yes,no,no,no,no,,yes,no,mentioned,include,,,,,,,,,,,,,,,,,,,,,,,,
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,91,100,,,susceptible,none,,no,yes,unclear,yes,yes,C1; KdT50 30 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,103,95,,,possible resistance,none,,no,yes,yes,yes,yes,C2; KdT50 40 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,33,100,,,susceptible,none,,no,yes,unclear,yes,yes,C3; KdT50 36 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,100,98,,,susceptible,none,,no,yes,yes,yes,yes,C4; KdT50 33 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,105,99,,,susceptible,none,,no,yes,yes,yes,yes,C5; KdT50 31 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,98,99,,,susceptible,none,,no,yes,unclear,yes,yes,C6; KdT50 43 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,83,98,,,susceptible,none,,no,yes,unclear,yes,yes,C7; KdT50 38 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,100,84,,,resistant,none,,no,yes,yes,yes,yes,C8; KdT50 62 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,67,97,,,possible resistance,none,,no,yes,unclear,yes,yes,C9; KdT50 43 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,103,99,,,susceptible,none,,no,yes,yes,yes,yes,C10; KdT50 33 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,29,93,,,possible resistance,none,,no,yes,unclear,yes,yes,C11; KdT50 53 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,94,100,,,susceptible,none,,no,yes,yes,yes,yes,C12; KdT50 31 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,98,96,,,possible resistance,none,,no,yes,yes,yes,yes,C13; KdT50 44 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,120,99,,,susceptible,none,,no,yes,yes,yes,yes,C14; KdT50 36 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,101,98,,,susceptible,none,,no,yes,yes,yes,yes,C15; KdT50 43 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2014,100,90,,,possible resistance,none,,no,yes,yes,yes,yes,C16; KdT50 36 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,113,96,,,possible resistance,none,,no,yes,yes,yes,yes,C1 post-LLIN I; KdT50 57 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,112,97,,,possible resistance,none,,no,yes,yes,yes,yes,C2 post-LLIN I; KdT50 54 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,77,96,,,possible resistance,none,,no,yes,unclear,yes,yes,C3 post-LLIN I; KdT50 43 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,79,97,,,possible resistance,none,,no,yes,unclear,yes,yes,C4 post-LLIN I; KdT50 27 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,115,99,,,susceptible,none,,no,yes,yes,yes,yes,C5 post-LLIN I; KdT50 41 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,63,97,,,possible resistance,none,,no,yes,unclear,yes,yes,C6 post-LLIN I; KdT50 39 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,100,84,,,resistant,none,,no,yes,yes,yes,yes,C7 post-LLIN I; KdT50 67 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,104,89,,,resistant,none,,no,yes,yes,yes,yes,C8 post-LLIN I; KdT50 57 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,70,90,,,possible resistance,none,,no,yes,unclear,yes,yes,C9 post-LLIN I; KdT50 37 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,71,97,,,possible resistance,none,,no,yes,unclear,yes,yes,C10 post-LLIN I; KdT50 35 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,53,92,,,possible resistance,none,,no,yes,unclear,yes,yes,C11 post-LLIN I; KdT50 46 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,44,93,,,possible resistance,none,,no,yes,unclear,yes,yes,C12 post-LLIN I; KdT50 37 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,49,100,,,susceptible,none,,no,yes,unclear,yes,yes,C13 post-LLIN I; KdT50 31 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,56,89,,,resistant,none,,no,yes,unclear,yes,yes,C14 post-LLIN I; KdT50 38 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,48,86,,,resistant,none,,no,yes,unclear,yes,yes,C15 post-LLIN I; KdT50 38 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,59,100,,,susceptible,none,,no,yes,unclear,yes,yes,C16 post-LLIN I; KdT50 42 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,103,97,,,possible resistance,none,,no,yes,yes,yes,yes,C1 post-LLIN II; KdT50 50 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,102,98,,,susceptible,none,,no,yes,yes,yes,yes,C2 post-LLIN II; KdT50 56 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,84,92,,,possible resistance,none,,no,yes,unclear,yes,yes,C3 post-LLIN II; KdT50 45 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,95,87,,,resistant,none,,no,yes,yes,yes,yes,C4 post-LLIN II; KdT50 59 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,81,92,,,possible resistance,none,,no,yes,unclear,yes,yes,C5 post-LLIN II; KdT50 41 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,81,91,,,possible resistance,none,,no,yes,unclear,yes,yes,C6 post-LLIN II; KdT50 50 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,78,97,,,possible resistance,none,,no,yes,unclear,yes,yes,C7 post-LLIN II; KdT50 42 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,82,93,,,possible resistance,none,,no,yes,yes,yes,yes,C8 post-LLIN II; KdT50 48 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,91,77,,,resistant,none,,no,yes,yes,yes,yes,C9 post-LLIN II; KdT50 53 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,60,82,,,resistant,none,,no,yes,unclear,yes,yes,C10 post-LLIN II; KdT50 55 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,104,83,,,resistant,none,,no,yes,yes,yes,yes,C11 post-LLIN II; KdT50 60 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,78,99,,,susceptible,none,,no,yes,yes,yes,yes,C12 post-LLIN II; KdT50 39 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,94,92,,,possible resistance,none,,no,yes,yes,yes,yes,C13 post-LLIN II; KdT50 54 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,101,62,,,resistant,none,,no,yes,yes,yes,yes,C14 post-LLIN II; KdT50 77 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,82,96,,,possible resistance,none,,no,yes,yes,yes,yes,C15 post-LLIN II; KdT50 44 min
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,2015,72,96,,,possible resistance,none,,no,yes,yes,yes,yes,C16 post-LLIN II; KdT50 40 min
+pmid:30409140,synergist,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,,,99,,,,synergist,PBO synergism,,,,,,PBO 1 h pre-exposure then insecticide 1 h; mean +/- SD 99 +/- 1; insecticide alone 90 +/- 7
+pmid:30409140,synergist,,,,,,,,,,,,,An. culicifacies,mosquito,deltamethrin,0.05%,yes,60,24,Chhattisgarh,Kondagaon,,,99,,,,synergist,TPP synergism,,,,,,TPP 1 h pre-exposure then insecticide 1 h; mean +/- SD 99 +/- 1; insecticide alone 90 +/- 7
+pmid:30409140,synergist,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.01%,no,60,24,Chhattisgarh,Kondagaon,,,95,,,,synergist,PBO synergism,,,,,,PBO 1 h pre-exposure then insecticide 1 h; mean +/- SD 95 +/- 4; insecticide alone 63 +/- 14
+pmid:30409140,synergist,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.01%,no,60,24,Chhattisgarh,Kondagaon,,,70,,,,synergist,TPP synergism,,,,,,TPP 1 h pre-exposure then insecticide 1 h; mean +/- SD 70 +/- 0; insecticide alone 63 +/- 14
+pmid:30409140,synergist,,,,,,,,,,,,,An. culicifacies,mosquito,alpha-cypermethrin,0.01%,no,60,24,Chhattisgarh,Kondagaon,,,83,,,,synergist,DEF synergism,,,,,,DEF 1 h pre-exposure then insecticide 1 h; mean +/- SD 83 +/- 0; insecticide alone 63 +/- 14 (text also gives 63 +/- 4)
+pmid:30409140,synergist,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Chhattisgarh,Kondagaon,,,63,,,,synergist,PBO antagonism,,,,,,PBO 1 h pre-exposure then insecticide 1 h; mean +/- SD 63 +/- 14; insecticide alone 73 +/- 9
+pmid:30409140,synergist,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Chhattisgarh,Kondagaon,,,85,,,,synergist,TPP synergism,,,,,,TPP 1 h pre-exposure then insecticide 1 h; mean +/- SD 85 +/- 11; insecticide alone 73 +/- 9
+pmid:30409140,synergist,,,,,,,,,,,,,An. culicifacies,mosquito,malathion,5%,yes,60,24,Chhattisgarh,Kondagaon,,,95,,,,synergist,DEF synergism,,,,,,DEF 1 h pre-exposure then insecticide 1 h; mean +/- SD 95 +/- 0; insecticide alone 73 +/- 9
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies species B,mosquito,malathion,5%,yes,60,,Chhattisgarh,Kondagaon,2015,,,,,,none,,no,no,unclear,unclear,unclear,post-LLIN I 1-h mortality 77 pct; 24-h value not reported; Additional file 1 Table S2
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies species B,mosquito,malathion,5%,yes,60,,Chhattisgarh,Kondagaon,2015,,,,,,none,,no,no,unclear,unclear,unclear,post-LLIN II 1-h mortality 66 pct; 24-h value not reported; Additional file 1 Table S2
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies species C,mosquito,malathion,5%,yes,60,,Chhattisgarh,Kondagaon,2015,,,,,,none,,no,no,unclear,unclear,unclear,post-LLIN I 1-h mortality 25 pct; 24-h value not reported; Additional file 1 Table S2
+pmid:30409140,who_tube,,,,,,,,,,,,,An. culicifacies species C,mosquito,malathion,5%,yes,60,,Chhattisgarh,Kondagaon,2015,,,,,,none,,no,no,unclear,unclear,unclear,post-LLIN II 1-h mortality 71 pct; 24-h value not reported; Additional file 1 Table S2
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,60,,,,,esterases;P450s,a-est 1.14+/-0.56 sig; b-est 1.04+/-0.53 sig; MO 0.0030+/-0.0011 ns,,,,,,C1 post-LLIN I; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,60,,,,,esterases;P450s,a-est 1.27+/-0.55 sig; b-est 1.27+/-0.61 sig; MO 0.0034+/-0.0014 sig,,,,,,C2 post-LLIN I; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,53,,,,,esterases;P450s,a-est 1.50+/-0.72 sig; b-est 1.38+/-0.70 sig; MO 0.0027+/-0.0011 ns,,,,,,C9 post-LLIN I; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,123,,,,,esterases;P450s,a-est 1.37+/-0.65 sig; b-est 1.38+/-0.70 sig; MO 0.0031+/-0.0013 sig,,,,,,C11 post-LLIN I; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,30,,,,,esterases;P450s,a-est 1.39+/-0.64 sig; b-est 1.14+/-0.67 sig; MO 0.0064+/-0.0024 sig,,,,,,C12 post-LLIN I; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 1.78+/-0.79 sig; b-est 1.39+/-0.68 sig; MO 0.0047+/-0.0017 sig,,,,,,C1 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 0.91+/-0.47 sig; b-est 0.74+/-0.43 sig; MO 0.0042+/-0.0020 sig,,,,,,C2 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 1.05+/-0.57 sig; b-est 0.86+/-0.52 sig; MO 0.0075+/-0.0045 sig,,,,,,C6 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,34,,,,,esterases;P450s,a-est 1.57+/-0.77 sig; b-est 1.12+/-0.70 sig; MO 0.0052+/-0.0015 sig,,,,,,C8 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 0.91+/-0.54 sig; b-est 0.81+/-0.52 sig; MO 0.0040+/-0.0020 sig,,,,,,C9 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 1.35+/-0.72 sig; b-est 0.98+/-0.62 sig; MO 0.0058+/-0.0024 ns,,,,,,C10 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 0.90+/-0.60 sig; b-est 0.72+/-0.57 ns; MO 0.0051+/-0.0016 sig,,,,,,C11 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 1.20+/-0.58 sig; b-est 0.87+/-0.54 sig; MO 0.0040+/-0.0022 sig,,,,,,C12 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 0.96+/-0.55 sig; b-est 0.82+/-0.56 sig; MO 0.0045+/-0.0016 sig,,,,,,C13 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 1.05+/-0.60 sig; b-est 0.91+/-0.52 sig; MO 0.0034+/-0.0013 sig,,,,,,C15 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,47,,,,,esterases;P450s,a-est 2.25+/-1.00 sig; b-est 2.21+/-1.08 sig; MO 0.0065+/-0.0018 sig,,,,,,C16 post-LLIN II; units mmol/min/mg; lab strain a-est 0.62 b-est 0.50 MO 0.0026
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,408,,,,,kdr L1014F;L1014S,alive L 0.78 F 0.12 S 0.10; dead L 0.94 F 0.03 S 0.03,,,,,,Survey I pooled 16 clusters; 25 alive 383 dead; Fisher p<0.0002
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,490,,,,,kdr L1014F;L1014S,alive L 0.78 F 0.12 S 0.10; dead L 0.93 F 0.05 S 0.02,,,,,,Survey II pooled 16 clusters; 72 alive 418 dead; Fisher p<1.15e-6
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,,,,,,ace-1,propoxur AChE inhibition 82 to 99 pct in 5 clusters,,,,,,Post-LLIN I; lab strain 98 +/- 1.1 pct inhibition; per-cluster values only in Fig 4
+pmid:30409140,mechanism_only,,,,,,,,,,,,,An. culicifacies,mosquito,,,,,,Chhattisgarh,Kondagaon,2015,,,,,,ace-1,propoxur AChE inhibition 96 to 98 pct in 11 clusters,,,,,,Post-LLIN II; lab strain 98 +/- 1.1 pct inhibition; per-cluster values only in Fig 4
+pmid:20858290,paper,yes,yes,no,no,no,no,,yes,no,none,include,,,,,,,,,,,,,,,,,,,,,,,,
+pmid:20858290,who_tube,,,,,,,,,,,,,An. minimus,mosquito,ddt,4%,yes,,24,Meghalaya,West Garo Hills,2007,30,100,,,susceptible,none,,no,no,no,unclear,unclear,Dalu CHC; two replicates of 15; study May-June 2007; exposure time not stated; 24 h after exposure
