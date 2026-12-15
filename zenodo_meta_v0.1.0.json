@@ -22,7 +22,7 @@
   "One Health",
   "India"
  ],
- "description": "<p>Analysis plan (docs/ANALYSIS_PLAN.md v1.0) and build code for a descriptive study of the insecticides approved in India for vector control that are also registered for crops and sold for households, their reported national consumption, the Indian evidence on insecticide resistance in mosquito and sand-fly vectors, and the national programme's guidance. The plan is deposited before the systematic searches are run and before the overlap, consumption and resistance tables are computed; it states what had been seen in the feasibility checks.</p><p>Code: MIT licence. Third-party source documents are not redistributed; their addresses and SHA-256 hashes are in data/source_register.csv.</p>",
+ "description": "<p>Analysis plan (docs/ANALYSIS_PLAN.md v1.0) and build code for a descriptive study of the insecticides approved in India for vector control that are also registered for crops and sold for households, their reported national consumption, the Indian evidence on insecticide resistance in mosquito and sand-fly vectors, and the national programme's guidance. The plan is deposited before the systematic searches are run and before the overlap, consumption and resistance tables are computed; it states what had been seen in the feasibility checks.</p><p>Code: MIT licence. Analysis plan, protocol documents and curated tables: CC BY 4.0. Both ask only for attribution. Third-party source documents are not redistributed; their addresses and SHA-256 hashes are in data/source_register.csv.</p>",
  "related_identifiers": [
   {
    "identifier": "https://github.com/hssling/india-vector-insecticide-overlap/tree/v0.1.0",

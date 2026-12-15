@@ -7,8 +7,7 @@ release carries a Zenodo DOI and serves as the pre-registration. Code and output
 
 ## Data
 
-CIB&RC lists of registered pesticide uses and of formulations approved for public-health and household use (study 24 census, Zenodo 10.5281/zenodo.25091533), DPPQS pesticide-wise consumption, NCVBDC programme guidance, WHO and IRAC classifications, and published studies of insecticide resistance in Indian disease vectors (published documents). Unit-level survey files are not redistributed; obtain them from the original provider.
-Only code and aggregate outputs are kept here.
+CIB&RC lists of registered pesticide uses and of formulations approved for public-health and household use (study 24 census, Zenodo 10.5281/zenodo.25091533), DPPQS pesticide-wise consumption, NCVBDC programme guidance, WHO and IRAC classifications, and published studies of insecticide resistance in Indian disease vectors (published documents). Third-party source documents are not redistributed, because others hold their copyright; `data/source_register.csv` gives the address and SHA-256 hash of each, so anyone can fetch and check the same files.
 
 ## Layout
 
@@ -21,7 +20,7 @@ Only code and aggregate outputs are kept here.
 
 ## Licence
 
-Code: MIT (`LICENSE`). Derived aggregate outputs: CC BY 4.0 (`LICENSE-DATA`).
+Code: MIT (`LICENSE`). Analysis plan and protocol documents (`docs/`), curated tables (`data/`) and aggregate outputs (`outputs/`): CC BY 4.0 (`LICENSE-DATA`). Both licences ask only for attribution; reuse, adaptation and commercial use are allowed.
 
 ## Citation
 
