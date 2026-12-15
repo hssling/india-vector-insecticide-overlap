@@ -72,3 +72,9 @@ Indian Journal of Malariology, Journal of Communicable Diseases and Journal of V
 - `src/14_figures.py`: Fig. 1 register overlap (UpSet-style), Fig. 2 reported national consumption of the 11 public-health actives also on crops (2025-26 dashed and open, provisional; "not reported" a gap), Fig. 3 evidence map (species x class x period; number = tests with a status, shade = share resistant, sequential blue), Fig. 4 PRISMA 2020 flow. PNG 600 dpi, TIFF 1200 dpi LZW, EPS; all 6.75 in wide or less. Each PNG read: year labels rotated (they touched), PRISMA "other methods" arrow routed at right angles.
 - `src/15_supplement.py`: `supp_S1.xlsx`, 16 sheets (1,403 test records; 256 with no collection year listed apart).
 - Committed text check: no quoted passage over 74 characters in any extraction or log file.
+
+## Corrections at the draft's accuracy review (16 December 2026)
+- Malaria Threats Map: 39 cited sources were added (5 with a PubMed record, 34 citation-only); two citation-only entries carried the same title, so they make 37 records (PRISMA count).
+- Not obtained (296 rows plus one front page only = 297): about a third are from Indian journals (J Vector Borne Dis 36, Indian J Malariol 26, J Commun Dis 18, Indian J Med Res 14, Indian J Exp Biol 5, J Environ Biol 5); of 253 with a year, 127 are before 2010 and 65 from 2016 on. The earlier note 'mostly older issues of' Indian journals overstated this.
+- Table 3 now gives window_tests (every classed test of the pair in the window) as the denominator beside resistant_tests (`vio.programme.match`).
+- DEV-9 recorded (Indian Journal of Malariology in the journal check).

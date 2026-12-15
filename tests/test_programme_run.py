@@ -57,3 +57,13 @@ def test_rows_behind_each_count_are_the_counted_rows():
     rows = rows_behind(pair(), t, search_year=2026)
     assert list(rows.index) == [0]
     assert match(pair(), t, 2026).iloc[0].resistant_tests == len(rows)
+
+
+def test_window_tests_count_every_classed_test_as_the_denominator():
+    t = rows_fx([("P. argentipes", "ddt", "3B", "adult", "2018", "resistant", "Jharkhand", "computed"),
+                 ("P. argentipes", "ddt", "3B", "adult", "2019", "susceptible", "Bihar", "computed"),
+                 ("P. argentipes", "ddt", "3B", "adult", "2019", "possible", "Odisha", "computed"),
+                 ("P. argentipes", "ddt", "3B", "adult", "2019", "", "Bihar", "computed"),
+                 ("P. argentipes", "ddt", "3B", "adult", "2010", "susceptible", "Bihar", "computed")])
+    row = match(pair(), t, search_year=2026).iloc[0]
+    assert (row.window_tests, row.resistant_tests, row.area_window_tests, row.area_resistant_tests) == (3, 1, 2, 1)
