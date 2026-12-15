@@ -1,0 +1,45 @@
+active,first_t,last_t,rows_matched,rows_unmatched
+acetamiprid,104.904,191.26999999999998,1,0
+allethrin,104.0,14.04,1,0
+alpha-cypermethrin,169.402,94.191,2,1
+azadirachtin,258.34950100000003,200.788,1,1
+bacillus sphaericus,,,0,0
+bacillus thuringiensis var. israelensis,,,0,1
+beta-cyfluthrin,248.004,11.854000000000001,2,0
+bifenthrin,43.02,40.416,2,1
+bioallethrin,21.496000000000002,21.676,1,0
+bistrifluron,,,0,0
+chlorpyrifos,1124.048,1547.885,3,1
+chlorpyrifos-methyl,,,0,1
+clothianidin,15.0,3.001,1,0
+cyfluthrin,,,0,1
+cypermethrin,412.91200000000003,707.189,3,2
+cyphenothrin,7.0,0.0,1,0
+d-allethrin,,,0,0
+ddt,,,0,0
+deltamethrin,25.578000000000003,64.60400000000001,1,2
+diflubenzuron,3.0,0.0,1,0
+dinotefuran,4.0,15.472999999999999,1,0
+emamectin benzoate,184.039,113.62500000000001,1,3
+fenitrothion,17.55,0.0,1,0
+fipronil,239.99099999999999,503.715,1,2
+imidacloprid,313.68600000000004,384.246,3,2
+imiprothrin,2.0,0.0,1,0
+lambda-cyhalothrin,151.973,214.351,1,3
+malathion,312.551,631.1510000000001,1,0
+metofluthrin,,,0,0
+novaluron,15.0,4.0,1,3
+permethrin,3.0,1.0,1,0
+pirimiphos-methyl,2.0,0.0,1,0
+prallethrin,,,0,0
+propetamphos,,,0,1
+propoxur,3.652,0.265,1,0
+pyrethrins,16.0,0.0,1,0
+pyriproxyfen,0.026,0.0,1,2
+renofluthrin,,,0,0
+s-bioallethrin,,,0,0
+spinosad,17.0,24.7,1,1
+sulfoxaflor,,,0,0
+temephos,7.05,0.0,1,0
+thiamethoxam,242.75,196.769,1,3
+transfluthrin,10.538,1.407,1,0

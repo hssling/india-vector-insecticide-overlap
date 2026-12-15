@@ -1,0 +1,34 @@
+name,group
+Diaginal,i
+Endosulphan,i
+Synthetic Pyrethrum,i
+Others Insecticides,i
+Maneb,f
+Sodium Penta Chlorophenate,f
+Others Fungicides,f
+2:4 Dichlorophenoxy Acitic Acid And Its Esters,h
+MCPA (CHLOROMETHYL PHENOXY ACETIC ACID),h
+Others Herbicides,h
+Aluminium Phosphide (e.g. Phostoxin),fm
+Calcium Cynamide,fm
+CONTAINING BROMOMETHANE(METHYL BROMIDE)/BROMOCHLOROMETHANE,fm
+>=90%DICHLOROPROPENE AND DICHLOROPROPANE MIXTURE(DD MIXTURE),fm
+Gibberallic Acid,pgr
+PGR,pgr
+BROMADIOLONE CONFORMING TO IS 12914.,r
+Disinfectants,misc
+Paper Impregnated,misc
+"Pesticides, not elsewhere specified",misc
+Repellant for Insect,misc
+Weedicides and weed killing agents,misc
+"CARTAP HYDROCHLORIDE(i),MANCOZEB(f),METIRAM(f),PROPINEB(f),THIOBENC(i)",misc
+"FLRPYRXFEN BNZL(h),FLUROXPR MPTYL(h),HALXIFN-MTHL(h),HALOXFP-R-MTHL(h),P",misc
+"BSPRBC-NA,AMTRCTRDN(f),AZXYSTRBN(f),BNZPYRMXM(h),BPRMT(h),FLRSLAM(h),PLYOXN(f)",misc
+"AMTRYN(h),ATRZIN(h),CARFNTRZN ETHL(h),CYPROCNZL(f),DFNOCNZL(f),FLUSILZL(f),HXA(f)",misc
+"CRBNDZM(f),BITRTNL(f),CHLRFNPYR(i),CHLRFLUZURN(i),FNOXPRP-P-ETHL(h),FLUFNZN(h)",misc
+"BNTAZON(h),BIXLZON(h),CLOMZN(h),DAZOMT(h),DIMTHOMORPH(f),ETOXZLE,FLUNSLFN(f),F",misc
+"AMISLBRM(f),AZMSLFRN(f),BENSLFRN MTHL(f),CHLRIMRN ETHL(i),CYAZFAMD(f),CYZOF(f)",misc
+"AMETRCTRDIN(h),AMISLBRM(f),AUREOFNGN(f),AZOXYSTRBN(f),BENLXYL(h),BENLXYL M(h),",misc
+"1-MTHL CYCLPRPNE(i),6-BNZYLADNIN(i),CYCLNLDE(i),FORCHLROFNRON(h),PACLOBT(h)",misc
+"ACEQUINOCYL(i),BIFENAZATE(i),BRODIFACOUM(r),COUMACHLOR(r),COUMATETRALYL(r)",misc
+Other Similar Products  N.E.S.,misc

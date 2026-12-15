@@ -1,0 +1,221 @@
+active,year,tonnes,status,rows_not_reported,combination_only,provisional
+acetamiprid,2021-22,104.904,reported,0,False,False
+acetamiprid,2022-23,111.053,reported,0,False,False
+acetamiprid,2023-24,121.43079999999999,reported,0,False,False
+acetamiprid,2024-25,191.26999999999998,reported,0,False,False
+acetamiprid,2025-26,166.61599999999999,reported,0,False,True
+allethrin,2021-22,104.0,reported,0,False,False
+allethrin,2022-23,31.1,reported,0,False,False
+allethrin,2023-24,22.122,reported,0,False,False
+allethrin,2024-25,14.04,reported,0,False,False
+allethrin,2025-26,10.104,reported,0,False,True
+alpha-cypermethrin,2021-22,169.402,reported,1,False,False
+alpha-cypermethrin,2022-23,73.523,reported,0,False,False
+alpha-cypermethrin,2023-24,73.187,reported,1,False,False
+alpha-cypermethrin,2024-25,94.191,reported,0,False,False
+alpha-cypermethrin,2025-26,91.35499999999999,reported,0,False,True
+azadirachtin,2021-22,258.34950100000003,reported,1,False,False
+azadirachtin,2022-23,146.136,reported,1,False,False
+azadirachtin,2023-24,258.904,reported,0,False,False
+azadirachtin,2024-25,200.788,reported,0,False,False
+azadirachtin,2025-26,473.051,reported,0,False,True
+bacillus sphaericus,2021-22,,not reported,0,False,False
+bacillus sphaericus,2022-23,,not reported,0,False,False
+bacillus sphaericus,2023-24,,not reported,0,False,False
+bacillus sphaericus,2024-25,,not reported,0,False,False
+bacillus sphaericus,2025-26,,not reported,0,False,True
+bacillus thuringiensis var. israelensis,2021-22,,not reported,1,False,False
+bacillus thuringiensis var. israelensis,2022-23,0.95,reported,0,False,False
+bacillus thuringiensis var. israelensis,2023-24,,not reported,1,False,False
+bacillus thuringiensis var. israelensis,2024-25,0.0,zero,0,False,False
+bacillus thuringiensis var. israelensis,2025-26,0.0,zero,0,False,True
+beta-cyfluthrin,2021-22,248.004,reported,0,False,False
+beta-cyfluthrin,2022-23,7.268,reported,0,False,False
+beta-cyfluthrin,2023-24,9.354000000000001,reported,0,False,False
+beta-cyfluthrin,2024-25,11.854000000000001,reported,0,False,False
+beta-cyfluthrin,2025-26,19.614,reported,0,False,True
+bifenthrin,2021-22,43.02,reported,1,False,False
+bifenthrin,2022-23,49.28,reported,0,False,False
+bifenthrin,2023-24,33.673,reported,1,False,False
+bifenthrin,2024-25,40.416,reported,0,False,False
+bifenthrin,2025-26,47.171,reported,0,False,True
+bioallethrin,2021-22,21.496000000000002,reported,0,False,False
+bioallethrin,2022-23,19.054,reported,0,False,False
+bioallethrin,2023-24,22.277,reported,0,False,False
+bioallethrin,2024-25,21.676,reported,0,False,False
+bioallethrin,2025-26,21.91,reported,0,False,True
+bistrifluron,2021-22,,not reported,0,False,False
+bistrifluron,2022-23,,not reported,0,False,False
+bistrifluron,2023-24,,not reported,0,False,False
+bistrifluron,2024-25,,not reported,0,False,False
+bistrifluron,2025-26,,not reported,0,False,True
+chlorpyrifos,2021-22,1124.048,reported,1,False,False
+chlorpyrifos,2022-23,1398.4550000000002,reported,0,False,False
+chlorpyrifos,2023-24,1445.7852,reported,1,False,False
+chlorpyrifos,2024-25,1547.885,reported,0,False,False
+chlorpyrifos,2025-26,853.1469999999999,reported,0,False,True
+chlorpyrifos-methyl,2021-22,,not reported,1,False,False
+chlorpyrifos-methyl,2022-23,,not reported,1,False,False
+chlorpyrifos-methyl,2023-24,,not reported,1,False,False
+chlorpyrifos-methyl,2024-25,0.0,zero,0,False,False
+chlorpyrifos-methyl,2025-26,765.0,reported,0,False,True
+clothianidin,2021-22,15.0,reported,0,False,False
+clothianidin,2022-23,13.0,reported,0,False,False
+clothianidin,2023-24,3.001,reported,0,False,False
+clothianidin,2024-25,3.001,reported,0,False,False
+clothianidin,2025-26,30.448999999999998,reported,0,False,True
+cyfluthrin,2021-22,,not reported,1,False,False
+cyfluthrin,2022-23,3.0,reported,0,False,False
+cyfluthrin,2023-24,5.01,reported,0,False,False
+cyfluthrin,2024-25,0.0,zero,0,False,False
+cyfluthrin,2025-26,0.0,zero,0,False,True
+cypermethrin,2021-22,412.91200000000003,reported,2,False,False
+cypermethrin,2022-23,638.261,reported,1,False,False
+cypermethrin,2023-24,378.102,reported,1,False,False
+cypermethrin,2024-25,707.189,reported,0,False,False
+cypermethrin,2025-26,426.68850000000003,reported,1,False,True
+cyphenothrin,2021-22,7.0,reported,0,False,False
+cyphenothrin,2022-23,5.0,reported,0,False,False
+cyphenothrin,2023-24,7.0,reported,0,False,False
+cyphenothrin,2024-25,0.0,zero,0,False,False
+cyphenothrin,2025-26,0.0,zero,0,False,True
+d-allethrin,2021-22,,not reported,0,False,False
+d-allethrin,2022-23,,not reported,0,False,False
+d-allethrin,2023-24,,not reported,0,False,False
+d-allethrin,2024-25,,not reported,0,False,False
+d-allethrin,2025-26,,not reported,0,False,True
+ddt,2021-22,,not reported,0,False,False
+ddt,2022-23,,not reported,0,False,False
+ddt,2023-24,,not reported,0,False,False
+ddt,2024-25,,not reported,0,False,False
+ddt,2025-26,,not reported,0,False,True
+deltamethrin,2021-22,25.578000000000003,reported,2,False,False
+deltamethrin,2022-23,45.63,reported,2,False,False
+deltamethrin,2023-24,47.534000000000006,reported,2,False,False
+deltamethrin,2024-25,64.60400000000001,reported,0,False,False
+deltamethrin,2025-26,64.008,reported,0,False,True
+diflubenzuron,2021-22,3.0,reported,0,False,False
+diflubenzuron,2022-23,3.0,reported,0,False,False
+diflubenzuron,2023-24,3.0,reported,0,False,False
+diflubenzuron,2024-25,0.0,zero,0,False,False
+diflubenzuron,2025-26,0.0,zero,0,False,True
+dinotefuran,2021-22,4.0,reported,0,False,False
+dinotefuran,2022-23,4.0,reported,0,False,False
+dinotefuran,2023-24,4.0,reported,0,False,False
+dinotefuran,2024-25,15.472999999999999,reported,0,False,False
+dinotefuran,2025-26,19.488,reported,0,False,True
+emamectin benzoate,2021-22,184.039,reported,3,False,False
+emamectin benzoate,2022-23,115.196,reported,1,False,False
+emamectin benzoate,2023-24,131.12069999999997,reported,3,False,False
+emamectin benzoate,2024-25,119.43800000000002,reported,0,False,False
+emamectin benzoate,2025-26,141.423,reported,0,False,True
+fenitrothion,2021-22,17.55,reported,0,False,False
+fenitrothion,2022-23,21.78,reported,0,False,False
+fenitrothion,2023-24,21.4,reported,0,False,False
+fenitrothion,2024-25,0.0,zero,0,False,False
+fenitrothion,2025-26,18.7,reported,0,False,True
+fipronil,2021-22,239.99099999999999,reported,2,False,False
+fipronil,2022-23,452.37399999999997,reported,1,False,False
+fipronil,2023-24,597.1340000000001,reported,2,False,False
+fipronil,2024-25,503.71799999999996,reported,0,False,False
+fipronil,2025-26,642.2,reported,0,False,True
+imidacloprid,2021-22,313.68600000000004,reported,2,False,False
+imidacloprid,2022-23,331.44599999999997,reported,3,False,False
+imidacloprid,2023-24,353.133,reported,3,False,False
+imidacloprid,2024-25,391.646,reported,0,False,False
+imidacloprid,2025-26,390.869,reported,0,False,True
+imiprothrin,2021-22,2.0,reported,0,False,False
+imiprothrin,2022-23,2.0,reported,0,False,False
+imiprothrin,2023-24,3.0,reported,0,False,False
+imiprothrin,2024-25,0.0,zero,0,False,False
+imiprothrin,2025-26,0.0,zero,0,False,True
+lambda-cyhalothrin,2021-22,151.973,reported,3,False,False
+lambda-cyhalothrin,2022-23,166.141,reported,2,False,False
+lambda-cyhalothrin,2023-24,175.672,reported,2,False,False
+lambda-cyhalothrin,2024-25,218.02299999999997,reported,0,False,False
+lambda-cyhalothrin,2025-26,222.176,reported,0,False,True
+malathion,2021-22,312.551,reported,0,False,False
+malathion,2022-23,565.499,reported,0,False,False
+malathion,2023-24,805.295,reported,0,False,False
+malathion,2024-25,631.1510000000001,reported,0,False,False
+malathion,2025-26,859.3810000000001,reported,0,False,True
+metofluthrin,2021-22,,not reported,0,False,False
+metofluthrin,2022-23,,not reported,0,False,False
+metofluthrin,2023-24,,not reported,0,False,False
+metofluthrin,2024-25,,not reported,0,False,False
+metofluthrin,2025-26,,not reported,0,False,True
+novaluron,2021-22,15.0,reported,3,False,False
+novaluron,2022-23,3.008,reported,2,False,False
+novaluron,2023-24,3.0,reported,3,False,False
+novaluron,2024-25,9.809999999999999,reported,0,False,False
+novaluron,2025-26,12.809999999999999,reported,0,False,True
+permethrin,2021-22,3.0,reported,0,False,False
+permethrin,2022-23,5.0,reported,0,False,False
+permethrin,2023-24,4.0,reported,0,False,False
+permethrin,2024-25,1.0,reported,0,False,False
+permethrin,2025-26,1.0,reported,0,False,True
+pirimiphos-methyl,2021-22,2.0,reported,0,False,False
+pirimiphos-methyl,2022-23,2.0,reported,0,False,False
+pirimiphos-methyl,2023-24,2.0,reported,0,False,False
+pirimiphos-methyl,2024-25,0.0,zero,0,False,False
+pirimiphos-methyl,2025-26,0.0,zero,0,False,True
+prallethrin,2021-22,,not reported,0,False,False
+prallethrin,2022-23,,not reported,0,False,False
+prallethrin,2023-24,,not reported,0,False,False
+prallethrin,2024-25,,not reported,0,False,False
+prallethrin,2025-26,,not reported,0,False,True
+propetamphos,2021-22,,not reported,1,False,False
+propetamphos,2022-23,2.0,reported,0,False,False
+propetamphos,2023-24,2.0,reported,0,False,False
+propetamphos,2024-25,0.0,zero,0,False,False
+propetamphos,2025-26,0.0,zero,0,False,True
+propoxur,2021-22,3.652,reported,0,False,False
+propoxur,2022-23,3.7,reported,0,False,False
+propoxur,2023-24,3.817,reported,0,False,False
+propoxur,2024-25,0.265,reported,0,False,False
+propoxur,2025-26,0.703,reported,0,False,True
+pyrethrins,2021-22,16.0,reported,0,False,False
+pyrethrins,2022-23,13.0,reported,0,False,False
+pyrethrins,2023-24,8.0,reported,0,False,False
+pyrethrins,2024-25,0.0,zero,0,False,False
+pyrethrins,2025-26,0.0,zero,0,False,True
+pyriproxyfen,2021-22,0.026,reported,2,False,False
+pyriproxyfen,2022-23,0.001,reported,2,False,False
+pyriproxyfen,2023-24,,not reported,3,False,False
+pyriproxyfen,2024-25,6.19,reported,0,False,False
+pyriproxyfen,2025-26,6.2010000000000005,reported,0,False,True
+renofluthrin,2021-22,,not reported,0,False,False
+renofluthrin,2022-23,,not reported,0,False,False
+renofluthrin,2023-24,,not reported,0,False,False
+renofluthrin,2024-25,,not reported,0,False,False
+renofluthrin,2025-26,,not reported,0,False,True
+s-bioallethrin,2021-22,,not reported,0,False,False
+s-bioallethrin,2022-23,,not reported,0,False,False
+s-bioallethrin,2023-24,,not reported,0,False,False
+s-bioallethrin,2024-25,,not reported,0,False,False
+s-bioallethrin,2025-26,,not reported,0,False,True
+spinosad,2021-22,17.0,reported,1,False,False
+spinosad,2022-23,48.0,reported,1,False,False
+spinosad,2023-24,47.0,reported,1,False,False
+spinosad,2024-25,54.7,reported,0,False,False
+spinosad,2025-26,59.7,reported,1,False,True
+sulfoxaflor,2021-22,,not reported,0,False,False
+sulfoxaflor,2022-23,,not reported,0,False,False
+sulfoxaflor,2023-24,,not reported,0,False,False
+sulfoxaflor,2024-25,,not reported,0,False,False
+sulfoxaflor,2025-26,,not reported,0,False,True
+temephos,2021-22,7.05,reported,0,False,False
+temephos,2022-23,37.05,reported,0,False,False
+temephos,2023-24,17.2,reported,0,False,False
+temephos,2024-25,0.0,zero,0,False,False
+temephos,2025-26,11.3,reported,0,False,True
+thiamethoxam,2021-22,242.75,reported,3,False,False
+thiamethoxam,2022-23,155.732,reported,3,False,False
+thiamethoxam,2023-24,166.15499999999997,reported,3,False,False
+thiamethoxam,2024-25,196.914,reported,0,False,False
+thiamethoxam,2025-26,204.945,reported,0,False,True
+transfluthrin,2021-22,10.538,reported,0,False,False
+transfluthrin,2022-23,7.122,reported,0,False,False
+transfluthrin,2023-24,9.462,reported,0,False,False
+transfluthrin,2024-25,1.407,reported,0,False,False
+transfluthrin,2025-26,3.563,reported,0,False,True

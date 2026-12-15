@@ -70,3 +70,16 @@ def test_zero_with_an_unreported_row_is_not_reported(tmp_path):
     out = consumption(t, A, ["temephos"]).set_index(["active", "year"])
     assert out.loc[("temephos", "2021-22"), ["status", "rows_not_reported"]].tolist() == ["not reported", 1]
     assert out.loc[("temephos", "2022-23"), ["status", "rows_not_reported"]].tolist() == ["reported", 0]
+
+
+def test_import_table_can_leave_unknown_names_unassigned(tmp_path):
+    t = book(tmp_path, [[1, "THIOBENC(i)", "misc", 5, 5, 5, 5, 5], [2, "MALATHN(i)", "misc", 1, 2, 3, 4, 5]])
+    names = resolve_names(t, A_IMP, checked=())
+    assert names["THIOBENC(i)"] == [] and names["MALATHN(i)"] == ["malathion"]
+    with pytest.raises(KeyError):
+        resolve_names(t, A_IMP)  # the consumption table stays strict
+
+
+A_IMP = load_aliases(ROOT / "data" / "study24" / "pesticide_synonyms.csv",
+                     [ROOT / "data" / "ph_list_aliases.csv", ROOT / "data" / "dppqs_aliases.csv",
+                      ROOT / "data" / "dppqs_import_aliases.csv"])

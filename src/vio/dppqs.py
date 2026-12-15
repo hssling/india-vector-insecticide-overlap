@@ -38,16 +38,17 @@ def _parts(name):
     return [p.strip() for p in re.split(r"\+|,(?!\d)", name) if p.strip()]
 
 
-def resolve_names(table, aliases):
+def resolve_names(table, aliases, checked=CHECKED_GROUPS):
     """Printed row name -> its actives. An unknown name in an insecticide, bio-pesticide, rodenticide or
-    miscellaneous row raises KeyError; elsewhere it resolves to no active."""
+    miscellaneous row raises KeyError; elsewhere it resolves to no active. checked=() leaves every unknown name
+    unassigned (the import table, read only for the actives a row names alone)."""
     out = {}
     for name, group in table.drop_duplicates("name")[["name", "group"]].itertuples(index=False):
         actives = []
         for part in _parts(name):
             hit = aliases.get(part.lower())
             if hit is None:
-                if group.strip().lower() in CHECKED_GROUPS:
+                if group.strip().lower() in checked:
                     raise KeyError(f"DPPQS name not resolved: {part!r} in {name!r}")
                 continue
             if hit[1] in ("active", "biological", "garbled") and hit[0]:
@@ -56,17 +57,17 @@ def resolve_names(table, aliases):
     return out
 
 
-def _by_active(table, aliases, actives):
-    names = resolve_names(table, aliases)
+def _by_active(table, aliases, actives, checked=CHECKED_GROUPS):
+    names = resolve_names(table, aliases, checked)
     return pd.DataFrame([{**r, "active": a, "mixture": len(_parts(r["name"])) > 1}
                          for r in table.to_dict("records") for a in names[r["name"]] if a in actives],
                         columns=list(table.columns) + ["active", "mixture"])
 
 
-def consumption(table, aliases, actives):
+def consumption(table, aliases, actives, checked=CHECKED_GROUPS):
     """active x year: tonnes (rows naming it, summed), status reported / zero / not reported, combination_only,
     provisional. Every requested active and table year appears, with or without a row."""
-    rows = _by_active(table, aliases, actives)
+    rows = _by_active(table, aliases, actives, checked)
     years = sorted(table["year"].unique())
     provisional = table.groupby("year")["provisional"].max().to_dict()
     out = []

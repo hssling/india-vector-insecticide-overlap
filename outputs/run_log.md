@@ -12,3 +12,12 @@ on crops, and 37 household, 19 on crops, before the exclusion rules, counting zi
 - DEV-3 then removes triflumezopyrim and spinetoram, whose only public-health row is a table heading carried as a row
   (study 24 row mup_insecticide-01259, PDF p. 88): 19 public-health (11 on crops).
 No other difference.
+
+## Consumption (src/04_consumption.py), 16 December 2026
+
+Reported national consumption, all uses (DPPQS table 10), for the 44 public-health or household actives. 2024-25: 24
+reported, 11 reported as zero on every row naming them (among them temephos, Bti, pirimiphos-methyl, chlorpyrifos-methyl,
+fenitrothion, cyfluthrin), 9 with no row ("not reported", among them DDT, Bacillus sphaericus, metofluthrin).
+Imports (table 7) are read only from rows naming one active; the import table's abbreviated codes are resolved for the
+six public-health or household actives they name (data/dppqs_import_aliases.csv, plus DDVP = dichlorvos); every other
+import name is left unassigned and listed in outputs/imports_unassigned_names.csv.
