@@ -31,3 +31,18 @@ def reconcile(pass1, pass2, keys, fields):
     for name in fields:
         same &= clean(both[name]).eq(clean(both[name + "_2"]))
     return both.loc[same, keys + fields].reset_index(drop=True), both.loc[~same].reset_index(drop=True)
+
+
+def ta_outcome(pass1, pass2, ids):
+    """id -> include / exclude / unscreened. Kept if either pass keeps it. A record one pass never decided (its batch
+    was stopped by the provider's filter) is kept on the other pass's include, and otherwise waits for the author."""
+    out = {}
+    for i in ids:
+        a, b = pass1.get(i), pass2.get(i)
+        if "include" in (a, b):
+            out[i] = "include"
+        elif a is None or b is None:
+            out[i] = "unscreened"
+        else:
+            out[i] = "exclude"
+    return out

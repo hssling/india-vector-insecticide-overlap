@@ -1,9 +1,9 @@
 route,citation,pmid,doi,year
-mtm,Insecticide susceptibility of Anopheles dirus in Assam.,10810572,,1998
-mtm,Epidemiologic investigations of a malaria outbreak in northern Delhi area.,11804456,,2001
-mtm,"Relative efficacy of five synthetic pyrethroids against four vector mosquitoes, Anopheles culicifacies, Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti.",14686108,,2002
-mtm,"A note on the susceptibility status of An. culicifacies and An. fluviatilis to malathion in Nainital and Udham Singh Nagar districts, Uttarakhand.",17913215,,2006
-mtm,Insecticidal susceptibility status of Anopheles stephensi (Liston) in selected areas of Calcutta (West Bengal).,9119432,,1996
+mtm,Insecticide susceptibility of Anopheles dirus in Assam.,10810572.0,,1998.0
+mtm,Epidemiologic investigations of a malaria outbreak in northern Delhi area.,11804456.0,,2001.0
+mtm,"Relative efficacy of five synthetic pyrethroids against four vector mosquitoes, Anopheles culicifacies, Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti.",14686108.0,,2002.0
+mtm,"A note on the susceptibility status of An. culicifacies and An. fluviatilis to malathion in Nainital and Udham Singh Nagar districts, Uttarakhand.",17913215.0,,2006.0
+mtm,Insecticidal susceptibility status of Anopheles stephensi (Liston) in selected areas of Calcutta (West Bengal).,9119432.0,,1996.0
 mtm,National Center for Vector Borne Diseases Control,,,
 mtm,Padhan et al. (2025) Susceptibility status of Anopheles culicifacies and Anopheles fluviatilis mosquitoes against DDT and deltamethrin in a tribal malaria zone of India. International Journal of Tropical Insect Science Vol 45. pp 1217-1224,,,
 mtm,National Vector Borne Disease Control Programme,,,
@@ -38,3 +38,186 @@ mtm,"Anju Viswan et al.. (2019) Density and Susceptibility Status of Malaria Vec
 mtm,"Pradhan N & Hazra R. (2022) Biodiversity and insecticide susceptibility status of major Anopheline fauna in three malariogenically stratified districts of Odisha, India. Journal of Asia-Pacific Entomology 25.",,,
 mtm,"Rao et al. (2021) Malaria among the Sauria Paharia, a primitive and vulnerable tribe of Jharkhand state, India. Clinical Epidemiology and Global Health 11 (2021) 100778.",,,
 mtm,"Sharma NK et al. (2021) Contemporary Resistance Status of Anopheles Stephensi against Insecticides in District Dungarpur, Rajasthan, India. J Commun Dis. 2021;53(3):153-158.",,,
+review_refs,Insecticide resistance in insect vectors of human disease.,10761582,10.1146/annurev.ento.45.1.371,2000
+review_refs,Identification of a point mutation in the voltage-gated sodium channel gene of Kenyan Anopheles gambiae associated with resistance to DDT and pyrethroids.,11029667,10.1046/j.1365-2583.2000.00209.x,2000
+review_refs,A note on susceptibility status of Phlebotomus papatasi (Scopoli) populations to insecticides.,11129568,,2000
+review_refs,The role of agricultural use of insecticides in resistance to pyrethroids in Anopheles gambiae s.l. in Burkina Faso.,12518852,10.4269/ajtmh.2002.67.617,2002
+review_refs,The molecular biology of knockdown resistance to pyrethroid insecticides.,12770575,10.1016/s0965-1748(03)00023-7,2003
+review_refs,"Studies on insecticide resistance in insects of public health importance in West Bengal, India.",14444859,,1959
+review_refs,Mechanism of resistance to insecticide in houseflies.,14875041,10.1038/168193a0,1951
+review_refs,Susceptibility status of Phlebotomus argentipes to insecticides in districts Vaishaii and Patna (Bihar).,15239308,,2003
+review_refs,Dosage-dependent effects of permethrin-treated nets on the behaviour of Anopheles gambiae and the selection of pyrethroid resistance.,15242513,10.1186/1475-2875-3-22,2004
+review_refs,The molecular basis of insecticide resistance in mosquitoes.,15242706,10.1016/j.ibmb.2004.03.018,2004
+review_refs,"Induction of phase I, II and III drug metabolism/transport by xenobiotics.",15832810,10.1007/bf02977789,2005
+review_refs,"Localized cutaneous leishmaniasis due to Leishmania donovani and Leishmania tropica: preliminary findings of the study of 161 new cases from a new endemic focus in himachal pradesh, India.",15964970,,2005
+review_refs,"Transmission of Indian kala-azar to man by the bites of Phlebotomus argentipes, ann and brun. 1942.",16789343,,2006
+review_refs,"Identification, sequence analysis, and comparative study on GSTe2 insecticide resistance gene in three main world malaria vectors: Anopheles stephensi, Anopheles culicifacies, and Anopheles fluviatilis.",17162949,10.1603/0022-2585(2006)43[1171:isaacs]2.0.co;2,2006
+review_refs,Insect sodium channels and insecticide resistance.,17206406,10.1007/s10158-006-0036-9,2007
+review_refs,"Host feeding patterns of malaria vectors of Orissa, India.",17304929,10.2987/8756-971x(2006)22[629:hfpomv]2.0.co;2,2006
+review_refs,A comparative study of voltage-gated sodium channels in the Insecta: implications for pyrethroid resistance in Anopheline and other Neopteran species.,17433068,10.1111/j.1365-2583.2007.00733.x,2007
+review_refs,Present situation of vector-control management in Bangladesh: a wake up call.,18342389,10.1016/j.healthpol.2008.01.011,2008
+review_refs,"Pyrethroids, knockdown resistance and sodium channels.",18383430,10.1002/ps.1574,2008
+review_refs,Relationship between kdr mutation and resistance to pyrethroid and DDT insecticides in natural populations of Anopheles gambiae.,18402142,10.1603/0022-2585(2008)45[260:rbkmar]2.0.co;2,2008
+review_refs,Long-lasting insecticidal nets fail at household level to reduce abundance of sandfly vector Phlebotomus argentipes in treated houses in Bihar (India).,18482197,10.1111/j.1365-3156.2008.02096.x,2008
+review_refs,"Malaria persistence in Kumaon foothills of District Nainital, Uttarakhand, India.",18666528,10.2987/5567.1,2008
+review_refs,Multiple insecticide resistance mechanisms involving metabolic changes and insensitive target sites selected in anopheline vectors of malaria in Sri Lanka.,18755020,10.1186/1475-2875-7-168,2008
+review_refs,Insecticide resistance and its association with target-site mutations in natural populations of Anopheles gambiae from eastern Uganda.,19303125,10.1016/j.trstmh.2009.02.014,2009
+review_refs,"Chemical and environmental vector control as a contribution to the elimination of visceral leishmaniasis on the Indian subcontinent: cluster randomized controlled trials in Bangladesh, India and Nepal.",19804620,10.1186/1741-7015-7-54,2009
+review_refs,"Vectorial role of Anopheles subpictus Grassi and Anopheles culicifacies Giles in Angul District, Orissa, India.",19842403,,2009
+review_refs,Comparative study of kala-azar vector control measures in eastern Nepal.,19879851,10.1016/j.actatropica.2009.10.012,2010
+review_refs,"Vector density and the control of kala-azar in Bihar, India.",20027471,10.1590/s0074-02762009000700014,2009
+review_refs,Global status of DDT and its alternatives for use in vector control to prevent disease.,20049114,10.1289/ehp.0900785,2009
+review_refs,Climate change and risk of leishmaniasis in north america: predictions from ecological niche models of vector and reservoir species.,20098495,10.1371/journal.pntd.0000585,2010
+review_refs,Effect of village-wide use of long-lasting insecticidal nets on visceral Leishmaniasis vectors in India and Nepal: a cluster randomized trial.,20126269,10.1371/journal.pntd.0000587,2010
+review_refs,Field efficacy of a new mosaic long-lasting mosquito net (PermaNet 3.0) against pyrethroid-resistant malaria vectors: a multi centre study in Western and Central Africa.,20423479,10.1186/1475-2875-9-113,2010
+review_refs,State-Dependent Modification of Voltage-Gated Sodium Channels by Pyrethroids.,20652092,10.1016/j.pestbp.2009.06.010,2010
+review_refs,Molecular ecology of pyrethroid knockdown resistance in Culex pipiens pallens mosquitoes.,20657783,10.1371/journal.pone.0011681,2010
+review_refs,"Breeding habitats of malaria vectors: A. fluviatilis, A. annularis and A. culicifacies, in Koraput district, Orissa.",2093004,,1990
+review_refs,Insecticide-treated bed nets in rural Bangladesh: their potential role in the visceral leishmaniasis elimination programme.,20946233,10.1111/j.1365-3156.2010.02635.x,2010
+review_refs,"Distribution of sibling species of Anopheles culicifacies s.l. and Anopheles fluviatilis s.l. and their vectorial capacity in eight different malaria endemic districts of Orissa, India.",21225194,10.1590/s0074-02762010000800006,2010
+review_refs,Spatial and temporal variation in the kdr allele L1014S in Anopheles gambiae s.s. and phenotypic variability in susceptibility to insecticides in Western Kenya.,21235783,10.1186/1475-2875-10-10,2011
+review_refs,"Widespread pyrethroid resistance in Australian diamondback moth, Plutella xylostella (L.), is related to multiple mutations in the para sodium channel gene.",21342603,10.1017/s0007485310000684,2011
+review_refs,"Mosquito diversity in the Chilika lake area, Orissa, India.",21602762,,2011
+review_refs,"The dominant Anopheles vectors of human malaria in the Asia-Pacific region: occurrence data, distribution maps and bionomic précis.",21612587,10.1186/1756-3305-4-89,2011
+review_refs,The crystal structure of a voltage-gated sodium channel.,21743477,10.1038/nature10238,2011
+review_refs,Combining indoor residual spraying and insecticide-treated nets for malaria control in Africa: a review of possible outcomes and an outline of suggestions for the future.,21798053,10.1186/1475-2875-10-208,2011
+review_refs,"Insecticide resistance in the sand fly, Phlebotomus papatasi from Khartoum State, Sudan.",22397726,10.1186/1756-3305-5-46,2012
+review_refs,Leishmaniasis worldwide and global estimates of its incidence.,22693548,10.1371/journal.pone.0035671,2012
+review_refs,"Indication of pyrethroid resistance in the main malaria vector, Anopheles stephensi from Iran.",22805725,10.1016/s1995-7645(12)60114-x,2012
+review_refs,"Vector control interventions for visceral leishmaniasis elimination initiative in South Asia, 2005-2010.",22885260,,2012
+review_refs,"A survey of sandflies in the affected areas of leishmaniasis, southern Thailand.",23052769,10.1007/s00436-012-3137-x,2013
+review_refs,Endemic transmission of visceral leishmaniasis in Bhutan.,23091191,10.4269/ajtmh.2012.12-0211,2012
+review_refs,"Pesticide susceptibility status of Anopheles mosquitoes in four flood-affected districts of South Punjab, Pakistan.",23199276,10.1089/vbz.2012.1055,2013
+review_refs,Molecular phylogenetic analysis of Anopheles and Cellia subgenus anophelines (Diptera: Culicidae) in temperate and tropical regions of Iran.,23206579,10.1016/j.actatropica.2012.11.003,2013
+review_refs,Vector ecology and susceptibility in a malaria-endemic focus in southern Islamic Republic of Iran.,23301358,10.26719/2012.18.10.1034,2012
+review_refs,"An outbreak investigation of visceral leishmaniasis among residents of Dharan town, eastern Nepal, evidence for urban transmission of Leishmania donovani.",23327548,10.1186/1471-2334-13-21,2013
+review_refs,"Anopheles culicifacies sibling species in Odisha, eastern India: First appearance of Anopheles culicifacies E and its vectorial role in malaria transmission.",23621708,10.1111/tmi.12112,2013
+review_refs,Sterilising effects of pyriproxyfen on Anopheles arabiensis and its potential use in malaria control.,23683439,10.1186/1756-3305-6-144,2013
+review_refs,Molecular evidence for dual pyrethroid-receptor sites on a mosquito sodium channel.,23821746,10.1073/pnas.1305118110,2013
+review_refs,The changes in mosquito vector behaviour and the emerging resistance to insecticides will challenge the decline of malaria.,23910459,10.1111/1469-0691.12314,2013
+review_refs,"Efficacy of Olyset® Plus, a new long-lasting insecticidal net incorporating permethrin and piperonyl-butoxide against multi-resistant malaria vectors [corrected].",24116029,10.1371/journal.pone.0075134,2013
+review_refs,The impact of pyrethroid resistance on the efficacy of insecticide-treated bed nets against African anopheline mosquitoes: systematic review and meta-analysis.,24642791,10.1371/journal.pmed.1001619,2014
+review_refs,Molecular biology of insect sodium channels and pyrethroid resistance.,24704279,10.1016/j.ibmb.2014.03.012,2014
+review_refs,"Susceptibility and irritability of adult forms of main malaria vectors against insecticides used in the indoor residual sprays in Muzaffargarh District, Pakistan: a field survey.",24724288,10.1603/me13116,2014
+review_refs,"Vectorial capacity and genetic diversity of Anopheles annularis (Diptera: Culicidae) mosquitoes in Odisha, India from 2009 to 2011.",24820180,10.1016/j.actatropica.2014.05.002,2014
+review_refs,"First record of the Asian malaria vector Anopheles stephensi and its possible role in the resurgence of malaria in Djibouti, Horn of Africa.",25004439,10.1016/j.actatropica.2014.06.016,2014
+review_refs,"Comparison of efficacy of five types of long-lasting insecticidal nets against Anopheles fluviatilis, the primary malaria vector in east-central India.",25118410,10.1603/me13136,2014
+review_refs,Mutations in the voltage-gated sodium channel gene of anophelines and their association with resistance to pyrethroids - a review.,25292318,10.1186/1756-3305-7-450,2014
+review_refs,"Insecticide resistance in mosquitoes: impact, mechanisms, and research directions.",25564745,10.1146/annurev-ento-010814-020828,2015
+review_refs,"Sandfly species diversity in association with human activities in the Kani tribe settlements of the Western Ghats, Thiruvananthapuram, Kerala, India.",25946240,10.1590/0074-02760140272,2015
+review_refs,IRAC: Mode of action classification and insecticide resistance management.,26047120,10.1016/j.pestbp.2014.11.014,2015
+review_refs,"Transmission dynamics & epidemiology of malaria in two tribal districts in Madhya Pradesh, India.",26139772,10.4103/0971-5916.159513,2015
+review_refs,"Characterisation of cutaneous leishmaniasis in Matara district, southern Sri Lanka: evidence for case clustering.",26345305,10.1179/2047773215y.0000000032,2015
+review_refs,Broflanilide: A meta-diamide insecticide with a novel mode of action.,26361738,10.1016/j.bmc.2015.08.008,2016
+review_refs,Integrating vector control across diseases.,26423147,10.1186/s12916-015-0491-4,2015
+review_refs,Prospects and recommendations for risk mapping to improve strategies for effective malaria vector control interventions in Latin America.,26694047,10.1186/s12936-015-1052-1,2015
+review_refs,Averting a malaria disaster: will insecticide resistance derail malaria control?,26880124,10.1016/s0140-6736(15)00417-1,2016
+review_refs,Status of insecticide resistance in high-risk malaria provinces in Afghanistan.,26888409,10.1186/s12936-016-1149-1,2016
+review_refs,Global Epidemiology of Plasmodium vivax.,27402513,10.4269/ajtmh.16-0141,2016
+review_refs,Cytochrome P450 associated with insecticide resistance catalyzes cuticular hydrocarbon production in Anopheles gambiae.,27439866,10.1073/pnas.1608295113,2016
+review_refs,Insecticide susceptibility of Anopheles stephensi to DDT and current insecticides in an elimination area in Iran.,27809871,10.1186/s13071-016-1851-4,2016
+review_refs,Evidence of metabolic mechanisms playing a role in multiple insecticides resistance in Anopheles stephensi populations from Afghanistan.,28253925,10.1186/s12936-017-1744-9,2017
+review_refs,"Development, standardization and validation of molecular techniques for malaria vector species identification, trophic preferences, and detection of Plasmodium falciparum.",28352043,,2017
+review_refs,Modern Vector Control.,28507198,10.1101/cshperspect.a025643,2018
+review_refs,First record of Anopheles stephensi in Sri Lanka: a potential challenge for prevention of malaria reintroduction.,28797253,10.1186/s12936-017-1977-7,2017
+review_refs,The transcription factor Maf-S regulates metabolic resistance to insecticides in the malaria vector Anopheles gambiae.,28854876,10.1186/s12864-017-4086-7,2017
+review_refs,"Races of A. Stephensi Liston, 1901.",29013249,,1937
+review_refs,"Resistance to Selected Pyrethroid Insecticides in the Malaria Mosquito, Anopheles stephensi (Diptera: Culicidae), From Punjab, Pakistan.",29346647,10.1093/jme/tjx247,2018
+review_refs,Revamping Mosquito-borne Disease Control to Tackle Future Threats.,29500034,10.1016/j.pt.2018.01.005,2018
+review_refs,Xenobiotic detoxification pathways in honey bees.,29588014,10.1016/j.cois.2015.03.005,2015
+review_refs,Egg-float ridge number in Anopheles stephensi: ecological variation and genetic analysis.,2979540,10.1111/j.1365-2915.1987.tb00353.x,1987
+review_refs,PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation.,30178033,10.7326/m18-0850,2018
+review_refs,"First detection of Anopheles stephensi Liston, 1901 (Diptera: culicidae) in Ethiopia using molecular and morphological approaches.",30189199,10.1016/j.actatropica.2018.09.001,2018
+review_refs,Speculation on the possibility for introducing Anopheles stephensi as a species complex: preliminary evidence based on odorant binding protein 1 intron I sequence.,30326917,10.1186/s12936-018-2523-y,2018
+review_refs,Piperonyl butoxide (PBO) combined with pyrethroids in insecticide-treated nets to prevent malaria in Africa.,30488945,10.1002/14651858.cd012776.pub2,2018
+review_refs,"Five years following first detection of Anopheles stephensi (Diptera: Culicidae) in Djibouti, Horn of Africa: populations established-malaria emerging.",30671729,10.1007/s00436-019-06213-0,2019
+review_refs,Evidence of insecticide resistance selection in wild Anopheles coluzzii mosquitoes due to agricultural pesticide use.,31307509,10.1186/s40249-019-0572-2,2019
+review_refs,Status of insecticide resistance and its biochemical and molecular mechanisms in Anopheles stephensi (Diptera: Culicidae) from Afghanistan.,31349836,10.1186/s12936-019-2884-x,2019
+review_refs,Farmers' pesticide usage practices in the malaria endemic region of North-Western Tanzania: implications to the control of malaria vectors.,31694595,10.1186/s12889-019-7767-0,2019
+review_refs,Evaluation of long-lasting indoor residual spraying of deltamethrin 62.5 SC-PE against malaria vectors in India.,31937301,10.1186/s12936-020-3112-4,2020
+review_refs,Regional and seasonal detection of resistance mutation frequencies in field populations of Anopheles Hyrcanus Group and Culex pipiens complex in Korea.,32284134,10.1016/j.pestbp.2019.12.005,2020
+review_refs,"Insecticide resistance in Anopheles stephensi in Somali Region, eastern Ethiopia.",32398055,10.1186/s12936-020-03252-2,2020
+review_refs,"Anopheles metabolic proteins in malaria transmission, prevention and control: a review.",32912275,10.1186/s13071-020-04342-5,2020
+review_refs,A new malaria vector in Africa: Predicting the expansion range of Anopheles stephensi and identifying the urban populations at risk.,32929020,10.1073/pnas.2003976117,2020
+review_refs,Molecular forms of Anopheles subpictus and Anopheles sundaicus in the Indian subcontinent.,33213479,10.1186/s12936-020-03492-2,2020
+review_refs,"A comparative study of prevalence and spatial distribution of major Anopheline vector fauna in a hyper- and a hypomalaria endemic district of Odisha, India with special reference to onset of first wet season.",33597441,,2019
+review_refs,The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.,33782057,10.1136/bmj.n71,2021
+review_refs,Insecticide resistance status in Anopheles gambiae (s.l.) in coastal Kenya.,33879244,10.1186/s13071-021-04706-5,2021
+review_refs,"An update on the distribution, bionomics, and insecticide susceptibility of Anopheles stephensi in Ethiopia, 2018-2020.",34107943,10.1186/s12936-021-03801-3,2021
+review_refs,"Invasive Malaria Vector Anopheles stephensi Mosquitoes in Sudan, 2016-2018.",34670658,10.3201/eid2711.210040,2021
+review_refs,"A preliminary study on operational significance of DDT against Anopheles culicifacies s.l. (Diptera: Culicidae), a major malaria vector in Odisha state of India.",34856718,10.4103/0972-9062.313968,2020
+review_refs,"Analysis of the Knockdown Resistance Locus (kdr) in Anopheles stephensi, An. arabiensis, and Culex pipiens s.l. for Insight Into the Evolution of Target-site Pyrethroid Resistance in Eastern Ethiopia.",35008054,10.4269/ajtmh.20-1357,2022
+review_refs,Detection and population genetic analysis of kdr L1014F variant in eastern Ethiopian Anopheles stephensi.,35123054,10.1016/j.meegid.2022.105235,2022
+review_refs,Monitoring of synthetic insecticides resistance and mechanisms among malaria vector mosquitoes in Iran: A systematic review.,35128113,10.1016/j.heliyon.2022.e08830,2022
+review_refs,Current status of insecticide resistance in malaria vectors in the Asian countries: a systematic review.,35136568,10.12688/f1000research.46883.2,2021
+review_refs,The potential impact of Anopheles stephensi establishment on the transmission of Plasmodium falciparum in Ethiopia and prospective control measures.,35440085,10.1186/s12916-022-02324-1,2022
+review_refs,Anopheles stephensi in Africa requires a more integrated response.,35641958,10.1186/s12936-022-04197-4,2022
+review_refs,"Intensity of insecticide resistance in the major malaria vector Anopheles funestus from Chikwawa, rural Southern Malawi.",35729623,10.1186/s13071-022-05299-3,2022
+review_refs,Morphological identification and genetic characterization of Anopheles stephensi in Somaliland.,35804441,10.1186/s13071-022-05339-y,2022
+review_refs,Resurgence of Phlebotomus argentipes & Ph. papatasi in parts of Bihar (India) after DDT spraying.,3596684,,1987
+review_refs,Multi-centre discriminating concentration determination of broflanilide and potential for cross-resistance to other public health insecticides in Anopheles vector populations.,36572746,10.1038/s41598-022-26990-6,2022
+review_refs,Education and Socio-economic status are key factors influencing use of insecticides and malaria knowledge in rural farmers in Southern Côte d'Ivoire.,36577975,10.1186/s12889-022-14446-5,2022
+review_refs,Characterizing pyrethroid resistance and mechanisms in Anopheles gambiae (s.s.) and Anopheles arabiensis from 11 districts in Uganda.,36590346,10.1016/j.crpvbd.2022.100106,2023
+review_refs,"Confirmation of the presence of Anopheles stephensi among internally displaced people's camps and host communities in Aden city, Yemen.",36593465,10.1186/s12936-022-04427-9,2023
+review_refs,Identification of two insecticide resistance markers in Ethiopian Anopheles stephensi mosquitoes using a multiplex amplicon sequencing assay.,37019918,10.1038/s41598-023-32336-7,2023
+review_refs,Vector competence of Anopheles stephensi for O'nyong-nyong virus: a risk for global virus spread.,37069603,10.1186/s13071-023-05725-0,2023
+review_refs,Public health impact of the spread of Anopheles stephensi in the WHO Eastern Mediterranean Region countries in Horn of Africa and Yemen: need for integrated vector surveillance and control.,37337209,10.1186/s12936-023-04545-y,2023
+review_refs,National Institute of Malaria Research-Malaria Dashboard (NIMR-MDB): A digital platform for analysis and visualization of epidemiological data.,37383658,10.1016/j.lansea.2022.100030,2022
+review_refs,Resistance of Anopheles stephensi to selected insecticides used for indoor residual spraying and long-lasting insecticidal nets in Ethiopia.,37501142,10.1186/s12936-023-04649-5,2023
+review_refs,"Assessing the susceptibility and efficacy of traditional neurotoxic (pyrethroid) and new-generation insecticides (chlorfenapyr, clothianidin, and pyriproxyfen), on wild pyrethroid-resistant populations of Anopheles gambiae from southern Benin.",37626366,10.1186/s12936-023-04664-6,2023
+review_refs,"Detection of Anopheles stephensi Mosquitoes by Molecular Surveillance, Kenya.",37966106,10.3201/eid2912.230637,2023
+review_refs,Anopheles stephensi ecology and control in Africa.,38142196,10.1016/j.pt.2023.11.011,2024
+review_refs,"Pyrethroid susceptibility reversal in Aedes aegypti: A longitudinal study in Tapachula, Mexico.",38166129,10.1371/journal.pntd.0011369,2024
+review_refs,Evaluation of the knockdown resistance locus (kdr) in Anopheles stephensi (Diptera: Culicidae) in southeastern Iran.,38174525,10.4103/0972-9062.383648,2023
+review_refs,"Detection of Invasive Anopheles stephensi Mosquitoes through Molecular Surveillance, Ghana.",38316032,10.3201/eid3003.231638,2024
+review_refs,Effectiveness of pyriproxyfen-pyrethroid and chlorfenapyr-pyrethroid long-lasting insecticidal nets (LLINs) compared with pyrethroid-only LLINs for malaria control in the third year post-distribution: a secondary analysis of a cluster-randomised controlled trial in Benin.,38401551,10.1016/s1473-3099(24)00002-1,2024
+review_refs,"Clinico-epidemiological profiles & outcome of severe malaria in children under-five in the tribal area of Kalahandi, Odisha.",38439122,10.4103/ijmr.ijmr_3302_21,2024
+review_refs,Preliminary monitoring of knockdown resistance (kdr) mutation in Anopheles stephensi: insights from a malarious area in Southeastern Iran.,39020365,10.1186/s12936-024-05042-6,2024
+review_refs,Discovery of Knock-Down Resistance in the Major African Malaria Vector Anopheles funestus.,39374937,10.1111/mec.17542,2024
+review_refs,"Insecticide resistance and population structure of the invasive malaria vector, Anopheles stephensi, from Fiq, Ethiopia.",39528579,10.1038/s41598-024-78072-4,2024
+review_refs,Esterase-Mediated Pyrethroid Resistance in Populations of an Invasive Malaria Vector Anopheles stephensi from Ethiopia.,39766870,10.3390/genes15121603,2024
+review_refs,"Multiple insecticide resistance in Anopheles funestus from Mopeia, Central Mozambique.",40087723,10.1186/s12936-025-05321-w,2025
+review_refs,Susceptibility of the invasive malaria vector Anopheles stephensi in Ethiopia to novel chemical insecticides and insect growth regulator.,40826163,10.1038/s41598-025-15798-9,2025
+review_refs,Kala-azar in north-western India: a study of 24 patients.,442183,10.1016/0035-9203(79)90131-7,1979
+review_refs,The effect of antimalaria spraying on the transmission of zoonotic cutaneous leishmaniasis.,5497382,,1970
+review_refs,"Impact of antimalaria house spraying on phlebotomid population in Surat district, Gujarat.",6674156,,1983
+review_refs,DDT resistance in P. Papatasi in Bihar.,7499773,,1995
+review_refs,"Impact of DDT spraying on populations of P. argentipes and P. papatasi in Varanasi district, Uttar Pradesh.",7963384,,1994
+review_refs,Impact of DDT indoor residual spraying on Phlebotomus argentipes in a kala-azar endemic village in eastern Uttar Pradesh.,8131254,,1994
+review_refs,"Insecticide susceptibility of Phlebotomus papatasi to organochlorine, organophosphate & carbamate compounds in some arid areas of western Rajasthan.",8714145,,1996
+review_refs,Neuronal ion channels as the target sites of insecticides.,8841090,10.1111/j.1600-0773.1996.tb00234.x,1996
+review_refs,"Susceptibility status of Phlebotomus argentipes to DDT, dieldrin and malathion in Hoogly, West Bengal.",8866990,,1995
+review_refs,"Observations on susceptibility status of Phlebotomus argentipes to DDT in district South 24-Parganas, West Bengal.",9163718,,1995
+review_refs,Mosquito carboxylesterases: a review of the molecular biology and biochemistry of a major insecticide resistance mechanism.,9513933,10.1046/j.1365-2915.1998.00082.x,1998
+review_refs,Molecular characterization of pyrethroid knockdown resistance (kdr) in the major malaria vector Anopheles gambiae s.s.,9535162,10.1046/j.1365-2583.1998.72062.x,1998
+review_refs,Barwa C.   2011,,,
+review_refs,Borhani H.V.N. Susceptibility and irritability levels of main malaria vectors to synthetic pyrethroids in the endemic areas of Iran Acta Medica Iranica 2004,,,
+review_refs,Ch M.   1958,,,
+review_refs,Dash A.P. The biology and control of malaria vectors in India Current Science 2007,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,Gorouhi M.A. Biochemical basis of cyfluthrin and DDT resistance in Anopheles stephensi (Diptera: Culicidae) in malarious area of Iran Journal of Arthropod‐Borne Diseases 2018,,,
+review_refs,"Gorouhi M.A. Current susceptibility status of Anopheles stephensi (Diptera: Culicidae) to different imagicides in a malarious area, southeastern of Iran Journal of Arthropod‐Borne Diseases 2016",,,
+review_refs,"Govoetchan R. Anopheles stephensi: The emerging vector of malaria in the Republic of Djibouti, Horn of Africa International Journal of Biosciences 2023",,,
+review_refs,Gramiccia G. Resistance to DDT in Anopheles stephensi in southern Iraq Bulletin of the World Health Organization 1958,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,Narahashi T.   1986,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,Omer S.M. DDT/pyrethroid resistance inter‐relationships in Anopheles stephensi Mosquito News 1980,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,"Rajagopalan N. A preliminary note on the development of resistance to DDT by larvae of Anopheles stephensi type in Erode Urban, South India Bulletin of the National Society of India for Malaria and Other Mosquito‐Borne Diseases 1956",,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,Soltani A. Resistance mechanisms of Anopheles stephensi (Diptera: Culicidae) to temephos Journal of Arthropod‐Borne Diseases 2014,,,
+review_refs,"Tikar S.N. Resistance status of the malaria vector mosquitoes, Anopheles stephensi and Anopheles subpictus towards adulticides and larvicides in arid and semi‐arid areas of India Journal of Insect Science 2011",,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,World Health Organization   2018,,,
+review_refs,AUTHOR UNKNOWN   0,,,
+review_refs,World Health Organization   2022,,,
+review_refs,World Health Organization   2023,,,

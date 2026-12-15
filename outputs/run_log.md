@@ -29,3 +29,12 @@ each retrieved exactly the count the database reported. 2,377 records, 1,316 aft
 1,500) does not apply. Journal check: see outputs/journal_check.csv and DEV-4. WHO Malaria Threats Map (India rows
 through WHO's public xMart service, FACT_PREVENTION_VIEW): 81 cited sources; 42 already among the records; 5 with a
 PubMed record added; 34 without one (reports, theses) added as citation-only records. Records to screen: 1,353.
+
+## Title-and-abstract screening (src/07_ta_batches.py, src/08_review_refs.py), 16 December 2026
+
+1,353 records in 14 batches; pass 1 `claude-sonnet-5-5`, pass 2 `claude-haiku-5-5` (DEV-1); no batch was stopped by the
+provider's filter. The excluded reviews of insecticide resistance in Indian vectors (T0007, T0424, T0459, T0816, T0859,
+T1022, T1045) had their reference lists read from Europe PMC (data/search/review_refs_log.csv; T0459 has no PMID and
+T0816 and T1045 have no reference list in Europe PMC): 169 further records (cited PubMed records and citation-only
+records) were screened in batches T15-T16 by the same two readers. Total 1,522 records: 432 kept for full text, 1,090
+excluded; the two passes agreed on 94.9% of decisions.
