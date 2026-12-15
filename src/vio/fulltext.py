@@ -10,6 +10,7 @@ import re
 import urllib.error
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from urllib.parse import quote, urlparse
 
 OPENALEX = "https://api.openalex.org/works/{}?select=locations"
 EPMC_XML = "https://www.ebi.ac.uk/europepmc/webservices/rest/{}/fullTextXML"
@@ -72,10 +73,11 @@ def _openalex_pdf(record, get, get_bytes, oa_dir):
     if not ident:
         return None
     try:
-        locations = json.loads(get(OPENALEX.format(ident))).get("locations") or []
+        locations = json.loads(get(OPENALEX.format(quote(ident, safe=":/")))).get("locations") or []
     except (urllib.error.HTTPError, urllib.error.URLError, ValueError, TimeoutError, ConnectionError):
         return None
-    urls = [loc["pdf_url"] for loc in locations if loc.get("is_oa") and loc.get("pdf_url")]
+    urls = [loc["pdf_url"] for loc in locations if loc.get("is_oa") and loc.get("pdf_url")
+            and urlparse(loc["pdf_url"]).scheme in ("http", "https")]  # never file:, ftp: or other schemes
     for url in dict.fromkeys(urls):
         try:
             data = get_bytes(url)

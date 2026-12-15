@@ -113,3 +113,16 @@ def test_openalex_is_asked_by_doi_when_there_is_no_pmid(tmp_path):
         return _no_xml(url)
     fetch(dict(key="doi:10.1/abc", pmcid="", pmid="", doi="10.1/abc"), get, tmp_path, lambda u: b"", tmp_path)
     assert any("api.openalex.org/works/doi:10.1/abc" in u for u in seen)
+
+
+def test_only_web_links_are_downloaded(tmp_path):
+    def get(url):
+        if "openalex" in url:
+            return json.dumps({"locations": [{"is_oa": True, "pdf_url": "file:///C:/secret.pdf"},
+                                             {"is_oa": True, "pdf_url": "ftp://host/x.pdf"}]})
+        raise urllib.error.HTTPError(url, 404, "not found", None, None)
+
+    def get_bytes(url):
+        raise AssertionError(f"must not open {url}")
+    assert fetch(dict(key="pmid:8", pmcid="", pmid="8", doi=""), get, tmp_path, get_bytes, tmp_path) == (
+        None, "not_obtained")
