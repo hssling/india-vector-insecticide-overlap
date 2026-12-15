@@ -1,0 +1,159 @@
+active,irac_group,class_name,source
+abamectin,6,avermectin/milbemycin,IRAC v11.5 p.10
+acephate,1B,organophosphate,IRAC v11.5 p.8
+acequinocyl,20B,,IRAC v11.5 p.13
+acetamiprid,4A,neonicotinoid,IRAC v11.5 p.9
+acynonapyr,33,,IRAC v11.5 p.15
+afidopyropen,9D,,IRAC v11.5 p.10
+allethrin,3A,pyrethroid,IRAC v11.5 p.9
+alpha-cypermethrin,3A,pyrethroid,IRAC v11.5 p.9
+aluminium phosphide,24A,,IRAC v11.5 p.14
+azadirachtin,UN,,IRAC v11.5 p.16
+azoxystrobin,none,fungicide,override: fungicide partner in a combination product
+bacillus firmus,none,nematicide (bacterial),override: nematicide
+bacillus sphaericus,11B,Lysinibacillus sphaericus,IRAC v11.5 p.11
+bacillus thuringiensis var. galleriae,11A,Bacillus thuringiensis,override: IRAC v11.5 p.11 group 11A (B. thuringiensis)
+bacillus thuringiensis var. israelensis,11A,Bacillus thuringiensis,override: IRAC v11.5 p.11 lists B. thuringiensis subsp. israelensis
+bacillus thuringiensis var. kurstaki,11A,Bacillus thuringiensis,override: IRAC v11.5 p.11 lists B. thuringiensis subsp. kurstaki
+barium carbonate,none,rodenticide,override: rodenticide
+beauveria bassiana,UNF,,IRAC v11.5 p.17
+benfuracarb,1A,carbamate,IRAC v11.5 p.8
+benzpyrimoxan,UN,,IRAC v11.5 p.16
+beta-cyfluthrin,3A,pyrethroid,IRAC v11.5 p.9
+bifenazate,20D,,IRAC v11.5 p.13
+bifenthrin,3A,pyrethroid,IRAC v11.5 p.9
+bioallethrin,3A,pyrethroid,IRAC v11.5 p.9
+bistrifluron,15,benzoylurea,IRAC v11.5 p.12
+brodifacoum,none,rodenticide,override: rodenticide
+broflanilide,30,,IRAC v11.5 p.15
+bromadiolone,none,rodenticide,override: rodenticide
+buprofezin,16,buprofezin,IRAC v11.5 p.12
+carbendazim,none,fungicide,override: fungicide partner in a combination product
+carbofuran,1A,carbamate,IRAC v11.5 p.8
+carbon tetrachloride,none,fumigant,override: fumigant not in IRAC
+carbosulfan,1A,carbamate,IRAC v11.5 p.8
+carboxin,none,fungicide,override: fungicide partner in a combination product
+cartap hydrochloride,14,,IRAC v11.5 p.12
+chlorantraniliprole,28,,IRAC v11.5 p.14
+chlorfenapyr,12D,,IRAC v11.5 p.11
+chlorfluazuron,15,benzoylurea,IRAC v11.5 p.12
+chlorpyrifos,1B,organophosphate,IRAC v11.5 p.8
+chlorpyrifos-methyl,1B,organophosphate,IRAC v11.5 p.8
+chromafenozide,18,,IRAC v11.5 p.12
+clothianidin,4A,neonicotinoid,IRAC v11.5 p.9
+coumatetralyl,none,rodenticide,override: rodenticide
+cyantraniliprole,28,,IRAC v11.5 p.14
+cyclaniliprole,28,,IRAC v11.5 p.14
+cyclobutrifluram,none,nematicide,override: nematicide
+cyenopyrafen,25A,,IRAC v11.5 p.14
+cyflumetofen,25A,,IRAC v11.5 p.14
+cyfluthrin,3A,pyrethroid,IRAC v11.5 p.9
+cypermethrin,3A,pyrethroid,IRAC v11.5 p.9
+cyphenothrin,3A,pyrethroid,IRAC v11.5 p.9
+d-allethrin,3A,pyrethroid,override: allethrin isomer; IRAC v11.5 p.9 lists the allethrins in 3A
+dazomet,8F,,IRAC v11.5 p.10
+ddt,3B,DDT/methoxychlor,IRAC v11.5 p.9
+deltamethrin,3A,pyrethroid,IRAC v11.5 p.9
+diafenthiuron,12A,,IRAC v11.5 p.11
+diflovidazin,10A,,IRAC v11.5 p.11
+diflubenzuron,15,benzoylurea,IRAC v11.5 p.12
+dimethoate,1B,organophosphate,IRAC v11.5 p.8
+dimpropyridaz,36,,IRAC v11.5 p.16
+dinotefuran,4A,neonicotinoid,IRAC v11.5 p.9
+emamectin benzoate,6,avermectin/milbemycin,IRAC v11.5 p.10
+ethion,1B,organophosphate,IRAC v11.5 p.8
+ethiprole,2B,phenylpyrazole,IRAC v11.5 p.8
+ethylene dichloride,none,fumigant,override: fumigant not in IRAC
+etofenprox,3A,pyrethroid,IRAC v11.5 p.9
+etoxazole,10B,,IRAC v11.5 p.11
+fenazaquin,21A,,IRAC v11.5 p.13
+fenitrothion,1B,organophosphate,IRAC v11.5 p.8
+fenmezoditiaz,4E,mesoionic,IRAC v11.5 p.9
+fenobucarb,1A,carbamate,IRAC v11.5 p.8
+fenpropathrin,3A,pyrethroid,IRAC v11.5 p.9
+fenpyroximate,21A,,IRAC v11.5 p.13
+fenvalerate,3A,pyrethroid,IRAC v11.5 p.9
+fipronil,2B,phenylpyrazole,IRAC v11.5 p.8
+flocoumafen,none,rodenticide,override: rodenticide
+flometoquin,34,,IRAC v11.5 p.15
+flonicamid,29,,IRAC v11.5 p.14
+flubendiamide,28,,IRAC v11.5 p.14
+fluensulfone,none,nematicide,override: nematicide
+flufenoxuron,15,benzoylurea,IRAC v11.5 p.12
+fluopyram,none,fungicide/nematicide,override: not in IRAC
+flupyradifurone,4D,butenolide,IRAC v11.5 p.9
+flupyrimin,4F,pyridylidene,IRAC v11.5 p.9
+fluvalinate,3A,pyrethroid,override: IRAC v11.5 p.9 lists tau-fluvalinate in 3A
+fluxametamide,30,,IRAC v11.5 p.15
+gossyplure,none,pheromone,override: pheromone
+helicoverpa armigera nucleopolyhedrovirus,31,baculovirus,override: IRAC v11.5 p.15 lists Helicoverpa armigera NPV
+hexaconazole,none,fungicide,override: fungicide partner in a combination product
+hexythiazox,10A,,IRAC v11.5 p.11
+imidacloprid,4A,neonicotinoid,IRAC v11.5 p.9
+imiprothrin,3A,pyrethroid,IRAC v11.5 p.9
+indoxacarb,22A,,IRAC v11.5 p.13
+isaria fumosorosea,UNF,fungal agent,override: IRAC v11.5 p.17 lists Paecilomyces fumosoroseus in UNF
+isocycloseram,30,,IRAC v11.5 p.15
+isoprothiolane,none,fungicide,override: fungicide partner in a combination product
+kresoxim-methyl,none,fungicide,override: fungicide partner in a combination product
+lambda-cyhalothrin,3A,pyrethroid,IRAC v11.5 p.9
+lecanicillium lecanii,UNF,fungal agent,override: entomopathogenic fungus; IRAC group UNF
+lufenuron,15,benzoylurea,IRAC v11.5 p.12
+malathion,1B,organophosphate,IRAC v11.5 p.8
+metaflumizone,22B,,IRAC v11.5 p.13
+metaldehyde,none,molluscicide,override: molluscicide
+metarhizium anisopliae,UNF,fungal agent,override: IRAC v11.5 p.17 group UNF (Metarhizium)
+methoxyfenozide,18,,IRAC v11.5 p.12
+methyl bromide,8A,,IRAC v11.5 p.10
+metofluthrin,3A,pyrethroid,override: pyrethroid not listed in IRAC v11.5; classed with the pyrethroids
+milbemectin,6,avermectin/milbemycin,IRAC v11.5 p.10
+monocrotophos,1B,organophosphate,IRAC v11.5 p.8
+nitenpyram,4A,neonicotinoid,IRAC v11.5 p.9
+novaluron,15,benzoylurea,IRAC v11.5 p.12
+oxydemeton-methyl,1B,organophosphate,IRAC v11.5 p.8
+paecilomyces lilacinus,none,nematicide (fungal),"override: nematophagous fungus, not an insecticide"
+permethrin,3A,pyrethroid,IRAC v11.5 p.9
+phenthoate,1B,organophosphate,IRAC v11.5 p.8
+phosalone,1B,organophosphate,IRAC v11.5 p.8
+phosmet,1B,organophosphate,IRAC v11.5 p.8
+piperonyl butoxide,none,synergist,"override: synergist, not an insecticide"
+pirimiphos-methyl,1B,organophosphate,IRAC v11.5 p.8
+prallethrin,3A,pyrethroid,IRAC v11.5 p.9
+profenofos,1B,organophosphate,IRAC v11.5 p.8
+propargite,12C,,IRAC v11.5 p.11
+propetamphos,1B,organophosphate,IRAC v11.5 p.8
+propoxur,1A,carbamate,IRAC v11.5 p.8
+pseudomonas fluorescens,none,biofungicide,override: biocontrol agent
+pymetrozine,9B,,IRAC v11.5 p.10
+pyraclostrobin,none,fungicide,override: fungicide partner in a combination product
+pyrethrins,3A,pyrethroid,IRAC v11.5 p.9
+pyridaben,21A,,IRAC v11.5 p.13
+pyridalyl,UN,,IRAC v11.5 p.16
+pyrifluquinazon,9B,,IRAC v11.5 p.10
+pyriproxyfen,7C,pyriproxyfen,IRAC v11.5 p.10
+quinalphos,1B,organophosphate,IRAC v11.5 p.8
+renofluthrin,3A,pyrethroid,override: pyrethroid not listed in IRAC v11.5; classed with the pyrethroids
+s-bioallethrin,3A,pyrethroid,override: IRAC v11.5 p.9 lists 'Bioallethrin S-cyclopentenyl isomer' in 3A
+spinetoram,5,spinosyn,IRAC v11.5 p.9
+spinosad,5,spinosyn,IRAC v11.5 p.9
+spiromesifen,23,,IRAC v11.5 p.14
+spiropidion,23,,IRAC v11.5 p.14
+spirotetramat,23,,IRAC v11.5 p.14
+spodoptera litura nucleopolyhedrovirus,31,baculovirus,override: IRAC v11.5 p.15 group 31 (NPVs)
+sulfoxaflor,4C,sulfoximine,IRAC v11.5 p.9
+tebuconazole,none,fungicide,override: fungicide partner in a combination product
+tebufenpyrad,21A,,IRAC v11.5 p.13
+temephos,1B,organophosphate,IRAC v11.5 p.8
+tetraniliprole,28,,IRAC v11.5 p.14
+thiacloprid,4A,neonicotinoid,IRAC v11.5 p.9
+thiamethoxam,4A,neonicotinoid,IRAC v11.5 p.9
+thiocyclam hydrogen oxalate,14,nereistoxin analogue,override: IRAC v11.5 p.11 lists thiocyclam in 14
+thiodicarb,1A,carbamate,IRAC v11.5 p.8
+thiram,none,fungicide,override: fungicide partner in a combination product
+tolfenpyrad,21A,,IRAC v11.5 p.13
+transfluthrin,3A,pyrethroid,IRAC v11.5 p.9
+trichoderma harzianum,none,biofungicide,override: biocontrol agent
+trichoderma viride,none,biofungicide,override: biocontrol agent
+triflumezopyrim,4E,mesoionic,IRAC v11.5 p.9
+verticillium chlamydosporium,none,nematicide (fungal),override: nematophagous fungus
+zinc phosphide,24A,,IRAC v11.5 p.14
