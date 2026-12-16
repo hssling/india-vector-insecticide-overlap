@@ -31,3 +31,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25297078"
     description: "Version 1.0.1 (full analysis after the author's check)"
+  - type: doi
+    value: "10.5281/zenodo.25299761"
+    description: "Version 1.0.2 (supplement sheets in order of citation)"

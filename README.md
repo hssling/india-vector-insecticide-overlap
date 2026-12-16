@@ -6,7 +6,7 @@ Code and derived outputs for a study by Siddalingaiah H S.
 Supplement S1 and the deviations log (DEV-1 to DEV-11, `docs/DEVIATIONS.md`), as reported in the manuscript prepared for
 the *Journal of Vector Borne Diseases*. The analysis plan was released first (v0.1.0), before any search was run.
 
-Analysis plan v1.0, registered 15 December 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25250552 (v0.1.0). Full analysis v1.0.0: https://doi.org/10.5281/zenodo.25280971. Full analysis after the author's check v1.0.1: https://doi.org/10.5281/zenodo.25297078; v1.0.2 (current) numbers the supplement sheets in the order the article cites them. All versions: https://doi.org/10.5281/zenodo.25250551.
+Analysis plan v1.0, registered 15 December 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25250552 (v0.1.0). Full analysis v1.0.0: https://doi.org/10.5281/zenodo.25280971. Full analysis after the author's check v1.0.1: https://doi.org/10.5281/zenodo.25297078; v1.0.2 (current; supplement sheets in the order the article cites them): https://doi.org/10.5281/zenodo.25299761. All versions: https://doi.org/10.5281/zenodo.25250551.
 
 ## Data
 
