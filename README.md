@@ -2,8 +2,9 @@
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** in preparation. The analysis plan is released here before any outcome is analysed; that
-release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases.
+**Status:** v1.0.0 (16 December 2026): full analysis, the extracted test records, Tables 1-3, Figures 1-4,
+Supplement S1 and the deviations log (DEV-1 to DEV-10, `docs/DEVIATIONS.md`), as reported in the manuscript prepared for
+to the *Journal of Vector Borne Diseases*. The analysis plan was released first (v0.1.0), before any search was run.
 
 Analysis plan v1.0, registered 15 December 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25250552 (v0.1.0). All versions: https://doi.org/10.5281/zenodo.25250551.
 

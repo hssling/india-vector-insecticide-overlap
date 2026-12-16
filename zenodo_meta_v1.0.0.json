@@ -1,0 +1,40 @@
+{
+ "title": "Same molecules in fields and in vector control: agricultural insecticide use and vector resistance in India - code, test records, tables and deviations log",
+ "upload_type": "software",
+ "version": "1.0.0",
+ "publication_date": "2026-12-16",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "insecticide resistance",
+  "vector control",
+  "pesticides",
+  "malaria",
+  "dengue",
+  "kala-azar",
+  "One Health",
+  "India"
+ ],
+ "description": "<p>Full analysis for a descriptive study of the insecticides approved in India for vector control that are also registered for crops and approved for households, their reported national consumption (all uses), the Indian evidence on insecticide resistance in mosquito and sand-fly vectors (systematic evidence map, 93 studies, 1,388 test records), and the national programme's guidance (Table 3). Contains the code, the extracted and reconciled test records, the screening and adjudication logs, the independent verification of the programme-check figures, Tables 1-3, Figures 1-4, Supplement S1 and the deviations log (DEV-1 to DEV-10) against the analysis plan released as version 0.1.0 before any search was run.</p><p>Code: MIT licence. Analysis plan, protocol documents, data and outputs: CC BY 4.0. Both ask only for attribution. Third-party source documents and full texts are not redistributed; their addresses and SHA-256 hashes are in data/source_register.csv.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-vector-insecticide-overlap/tree/v1.0.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25091533",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}

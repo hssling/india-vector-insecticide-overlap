@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
 title: "Same molecules in fields and in vector control: agricultural insecticide use and vector resistance in India"
 type: software
-version: "0.1.0"
-date-released: "2026-12-15"
+version: "1.0.0"
+date-released: "2026-12-16"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
