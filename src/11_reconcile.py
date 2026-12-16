@@ -38,9 +38,9 @@ def main():
     check_adjudicated(disagreements, log)
     papers, tests = combine(_read(EX / "agreed_papers.csv"), _read(EX / "agreed_tests.csv"), adjudicated)
     papers, tests = apply_eligibility(papers, tests)
-    papers, tests = override_eligibility(papers, tests, _read(ROOT / "data" / "verification" / "eligibility_overrides.csv"))  # author check, DEV-11
     corrections = _read(ROOT / "data" / "verification" / "corrections.csv")
     tests = apply_corrections(tests, corrections)
+    papers, tests = override_eligibility(papers, tests, _read(ROOT / "data" / "verification" / "eligibility_overrides.csv"))  # author check, DEV-11
     conflicts = _read(EX / "conflicts.csv", ["key", "field", "value", "reason"])
     separate = set(conflicts[(conflicts.field == "link") & (conflicts.value == "separate")].key)
     conflicts = conflicts[conflicts.field != "link"]

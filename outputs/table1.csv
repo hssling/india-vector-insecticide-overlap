@@ -7,14 +7,14 @@ bifenthrin,3A,pyrethroid,True,True,True,WP,18,38,18,True,40.416,reported,,0/0/0,
 chlorpyrifos,1B,organophosphate,False,True,True,,10,29,19,True,1547.885,reported,,2/0/0,0/0/0
 clothianidin,4A,neonicotinoid,False,True,True,,9,18,14,True,3.001,reported,,0/0/0,0/0/0
 cypermethrin,3A,pyrethroid,False,True,True,,13,29,14,True,707.189,reported,109.15,0/0/0,0/0/0
-deltamethrin,3A,pyrethroid,True,True,True,EC; EW; WP; net,9,28,16,True,64.60400000000001,reported,,108/58/75,0/0/24
+deltamethrin,3A,pyrethroid,True,True,True,EC; EW; WP; net,9,28,16,True,64.60400000000001,reported,,107/58/73,0/0/24
 diflubenzuron,15,benzoylurea,True,True,True,GR,1,1,1,True,0.0,zero,,0/0/0,0/0/0
 dinotefuran,4A,neonicotinoid,False,True,True,,13,20,7,True,15.473,reported,,0/0/0,0/0/0
 emamectin benzoate,6,avermectin/milbemycin,False,True,True,,22,56,19,True,119.43800000000002,reported,,0/0/0,0/0/0
 fipronil,2B,phenylpyrazole,False,True,True,,43,79,15,True,503.718,reported,,0/0/0,0/0/0
 imidacloprid,4A,neonicotinoid,False,True,True,,17,78,28,True,391.646,reported,,0/0/0,0/0/0
 lambda-cyhalothrin,3A,pyrethroid,True,True,True,CS; WP,15,60,26,True,218.023,reported,,18/5/7,0/0/0
-malathion,1B,organophosphate,True,True,True,WP,2,3,2,True,631.1510000000001,reported,,104/18/59,4/3/18
+malathion,1B,organophosphate,True,True,True,WP,2,3,2,True,631.1510000000001,reported,,103/18/57,4/3/18
 novaluron,15,benzoylurea,True,True,True,EC,8,31,15,True,9.81,reported,,0/0/0,0/0/0
 permethrin,3A,pyrethroid,False,True,True,,2,2,2,True,1.0,reported,,27/12/8,0/0/0
 pyriproxyfen,7C,pyriproxyfen,True,False,True,GR,10,25,7,True,6.19,reported,,0/0/0,0/0/0

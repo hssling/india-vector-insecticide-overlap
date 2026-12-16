@@ -1,3 +1,5 @@
 paper,eligibility,reason,note
 pmid:40355632,exclude,no_eligible_test,"re-analyses public sequences of Indian mosquitoes; no field test by the authors; author check (outputs/author_check_marked.xlsx, DEV-11)"
 pmid:39260695,exclude,laboratory_strain,"strains kept in the insectary, not field populations; author check (outputs/author_check_marked.xlsx, DEV-11)"
+doi:10.21203/rs.3.rs-4129981/v1,exclude,no_eligible_test,"preprint of PMID 40355632 (excluded by the author check): re-analyses public Indian genomes, no field test by the authors; DEV-11 Methods re-read"
+pmid:39949897,exclude,no_eligible_test,"both figures pool wild F1 with a laboratory colony (deltamethrin dropped under DEV-10, bendiocarb under DEV-11), so no test is attributable to field insects; DEV-11 Methods re-read"

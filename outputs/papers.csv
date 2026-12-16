@@ -75,7 +75,7 @@ pmid:32365060,include,,none,no,no
 pmid:15669385,include,,none,no,no
 pmid:7616173,include,,none,no,no
 pmid:24718406,include,,none,no,no
-doi:10.21203/rs.3.rs-4129981/v1,include,,none,no,yes
+doi:10.21203/rs.3.rs-4129981/v1,exclude,no_eligible_test,none,no,yes
 doi:10.1101/2020.05.08.083949,include,,none,yes,no
 pmid:26905243,include,,mentioned,no,no
 pmid:32600469,include,,none,no,no
@@ -114,7 +114,7 @@ pmid:39639391,include,,none,no,no
 pmid:23698487,include,,mentioned,no,no
 pmid:36730315,include,,none,no,no
 pmid:22561626,include,,none,no,no
-pmid:39949897,include,,none,no,no
+pmid:39949897,exclude,no_eligible_test,none,no,no
 pmid:29650424,include,,none,no,yes
 pmid:21870971,include,,mentioned,no,no
 pmid:42057786,include,,mentioned,no,no
