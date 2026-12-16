@@ -62,26 +62,36 @@ def test_prisma_numbers_equal_screening_files():
     assert p["identified_databases"] - p["duplicates"] + p["identified_other"] == p["screened"]
 
 
+ORDER = ["overlap register", "register exclusions", "household layer", "IRAC overrides", "DPPQS aliases",
+         "search strings", "journal check", "records screened", "papers", "adjudication log", "verification",
+         "test records", "quality appraisal", "conflicts settled", "no collection year", "programme pairs",
+         "deviations", "PRISMA counts"]  # order of first citation in the article
+SHEET = {label: f"S1.{i} {label}" for i, label in enumerate(ORDER, 1)}
+
+
+def test_s1_sheets_are_numbered_in_order_of_citation():
+    s1 = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name=None)
+    assert list(s1)[1:] == [SHEET[label] for label in ORDER]
+    assert list(s1["contents"].sheet) == [SHEET[label] for label in ORDER]
+
+
 @pytest.mark.skipif(not (OUT / "supp_S1.xlsx").exists(), reason="run src/15_supplement.py first")
 def test_s1_has_one_row_per_test_and_per_paper():
     s1 = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name=None)
-    assert len(s1["S1.6 test records"]) == len(pd.read_csv(OUT / "tests.csv"))
-    assert len(s1["S1.5 papers"]) == len(pd.read_csv(OUT / "papers.csv"))
-    nyear = s1["S1.6 test records"]["year"].isna().sum()
-    assert len(s1["S1.8 no collection year"]) == nyear
-    for name in ("S1.1 search strings", "S1.2 journal check", "S1.3 PRISMA counts", "S1.7 quality appraisal",
-                 "S1.9 conflicts settled", "S1.10 adjudication log", "S1.11 overlap register",
-                 "S1.12 register exclusions", "S1.13 household layer", "S1.14 IRAC overrides",
-                 "S1.15 DPPQS aliases", "S1.16 deviations", "S1.17 programme pairs", "S1.18 verification"):
+    assert len(s1[SHEET["test records"]]) == len(pd.read_csv(OUT / "tests.csv"))
+    assert len(s1[SHEET["papers"]]) == len(pd.read_csv(OUT / "papers.csv"))
+    nyear = s1[SHEET["test records"]]["year"].isna().sum()
+    assert len(s1[SHEET["no collection year"]]) == nyear
+    for name in SHEET.values():
         assert name in s1 and len(s1[name]) > 0
 
 
 @pytest.mark.skipif(not (OUT / "supp_S1.xlsx").exists(), reason="run src/15_supplement.py first")
 def test_s1_verification_sheet_rules_every_checked_row():
-    v = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name="S1.18 verification", dtype=str)
+    v = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name=SHEET["verification"], dtype=str)
     assert len(v) == len(pd.read_csv(ROOT / "data" / "verification" / "table3_rows.csv"))
     assert v.ruling.notna().all()
     assert v.ruling.str.contains("linked").sum() == 10 and v.ruling.str.contains("set to possible").sum() == 3
     assert v.ruling.str.contains("author_status set to tolerant").sum() == 7  # author check, DEV-11
-    g = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name="S1.17 programme pairs", dtype=str)
+    g = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name=SHEET["programme pairs"], dtype=str)
     assert len(g) == len(pd.read_csv(ROOT / "data" / "ncvbdc_guidance.csv")) and g.source_title.notna().all()
