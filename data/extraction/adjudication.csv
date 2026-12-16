@@ -842,15 +842,15 @@ pmid:25886449|St. aegypti (Ae. aegypti)||temephos|0.001-0.05mg/l|borgong||larval
 pmid:25886449|St. aegypti (Ae. aegypti)||temephos|0.001-0.05mg/l|kusumtola||larval_rr50#1,row,present,,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. aegypti (Ae. aegypti)||temephos|0.001-0.05mg/l|rajgarh||larval_rr50#1,row,present,,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. aegypti (Ae. aegypti)||temephos|0.001-0.05mg/l|serajuli||larval_rr50#1,row,present,,drop,settled from the full text: the re-reader's rows for this paper do not include this test
-pmid:25886449|St. aegypti||ddt|4%|gohpur||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. aegypti||ddt|4%|kusumtola||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. aegypti||ddt|4%|serajuli||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. aegypti||deltamethrin|0.05%|gohpur||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. aegypti||deltamethrin|0.05%|kusumtola||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. aegypti||deltamethrin|0.05%|serajuli||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. aegypti||malathion|5%|gohpur||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. aegypti||malathion|5%|kusumtola||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. aegypti||malathion|5%|serajuli||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
+pmid:25886449|St. aegypti||ddt|4%|gohpur||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. aegypti||ddt|4%|kusumtola||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. aegypti||ddt|4%|serajuli||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. aegypti||deltamethrin|0.05%|gohpur||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. aegypti||deltamethrin|0.05%|kusumtola||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. aegypti||deltamethrin|0.05%|serajuli||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. aegypti||malathion|5%|gohpur||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. aegypti||malathion|5%|kusumtola||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. aegypti||malathion|5%|serajuli||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. aegypti||temephos||borgong||larval_rr50#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. aegypti||temephos||kusumtola||larval_rr50#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. aegypti||temephos||rajgarh||larval_rr50#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
@@ -868,15 +868,15 @@ pmid:25886449|St. albopicta (Ae. albopictus)||temephos|0.001-0.05mg/l|baghmari||
 pmid:25886449|St. albopicta (Ae. albopictus)||temephos|0.001-0.05mg/l|hawajan||larval_rr50#1,row,present,,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. albopicta (Ae. albopictus)||temephos|0.001-0.05mg/l|kathulbari||larval_rr50#1,row,present,,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. albopicta (Ae. albopictus)||temephos|0.001-0.05mg/l|sotia||larval_rr50#1,row,present,,drop,settled from the full text: the re-reader's rows for this paper do not include this test
-pmid:25886449|St. albopicta||ddt|4%|hawajan||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. albopicta||ddt|4%|kathulbari||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. albopicta||ddt|4%|sotia||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. albopicta||deltamethrin|0.05%|hawajan||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. albopicta||deltamethrin|0.05%|kathulbari||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. albopicta||deltamethrin|0.05%|sotia||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. albopicta||malathion|5%|hawajan||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. albopicta||malathion|5%|kathulbari||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
-pmid:25886449|St. albopicta||malathion|5%|sotia||who_tube#1,row,,present,keep,settled from the full text: the re-reader's rows for this paper include this test
+pmid:25886449|St. albopicta||ddt|4%|hawajan||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. albopicta||ddt|4%|kathulbari||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. albopicta||ddt|4%|sotia||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. albopicta||deltamethrin|0.05%|hawajan||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. albopicta||deltamethrin|0.05%|kathulbari||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. albopicta||deltamethrin|0.05%|sotia||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. albopicta||malathion|5%|hawajan||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. albopicta||malathion|5%|kathulbari||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
+pmid:25886449|St. albopicta||malathion|5%|sotia||who_tube#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. albopicta||temephos||baghmari||larval_rr50#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. albopicta||temephos||hawajan||larval_rr50#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test
 pmid:25886449|St. albopicta||temephos||kathulbari||larval_rr50#1,row,,present,drop,settled from the full text: the re-reader's rows for this paper do not include this test

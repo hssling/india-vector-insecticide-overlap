@@ -82,5 +82,6 @@ def test_s1_verification_sheet_rules_every_checked_row():
     assert len(v) == len(pd.read_csv(ROOT / "data" / "verification" / "table3_rows.csv"))
     assert v.ruling.notna().all()
     assert v.ruling.str.contains("linked").sum() == 10 and v.ruling.str.contains("set to possible").sum() == 3
+    assert v.ruling.str.contains("author_status set to tolerant").sum() == 7  # author check, DEV-11
     g = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name="S1.17 programme pairs", dtype=str)
     assert len(g) == len(pd.read_csv(ROOT / "data" / "ncvbdc_guidance.csv")) and g.source_title.notna().all()

@@ -232,3 +232,17 @@ def row_log(disagreements, settled):
     rows["reason"] = "settled from the full text: the re-reader's rows for this paper " + rows.decision.map(
         {"keep": "include this test", "drop": "do not include this test"})
     return rows.reset_index(drop=True)
+
+
+def override_eligibility(papers, tests, overrides):
+    """Eligibility set by the author's check (data/verification/eligibility_overrides.csv: paper, eligibility, reason,
+    note; DEV-11). An excluded paper keeps no tests. A paper not in `papers` raises ValueError."""
+    papers, tests = papers.copy(), tests.copy()
+    for o in overrides.fillna("").to_dict("records"):
+        hit = papers["paper"] == o["paper"]
+        if not hit.any():
+            raise ValueError(f"override names an unknown paper: {o['paper']}")
+        papers.loc[hit, ["eligibility", "reason"]] = [o["eligibility"], o["reason"]]
+        if o["eligibility"] != "include":
+            tests = tests[tests["paper"] != o["paper"]]
+    return papers, tests.reset_index(drop=True)

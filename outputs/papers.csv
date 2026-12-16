@@ -57,10 +57,10 @@ doi:10.1101/740829,include,,mentioned,yes,no
 pmid:33267870,include,,mentioned,no,no
 pmid:36506377,include,,none,no,no
 pmid:37939123,include,,none,no,no
-pmid:40355632,include,,none,no,yes
+pmid:40355632,exclude,no_eligible_test,none,no,yes
 pmid:11804456,include,,none,no,no
 pmid:28414744,include,,none,no,no
-pmid:39260695,include,,none,no,no
+pmid:39260695,exclude,laboratory_strain,none,no,no
 doi:10.17638/03006097,include,,mentioned,no,no
 doi:10.21203/rs.3.rs-148764/v1,include,,mentioned,yes,no
 pmid:7997809,include,,none,no,no
@@ -81,7 +81,7 @@ pmid:26905243,include,,mentioned,no,no
 pmid:32600469,include,,none,no,no
 pmid:15672557,exclude,no_eligible_test,none,no,no
 pmid:27439398,include,,none,no,no
-pmid:25886449,exclude,vector_out_of_scope,none,no,no
+pmid:25886449,include,,none,no,no
 doi:10.21203/rs.3.rs-7201858/v1,exclude,laboratory_strain,none,yes,no
 pmid:22682024,include,,none,no,no
 pmid:37038509,include,,none,no,no

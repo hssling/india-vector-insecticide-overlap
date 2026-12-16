@@ -159,3 +159,16 @@ def test_one_sided_tests_are_logged_from_the_settled_rows():
 def test_coded_none_is_a_value_not_a_blank():
     from vio.extraction import _canon
     assert _canon("none") == "none" and _canon("nan") == "" and _canon(None) == "" and _canon(float("nan")) == ""
+
+
+def test_eligibility_overrides_exclude_a_paper_and_its_tests():
+    import pytest
+    from vio.extraction import override_eligibility
+    papers = pd.DataFrame(dict(paper=["a", "b"], eligibility=["include", "include"], reason=["", ""]))
+    tests = pd.DataFrame(dict(paper=["a", "b", "b"], active=["ddt"] * 3))
+    over = pd.DataFrame([dict(paper="b", eligibility="exclude", reason="laboratory_strain", note="insectary strains")])
+    p2, t2 = override_eligibility(papers, tests, over)
+    assert p2.set_index("paper").loc["b", "eligibility"] == "exclude" and p2.set_index("paper").loc["b", "reason"] == "laboratory_strain"
+    assert t2.paper.tolist() == ["a"]
+    with pytest.raises(ValueError):
+        override_eligibility(papers, tests, over.assign(paper="zzz"))

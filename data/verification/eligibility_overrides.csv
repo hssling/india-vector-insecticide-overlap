@@ -1,0 +1,3 @@
+paper,eligibility,reason,note
+pmid:40355632,exclude,no_eligible_test,"re-analyses public sequences of Indian mosquitoes; no field test by the authors; author check (outputs/author_check_marked.xlsx, DEV-11)"
+pmid:39260695,exclude,laboratory_strain,"strains kept in the insectary, not field populations; author check (outputs/author_check_marked.xlsx, DEV-11)"

@@ -8,7 +8,9 @@ LARVAL_TESTS = ("larval_diagnostic", "larval_rr50")
 SUPPORTING_TESTS = ("cone", "intensity", "synergist", "mechanism_only")  # never set a status
 TEST_TYPES = ADULT_TESTS + LARVAL_TESTS + ("cdc_bottle",) + SUPPORTING_TESTS
 VECTORS = re.compile(r"^(Anopheles\b|Aedes (aegypti|albopictus)\b|Culex\b|Phlebotomus argentipes\b)")
-GENUS = {"an.": "Anopheles", "ae.": "Aedes", "cx.": "Culex", "p.": "Phlebotomus", "ph.": "Phlebotomus"}
+GENUS = {"an.": "Anopheles", "ae.": "Aedes", "cx.": "Culex", "p.": "Phlebotomus", "ph.": "Phlebotomus",
+         "st.": "Aedes", "stegomyia": "Aedes"}  # Stegomyia: a former genus name for Aedes aegypti and albopictus
+EPITHET = {"albopicta": "albopictus"}  # the feminine form used with Stegomyia
 STATUSES = ("susceptible", "possible", "resistant")
 AUTHOR_WORDS = [("resist", "resistant"), ("toleran", "possible"), ("incipient", "possible"), ("suspect", "possible"),
                 ("possibl", "possible"), ("verification", "possible"), ("susceptib", "susceptible")]
@@ -102,6 +104,7 @@ def species_unit(name):
     words = name.strip().split()
     if words and words[0].lower() in GENUS:
         words[0] = GENUS[words[0].lower()]
+    words = [EPITHET.get(w.lower(), w) for w in words]
     text = " ".join(words)
     sibling = re.search(r"\b(?:sibling\s+)?species\s+([A-Z])\b", text, re.I)
     if sibling:
@@ -214,12 +217,12 @@ def drop_pooled_overlaps(tests):
     keep = [len(d) <= 1 or not (d & single.get(s, set())) for s, d in zip(sig, dists)]
     return t[keep].reset_index(drop=True)
 
-MATCH = ("paper", "active", "concentration", "district", "year", "mortality")
+MATCH = ("paper", "species", "active", "concentration", "district", "year", "mortality")
 
 
 def apply_corrections(tests, corrections):
     """Corrections found by the independent verification (data/verification/corrections.csv, DEV-10). Each row names
-    a test by the non-empty fields among paper, active, concentration, district, year and mortality, and either drops it ("drop") or
+    a test by the non-empty fields among paper, species, active, concentration, district, year and mortality, and either drops it ("drop") or
     sets one field ("set": field = value), or removes a
     duplicate of another paper's test ("link"; `record_links` then credits the paper on the kept record). A correction that matches no test raises ValueError."""
     out = tests.copy()

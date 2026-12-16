@@ -237,3 +237,18 @@ def test_link_corrections_credit_the_dropped_paper_on_the_kept_record():
     assert linked.linked_reports.tolist() == ["dup;keep", "keep"]
     with pytest.raises(ValueError, match="kept record"):
         record_links(out, corr.assign(kept_year="1999"))
+
+
+def test_stegomyia_names_are_aedes_and_in_scope():
+    from vio.evidence import eligible, species_unit
+    assert species_unit("St. albopicta")[0] == "Aedes albopictus"
+    assert species_unit("Stegomyia aegypti")[0] == "Aedes aegypti"
+    ok, _ = eligible(dict(india=True, vector="St. aegypti", test_type="who_tube", field_population=True))
+    assert ok
+
+
+def test_corrections_can_match_on_species():
+    from vio.evidence import apply_corrections
+    tests = pd.DataFrame(dict(paper=["p", "p"], species=["St. aegypti", "St. albopicta"], active=["ddt"] * 2))
+    corr = pd.DataFrame([dict(paper="p", species="St. aegypti", action="set", field="species", value="Ae. aegypti")])
+    assert apply_corrections(tests, corr).species.tolist() == ["Ae. aegypti", "St. albopicta"]

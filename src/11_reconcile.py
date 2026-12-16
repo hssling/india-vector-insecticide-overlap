@@ -18,7 +18,7 @@ from pathlib import Path
 import pandas as pd
 
 from vio.evidence import apply_corrections, dedupe_tests, record_links, drop_pooled_overlaps, life_stage
-from vio.extraction import COLUMNS, apply_eligibility, check_adjudicated, combine, row_log, with_status
+from vio.extraction import COLUMNS, apply_eligibility, override_eligibility, check_adjudicated, combine, row_log, with_status
 
 ROOT = Path(__file__).resolve().parents[1]
 EX = ROOT / "data" / "extraction"
@@ -38,6 +38,7 @@ def main():
     check_adjudicated(disagreements, log)
     papers, tests = combine(_read(EX / "agreed_papers.csv"), _read(EX / "agreed_tests.csv"), adjudicated)
     papers, tests = apply_eligibility(papers, tests)
+    papers, tests = override_eligibility(papers, tests, _read(ROOT / "data" / "verification" / "eligibility_overrides.csv"))  # author check, DEV-11
     corrections = _read(ROOT / "data" / "verification" / "corrections.csv")
     tests = apply_corrections(tests, corrections)
     conflicts = _read(EX / "conflicts.csv", ["key", "field", "value", "reason"])

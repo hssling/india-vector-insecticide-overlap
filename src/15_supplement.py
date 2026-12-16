@@ -27,12 +27,13 @@ def verification():
     out = rows.merge(check.drop(columns=["paper"]), on="row", how="left")
     rulings = []
     for r in out.to_dict("records"):
-        hit = corr[(corr.paper == r["paper"]) & (corr.active == r["active"]) & (corr.district == r["district"])]
+        hit = corr[(corr.paper == r["paper"]) & (corr.active == r["active"]) & (corr.district == r["district"])
+                   & corr.mortality.apply(lambda m: not m or abs(float(m) - float(r["mortality"] or "nan")) < 0.05)]
         if len(hit):
             c = hit.iloc[0]
             rulings.append({"link": f"linked to {c.kept_paper} as the same test (corrections.csv)",
                             "drop": "dropped: figure not attributable to field insects (corrections.csv)",
-                            "set": f"{c.field} set to possible resistance (corrections.csv)"}[c.action])
+                            "set": f"{c.field} set to {c.value} (corrections.csv)"}[c.action])
         elif r["verdict"] == "ok":
             rulings.append("matches the paper")
         elif r["field"] == "year" or r["verdict"] == "not_found":
