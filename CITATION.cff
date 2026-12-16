@@ -28,3 +28,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25280971"
     description: "Version 1.0.0 (full analysis)"
+  - type: doi
+    value: "10.5281/zenodo.25297078"
+    description: "Version 1.0.1 (full analysis after the author's check)"
