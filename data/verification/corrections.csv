@@ -1,0 +1,19 @@
+paper,active,concentration,district,year,mortality,action,field,value,reason,kept_paper,kept_district,kept_year
+pmid:43171372,alpha-cypermethrin,0.3%,Balaghat,2022,,set,author_status,possible resistance,"paper states all sites classed possible resistance after repeat testing (site-level text); verification table3_check rows 98, 105, 109",,,
+pmid:43171372,alpha-cypermethrin,0.3%,Malkangiri,2022,,set,author_status,possible resistance,"paper states all sites classed possible resistance after repeat testing (site-level text); verification table3_check rows 98, 105, 109",,,
+pmid:43171372,alpha-cypermethrin,0.3%,Rayagada,2022,,set,author_status,possible resistance,"paper states all sites classed possible resistance after repeat testing (site-level text); verification table3_check rows 98, 105, 109",,,
+pmid:39949897,deltamethrin,0.05%,Kheda;Vadodara;Panchmahal,2016,68.3,drop,,,"mortality pooled with a laboratory colony, not attributable to field insects; verification row 153",,,
+pmid:41507985,ddt,4%,Jagdalpur/Bastar,2021,16.3,link,,,"same test as pmid:36249735 (Bastar 2022, year stated there); verification duplicate",pmid:36249735,Bastar,2022
+pmid:41507985,malathion,5%,Jagdalpur/Bastar,2021,75,link,,,"same test as pmid:36249735 (Bastar 2022, year stated there); verification duplicate",pmid:36249735,Bastar,2022
+pmid:41507985,alpha-cypermethrin,0.05%,Jagdalpur/Bastar,2021,82.5,link,,,"same test as pmid:36249735 (Bastar 2022, year stated there); verification duplicate",pmid:36249735,Bastar,2022
+pmid:41507985,deltamethrin,0.05%,Jagdalpur/Bastar,2021,91.3,link,,,"same test as pmid:36249735 (Bastar 2022, year stated there); verification duplicate",pmid:36249735,Bastar,2022
+pmid:37038509,deltamethrin,0.05%,Kheda,2017,75,link,,,"same test as pmid:36506377 (same district, year and mortality); verification duplicate",pmid:36506377,Kheda,2017
+pmid:37038509,permethrin,0.75%,Kheda,2017,85,link,,,"same test as pmid:36506377 (same district, year and mortality); verification duplicate",pmid:36506377,Kheda,2017
+pmid:37038509,alpha-cypermethrin,0.05%,Kheda,2017,95,link,,,"same test as pmid:36506377 (same district, year and mortality); verification duplicate",pmid:36506377,Kheda,2017
+pmid:37038509,malathion,5%,Kheda,2017,70,link,,,"same test as pmid:36506377 (same district, year and mortality); verification duplicate",pmid:36506377,Kheda,2017
+pmid:37038509,deltamethrin,0.05%,Panchmahal,2017,85,link,,,"same test as pmid:36506377 (same district, year and mortality); verification duplicate",pmid:36506377,Panchmahal,2017
+pmid:37038509,permethrin,0.75%,Panchmahal,2017,90,link,,,"same test as pmid:36506377 (same district, year and mortality); verification duplicate",pmid:36506377,Panchmahal,2017
+pmid:37038509,alpha-cypermethrin,0.05%,Panchmahal,2017,95,link,,,"same test as pmid:36506377 (same district, year and mortality); verification duplicate",pmid:36506377,Panchmahal,2017
+pmid:37038509,malathion,5%,Panchmahal,2017,75,link,,,"same test as pmid:36506377 (same district, year and mortality); verification duplicate",pmid:36506377,Panchmahal,2017
+pmid:38885497,alpha-cypermethrin,0.25%,Gadchiroli,2017,88.1,link,,,"same test as pmid:36506377 (alpha-cypermethrin 0.05%, same district and year); verification duplicate",pmid:36506377,Gadchiroli,2017
+pmid:38885497,alpha-cypermethrin,0.25%,Kalaburagi,2017,16,link,,,"same test as pmid:36506377 (alpha-cypermethrin 0.05%, same district and year); verification duplicate",pmid:36506377,Kalaburgi,2017

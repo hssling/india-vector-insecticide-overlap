@@ -5,7 +5,8 @@ Reads the agreed rows (src/10_extract_batches.py disagreements), the re-reading 
 (data/extraction/adjudication/Xnn.csv: key, field, pass1, pass2, decision, reason); tests only one reader wrote are
 logged from the settled rows (`vio.extraction.row_log`). The whole log is written to data/extraction/adjudication.csv;
 every disagreement must be in it. Then applies
-`vio.evidence.eligible`, recomputes every status with `vio.evidence.status_of` and joins linked reports with
+`vio.evidence.eligible`, applies the verification corrections (data/verification/corrections.csv,
+`vio.evidence.apply_corrections`, DEV-10), recomputes every status with `vio.evidence.status_of` and joins linked reports with
 `vio.evidence.dedupe_tests`. Values that linked reports give differently are settled from data/extraction/conflicts.csv
 (key, field, value, reason), which the re-reading agent writes after reading both reports (listed in the supplement
 with the adjudication log).
@@ -16,7 +17,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from vio.evidence import dedupe_tests, drop_pooled_overlaps, life_stage
+from vio.evidence import apply_corrections, dedupe_tests, record_links, drop_pooled_overlaps, life_stage
 from vio.extraction import COLUMNS, apply_eligibility, check_adjudicated, combine, row_log, with_status
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,10 +38,12 @@ def main():
     check_adjudicated(disagreements, log)
     papers, tests = combine(_read(EX / "agreed_papers.csv"), _read(EX / "agreed_tests.csv"), adjudicated)
     papers, tests = apply_eligibility(papers, tests)
+    corrections = _read(ROOT / "data" / "verification" / "corrections.csv")
+    tests = apply_corrections(tests, corrections)
     conflicts = _read(EX / "conflicts.csv", ["key", "field", "value", "reason"])
     separate = set(conflicts[(conflicts.field == "link") & (conflicts.value == "separate")].key)
     conflicts = conflicts[conflicts.field != "link"]
-    tests = dedupe_tests(with_status(drop_pooled_overlaps(tests)), separate=separate)
+    tests = record_links(dedupe_tests(with_status(drop_pooled_overlaps(tests)), separate=separate), corrections)
     pending = tests[tests.conflicts != ""]
     settled = set(zip(conflicts.key, conflicts.field))
     open_ = [(k, f) for k, fs in zip(pending.key, pending.conflicts) for f in fs.split(";") if (k, f) not in settled]

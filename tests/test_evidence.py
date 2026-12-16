@@ -192,3 +192,48 @@ def test_pooled_row_overlapping_a_district_row_of_the_same_paper_is_dropped():
                           {**row, "paper": "P2", "district": "Panna;Dhar", "mortality": 70.0}])
     out = drop_pooled_overlaps(tests)
     assert sorted(out.mortality) == [16.2, 70.0, 84.2]
+
+
+def test_verification_corrections_drop_and_set_and_refuse_a_miss():
+    import pytest
+    from vio.evidence import apply_corrections
+    tests = pd.DataFrame([
+        dict(paper="pmid:1", active="ddt", district="Bastar", year="2021", mortality="16.3", author_status=""),
+        dict(paper="pmid:2", active="ddt", district="Bastar", year="2022", mortality="16.3", author_status=""),
+        dict(paper="pmid:3", active="alpha-cypermethrin", district="Balaghat", year="2022", mortality="", author_status="resistant")])
+    corr = pd.DataFrame([
+        dict(paper="pmid:1", active="ddt", district="Bastar", year="2021", mortality="16.3", action="drop", field="", value="", reason="same test as pmid:2"),
+        dict(paper="pmid:3", active="alpha-cypermethrin", district="Balaghat", year="", mortality="", action="set", field="author_status", value="possible resistance", reason="site-level text")])
+    out = apply_corrections(tests, corr)
+    assert list(out.paper) == ["pmid:2", "pmid:3"] and out.author_status.iloc[1] == "possible resistance"
+    miss = corr.assign(district="Nowhere")
+    with pytest.raises(ValueError):
+        apply_corrections(tests, miss)
+
+
+def test_verification_corrections_match_on_concentration():
+    from vio.evidence import apply_corrections
+    tests = pd.DataFrame(dict(paper=["p1", "p1"], active=["alpha"] * 2, concentration=["0.3%", "1.5%"],
+                              district=["A"] * 2, year=["2022"] * 2, mortality=["", ""],
+                              author_status=["resistant", "low"]))
+    corr = pd.DataFrame([dict(paper="p1", active="alpha", concentration="0.3%", district="A", year="2022",
+                              mortality="", action="set", field="author_status", value="possible resistance")])
+    assert apply_corrections(tests, corr).author_status.tolist() == ["possible resistance", "low"]
+
+
+def test_link_corrections_credit_the_dropped_paper_on_the_kept_record():
+    import pytest
+    from vio.evidence import apply_corrections, record_links
+    tests = pd.DataFrame(dict(paper=["dup", "keep", "keep"], active=["ddt", "ddt", "malathion"],
+                              concentration=["4%"] * 3, district=["Jagdalpur/Bastar", "Bastar", "Bastar"],
+                              year=["2021", "2022", "2022"], mortality=["16.3", "16.3", "75"]))
+    corr = pd.DataFrame([dict(paper="dup", active="ddt", concentration="4%", district="Jagdalpur/Bastar",
+                              year="2021", mortality="16.3", action="link", field="", value="",
+                              kept_paper="keep", kept_district="Bastar", kept_year="2022")])
+    out = apply_corrections(tests, corr)
+    assert out.paper.tolist() == ["keep", "keep"]
+    out["linked_reports"] = ["keep", "keep"]
+    linked = record_links(out, corr)
+    assert linked.linked_reports.tolist() == ["dup;keep", "keep"]
+    with pytest.raises(ValueError, match="kept record"):
+        record_links(out, corr.assign(kept_year="1999"))

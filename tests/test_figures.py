@@ -72,5 +72,15 @@ def test_s1_has_one_row_per_test_and_per_paper():
     for name in ("S1.1 search strings", "S1.2 journal check", "S1.3 PRISMA counts", "S1.7 quality appraisal",
                  "S1.9 conflicts settled", "S1.10 adjudication log", "S1.11 overlap register",
                  "S1.12 register exclusions", "S1.13 household layer", "S1.14 IRAC overrides",
-                 "S1.15 DPPQS aliases", "S1.16 deviations"):
+                 "S1.15 DPPQS aliases", "S1.16 deviations", "S1.17 programme pairs", "S1.18 verification"):
         assert name in s1 and len(s1[name]) > 0
+
+
+@pytest.mark.skipif(not (OUT / "supp_S1.xlsx").exists(), reason="run src/15_supplement.py first")
+def test_s1_verification_sheet_rules_every_checked_row():
+    v = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name="S1.18 verification", dtype=str)
+    assert len(v) == len(pd.read_csv(ROOT / "data" / "verification" / "table3_rows.csv"))
+    assert v.ruling.notna().all()
+    assert v.ruling.str.contains("linked").sum() == 10 and v.ruling.str.contains("set to possible").sum() == 3
+    g = pd.read_excel(OUT / "supp_S1.xlsx", sheet_name="S1.17 programme pairs", dtype=str)
+    assert len(g) == len(pd.read_csv(ROOT / "data" / "ncvbdc_guidance.csv")) and g.source_title.notna().all()

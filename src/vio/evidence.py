@@ -213,3 +213,49 @@ def drop_pooled_overlaps(tests):
             single.setdefault(s, set()).update(d)
     keep = [len(d) <= 1 or not (d & single.get(s, set())) for s, d in zip(sig, dists)]
     return t[keep].reset_index(drop=True)
+
+MATCH = ("paper", "active", "concentration", "district", "year", "mortality")
+
+
+def apply_corrections(tests, corrections):
+    """Corrections found by the independent verification (data/verification/corrections.csv, DEV-10). Each row names
+    a test by the non-empty fields among paper, active, concentration, district, year and mortality, and either drops it ("drop") or
+    sets one field ("set": field = value), or removes a
+    duplicate of another paper's test ("link"; `record_links` then credits the paper on the kept record). A correction that matches no test raises ValueError."""
+    out = tests.copy()
+    keep = pd.Series(True, index=out.index)
+    for c in corrections.fillna("").to_dict("records"):
+        hit = pd.Series(True, index=out.index)
+        for name in MATCH:
+            if c.get(name, ""):
+                if name == "mortality":
+                    hit &= pd.to_numeric(out[name], errors="coerce").sub(float(c[name])).abs().lt(0.05)
+                else:
+                    hit &= out[name].astype(str).eq(c[name])
+        if not hit.any():
+            raise ValueError(f"correction matches no test: {c}")
+        if c["action"] in ("drop", "link"):
+            keep &= ~hit
+        elif c["action"] == "set":
+            out.loc[hit, c["field"]] = c["value"]
+        else:
+            raise ValueError(f"unknown action {c['action']}")
+    return out[keep].reset_index(drop=True)
+
+
+def record_links(tests, corrections):
+    """After `dedupe_tests`: each "link" correction adds its paper to linked_reports of the kept record (same active,
+    the record's linked_reports holding kept_paper, district kept_district, year kept_year). A link that finds no kept
+    record raises ValueError."""
+    out = tests.copy()
+    for c in corrections.fillna("").to_dict("records"):
+        if c.get("action") != "link":
+            continue
+        hit = (out["active"].astype(str).eq(c["active"]) & out["district"].astype(str).eq(c["kept_district"])
+               & out["year"].astype(str).eq(c["kept_year"])
+               & out["linked_reports"].astype(str).str.split(";").apply(lambda v: c["kept_paper"] in v))
+        if not hit.any():
+            raise ValueError(f"no kept record for link: {c}")
+        out.loc[hit, "linked_reports"] = [";".join(sorted(set(v.split(";")) | {c["paper"]}))
+                                          for v in out.loc[hit, "linked_reports"].astype(str)]
+    return out

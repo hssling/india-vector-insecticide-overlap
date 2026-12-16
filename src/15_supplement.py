@@ -19,6 +19,36 @@ def deviations():
     cells = [[c.strip() for c in r.strip("|").split("|")] for r in rows]
     return pd.DataFrame(cells, columns=["id", "date", "change", "results seen", "reason"])
 
+def verification():
+    """S1.18: each Table 3 row the independent verification read (DEV-10), its verdict, and the ruling taken."""
+    rows = pd.read_csv(DATA / "verification" / "table3_rows.csv", dtype=str).fillna("")
+    check = pd.read_csv(DATA / "verification" / "table3_check.csv", dtype=str).fillna("")
+    corr = pd.read_csv(DATA / "verification" / "corrections.csv", dtype=str).fillna("")
+    out = rows.merge(check.drop(columns=["paper"]), on="row", how="left")
+    rulings = []
+    for r in out.to_dict("records"):
+        hit = corr[(corr.paper == r["paper"]) & (corr.active == r["active"]) & (corr.district == r["district"])]
+        if len(hit):
+            c = hit.iloc[0]
+            rulings.append({"link": f"linked to {c.kept_paper} as the same test (corrections.csv)",
+                            "drop": "dropped: figure not attributable to field insects (corrections.csv)",
+                            "set": f"{c.field} set to possible resistance (corrections.csv)"}[c.action])
+        elif r["verdict"] == "ok":
+            rulings.append("matches the paper")
+        elif r["field"] == "year" or r["verdict"] == "not_found":
+            rulings.append("kept: figures match; the year is the start of the stated collection period "
+                           "(extraction rule), inside the programme window")
+        else:
+            raise ValueError(f"verification row {r['row']} has no ruling")
+    return out.assign(ruling=rulings)
+
+
+def programme_pairs():
+    """S1.17: the vector-intervention pairs of the programme check, each with the title of its source document."""
+    src = pd.read_csv(DATA / "source_register.csv", dtype=str)[["source_id", "title", "url"]]
+    g = pd.read_csv(DATA / "ncvbdc_guidance.csv", dtype=str)
+    return g.merge(src.rename(columns={"title": "source_title", "url": "source_url"}), on="source_id", how="left")
+
 
 def main():
     tests = pd.read_csv(OUT / "tests.csv", dtype=str)
@@ -48,6 +78,8 @@ def main():
         "S1.15 DPPQS aliases": pd.concat([pd.read_csv(DATA / "dppqs_aliases.csv"),
                                           pd.read_csv(DATA / "dppqs_import_aliases.csv")]),
         "S1.16 deviations": deviations(),
+        "S1.17 programme pairs": programme_pairs(),
+        "S1.18 verification": verification(),
     }
     with pd.ExcelWriter(OUT / "supp_S1.xlsx", engine="openpyxl") as xl:
         pd.DataFrame({"sheet": list(sheets), "rows": [len(v) for v in sheets.values()]}).to_excel(

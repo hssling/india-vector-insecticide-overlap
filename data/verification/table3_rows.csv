@@ -1,0 +1,214 @@
+row,paper,link,species,active,concentration,test_type,state,district,year,n_tested,mortality,control,rr50,author_status,status,status_source
+1,pmid:29279446,https://pubmed.ncbi.nlm.nih.gov/29279446/,Cx. tritaeniorhynchus,malathion,5%,who_tube,West Bengal,Darjeeling,2016,180,27.2,17.8,,resistant,resistant,computed
+2,pmid:29279446,https://pubmed.ncbi.nlm.nih.gov/29279446/,Cx. tritaeniorhynchus,malathion,5%,who_tube,West Bengal,Darjeeling,2016,160,57.5,7.5,,resistant,resistant,computed
+3,pmid:29279446,https://pubmed.ncbi.nlm.nih.gov/29279446/,Cx. tritaeniorhynchus,malathion,5%,who_tube,West Bengal,Darjeeling,2016,80,7.5,5,,resistant,resistant,computed
+4,pmid:29279446,https://pubmed.ncbi.nlm.nih.gov/29279446/,Cx. tritaeniorhynchus,malathion,5%,who_tube,West Bengal,Jalpaiguri,2016,80,27.5,5,,resistant,resistant,computed
+5,pmid:29279446,https://pubmed.ncbi.nlm.nih.gov/29279446/,Cx. tritaeniorhynchus,malathion,5%,who_tube,West Bengal,Jalpaiguri,2016,80,32.5,5,,resistant,resistant,computed
+6,pmid:29279446,https://pubmed.ncbi.nlm.nih.gov/29279446/,Cx. tritaeniorhynchus,malathion,5%,who_tube,West Bengal,Jalpaiguri,2016,80,23.8,5,,resistant,resistant,computed
+7,pmid:29279446,https://pubmed.ncbi.nlm.nih.gov/29279446/,Cx. tritaeniorhynchus,malathion,5%,who_tube,West Bengal,Uttar Dinajpur,2016,80,16.3,5,,resistant,resistant,computed
+8,pmid:29279446,https://pubmed.ncbi.nlm.nih.gov/29279446/,Cx. pseudovishnui,malathion,5%,who_tube,West Bengal,Uttar Dinajpur,2016,160,74.4,0,,resistant,resistant,computed
+9,pmid:33806071,https://pubmed.ncbi.nlm.nih.gov/33806071/,An. culicifacies,ddt,4%,who_tube,Chhattisgarh,Korea,2016,120,15,,,resistant,resistant,computed;no_control
+10,pmid:33806071,https://pubmed.ncbi.nlm.nih.gov/33806071/,An. culicifacies,malathion,5%,who_tube,Chhattisgarh,Korea,2016,120,65.8,,,resistant,resistant,computed;no_control
+11,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Chhattisgarh,Jagdalpur/Bastar,2021,,82.5,,,resistant,resistant,computed;no_control
+12,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,ddt,4%,who_tube,Chhattisgarh,Jagdalpur/Bastar,2021,,16.3,,,resistant,resistant,computed;no_control
+13,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,malathion,5%,who_tube,Chhattisgarh,Jagdalpur/Bastar,2021,,75,,,resistant,resistant,computed;no_control
+14,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Chhattisgarh,Kanker,2021,,72.9,,,resistant,resistant,computed;no_control
+15,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,deltamethrin,0.05%,who_tube,Chhattisgarh,Kanker,2021,,69.9,,,resistant,resistant,computed;no_control
+16,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,ddt,4%,who_tube,Chhattisgarh,Kanker,2021,,44.4,,,resistant,resistant,computed;no_control
+17,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,malathion,5%,who_tube,Chhattisgarh,Kanker,2021,,63.5,,,resistant,resistant,computed;no_control
+18,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,alpha-cypermethrin,0.05%,who_tube,Goa,North Goa,2021,,80,,,resistant,resistant,computed;no_control
+19,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,ddt,4%,who_tube,Goa,North Goa,2021,,25,,,resistant,resistant,computed;no_control
+20,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,malathion,5%,who_tube,Goa,North Goa,2021,,33,,,resistant,resistant,computed;no_control
+21,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,cyfluthrin,0.15%,who_tube,Goa,North Goa,2021,,89,,,resistant,resistant,computed;no_control
+22,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,deltamethrin,0.05%,who_tube,Gujarat,Surendranagar,2021,,88,,,resistant,resistant,computed;no_control
+23,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,cyfluthrin,0.15%,who_tube,Gujarat,Surendranagar,2021,,76,,,resistant,resistant,computed;no_control
+24,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,etofenprox,0.50%,who_tube,Gujarat,Surendranagar,2021,,72,,,resistant,resistant,computed;no_control
+25,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,etofenprox,0.50%,who_tube,Gujarat,Surendranagar,2021,,76,,,resistant,resistant,computed;no_control
+26,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,deltamethrin,0.05%,who_tube,Gujarat,Dahod,2021,,87,,,resistant,resistant,computed;no_control
+27,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,cyfluthrin,0.15%,who_tube,Gujarat,Dahod,2021,,72,,,resistant,resistant,computed;no_control
+28,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,etofenprox,0.50%,who_tube,Gujarat,Dahod,2021,,80,,,resistant,resistant,computed;no_control
+29,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,etofenprox,0.50%,who_tube,Gujarat,Dahod,2021,,64,,,resistant,resistant,computed;no_control
+30,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,ddt,4%,who_tube,Rajasthan,Barmer,2021,,46.8,,,resistant,resistant,computed;no_control
+31,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,malathion,5%,who_tube,Rajasthan,Barmer,2021,,87,,,resistant,resistant,computed;no_control
+32,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,ddt,4%,who_tube,Rajasthan,Barmer,2021,,66,,,resistant,resistant,computed;no_control
+33,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,malathion,5%,who_tube,Rajasthan,Barmer,2021,,62,,,resistant,resistant,computed;no_control
+34,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,ddt,4%,who_tube,Rajasthan,Bikaner,2021,,68,,,resistant,resistant,computed;no_control
+35,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. stephensi,malathion,5%,who_tube,Rajasthan,Bikaner,2021,,76,,,resistant,resistant,computed;no_control
+36,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,ddt,4%,who_tube,Uttar Pradesh,Bareilly,2021,,76.85,,,resistant,resistant,computed;no_control
+37,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,malathion,5%,who_tube,Uttar Pradesh,Bareilly,2021,,71.84,,,resistant,resistant,computed;no_control
+38,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,ddt,4%,who_tube,Tripura,South Tripura,2021,,67.5,,,resistant,resistant,computed;no_control
+39,pmid:41507985,https://pubmed.ncbi.nlm.nih.gov/41507985/,An. culicifacies,malathion,5%,who_tube,Tripura,South Tripura,2021,,62.73,,,resistant,resistant,computed;no_control
+40,pmid:33267870,https://pubmed.ncbi.nlm.nih.gov/33267870/,An. culicifacies,ddt,4%,who_tube,Madhya Pradesh,Mandla,2017,75,28,,,resistant,resistant,computed;no_control
+41,pmid:33267870,https://pubmed.ncbi.nlm.nih.gov/33267870/,An. culicifacies,malathion,5%,who_tube,Madhya Pradesh,Mandla,2017,75,84,,,resistant,resistant,computed;no_control
+42,pmid:33267870,https://pubmed.ncbi.nlm.nih.gov/33267870/,An. culicifacies,ddt,4%,who_tube,Madhya Pradesh,Mandla,2019,105,24.8,,,resistant,resistant,computed;no_control
+43,pmid:33267870,https://pubmed.ncbi.nlm.nih.gov/33267870/,An. culicifacies,malathion,5%,who_tube,Madhya Pradesh,Mandla,2019,105,50.5,,,resistant,resistant,computed;no_control
+44,pmid:33267870,https://pubmed.ncbi.nlm.nih.gov/33267870/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Madhya Pradesh,Mandla,2019,135,82.2,,,resistant,resistant,computed;no_control
+45,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Karnataka,Kalaburgi,2017,,2,,,resistant,resistant,computed;no_control
+46,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,malathion,5%,who_tube,Karnataka,Kalaburgi,2017,,49,,,resistant,resistant,computed;no_control
+47,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,deltamethrin,0.05%,who_tube,Karnataka,Kalaburgi,2017,,86.5,,,resistant,resistant,computed;no_control
+48,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Karnataka,Kalaburgi,2017,,16,,,resistant,resistant,computed;no_control
+49,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Maharashtra,Gadchiroli,2017,,37,,,resistant,resistant,computed;no_control
+50,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,malathion,5%,who_tube,Maharashtra,Gadchiroli,2017,,71.9,,,resistant,resistant,computed;no_control
+51,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,deltamethrin,0.05%,who_tube,Maharashtra,Gadchiroli,2017,,87.8,,,resistant,resistant,computed;no_control
+52,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Maharashtra,Gadchiroli,2017,,88.2,,,resistant,resistant,computed;no_control
+53,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,cyfluthrin,0.15%,who_tube,Maharashtra,Gadchiroli,2017,,81,,,resistant,resistant,computed;no_control
+54,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,lambda-cyhalothrin,0.05%,who_tube,Maharashtra,Gadchiroli,2017,,70.1,,,resistant,resistant,computed;no_control
+55,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,malathion,5%,who_tube,Gujarat,Kheda,2017,,70,,,resistant,resistant,computed;no_control
+56,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,malathion,5%,who_tube,Gujarat,Panchmahal,2017,,75,,,resistant,resistant,computed;no_control
+57,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,deltamethrin,0.05%,who_tube,Gujarat,Kheda,2017,,75,,,resistant,resistant,computed;no_control
+58,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,deltamethrin,0.05%,who_tube,Gujarat,Panchmahal,2017,,85,,,resistant,resistant,computed;no_control
+59,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,permethrin,0.75%,who_tube,Gujarat,Kheda,2017,,85,,,resistant,resistant,computed;no_control
+60,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Haryana,Nuh,2017,,38,,,resistant,resistant,computed;no_control
+61,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Haryana,Palwal,2017,,29,,,resistant,resistant,computed;no_control
+62,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,malathion,5%,who_tube,Haryana,Nuh,2017,,78,,,resistant,resistant,computed;no_control
+63,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,deltamethrin,0.05%,who_tube,Haryana,Nuh,2017,,86,,,resistant,resistant,computed;no_control
+64,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,deltamethrin,0.05%,who_tube,Haryana,Palwal,2017,,83,,,resistant,resistant,computed;no_control
+65,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. stephensi,ddt,4%,who_tube,Haryana,Nuh,2017,,31,,,resistant,resistant,computed;no_control
+66,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. stephensi,ddt,4%,who_tube,Haryana,Palwal,2017,,48,,,resistant,resistant,computed;no_control
+67,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. stephensi,malathion,5%,who_tube,Haryana,Nuh,2017,,69,,,resistant,resistant,computed;no_control
+68,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. stephensi,malathion,5%,who_tube,Haryana,Palwal,2017,,81,,,resistant,resistant,computed;no_control
+69,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. stephensi,deltamethrin,0.05%,who_tube,Haryana,Nuh,2017,,85,,,resistant,resistant,computed;no_control
+70,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. stephensi,deltamethrin,0.05%,who_tube,Haryana,Palwal,2017,,72,,,resistant,resistant,computed;no_control
+71,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Uttar Pradesh,Gautam Budh Nagar;Saharanpur;Badaun;Hathras;Jhansi;Banda;Kanpur Dehat;Prayagraj;Mirzapur;Sonebhadra,2017,,,,,resistant,resistant,author
+72,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,malathion,5%,who_tube,Uttar Pradesh,Gautam Budh Nagar,2017,,,,,resistant,resistant,author
+73,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,deltamethrin,0.05%,who_tube,Uttar Pradesh,Banda,2017,,86.7,,,resistant,resistant,computed;no_control
+74,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Odisha,,2017,,,,,resistant,resistant,author
+75,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,cyfluthrin,0.15%,who_tube,Odisha,,2017,,,,,resistant,resistant,author
+76,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,malathion,5%,who_tube,Odisha,Kalahandi,2017,,70,,,resistant,resistant,computed;no_control
+77,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Jharkhand,Simdega;Gumla;Khunti;West Singhbhum;Giridih;Latehar;Palamu;Koderma;Chatra;Dhanbad;Godda;Sahibganj,2017,,,,,resistant,resistant,author
+78,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. fluviatilis,ddt,4%,who_tube,Jharkhand,,2017,,,,,resistant,resistant,author
+79,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. annularis,ddt,4%,who_tube,Jharkhand,,2017,,,,,resistant,resistant,author
+80,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Madhya Pradesh,Umaria;Bhind;Anuppur;Khargone;Shivpuri;Hoshangabad;Panna;Singrouli;Alirajpur;Dhar;Sidhi;Tikamgarh;Datia,2017,,,,,resistant,resistant,author
+81,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Madhya Pradesh,Dhar,2017,,84.2,,,resistant,resistant,computed;no_control
+82,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Madhya Pradesh,Dhar,2017,,82.9,,,resistant,resistant,computed;no_control
+83,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Madhya Pradesh,Alirajpur,2017,,87.6,,,resistant,resistant,computed;no_control
+84,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,alpha-cypermethrin,0.05%,who_tube,Madhya Pradesh,Alirajpur,2017,,85.7,,,resistant,resistant,computed;no_control
+85,pmid:36506377,https://pubmed.ncbi.nlm.nih.gov/36506377/,An. culicifacies,ddt,4%,who_tube,Assam,Udalguri;Kamrup (R),2017,442,,,,resistant,resistant,author
+86,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Chhattisgarh,Bijapur,2022,,,,,resistant,resistant,author
+87,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,malathion,5%,who_tube,Chhattisgarh,Bijapur,2022,,,,,resistant,resistant,author
+88,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,deltamethrin,0.05%,who_tube,Chhattisgarh,Bijapur,2022,,,,,resistant,resistant,author
+89,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Chhattisgarh,Sukma,2022,,,,,resistant,resistant,author
+90,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,malathion,5%,who_tube,Chhattisgarh,Sukma,2022,,,,,resistant,resistant,author
+91,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,deltamethrin,0.05%,who_tube,Chhattisgarh,Sukma,2022,,,,,resistant,resistant,author
+92,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Jharkhand,Latehar,2022,,,,,resistant,resistant,author
+93,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Jharkhand,West Singhbhum,2022,,,,,resistant,resistant,author
+94,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. fluviatilis,ddt,4%,who_tube,Jharkhand,West Singhbhum,2022,,,,,resistant,resistant,author
+95,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Madhya Pradesh,Balaghat,2022,,,,,resistant,resistant,author
+96,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,malathion,5%,who_tube,Madhya Pradesh,Balaghat,2022,,,,,resistant,resistant,author
+97,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,deltamethrin,0.05%,who_tube,Madhya Pradesh,Balaghat,2022,,,,,resistant,resistant,author
+98,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,alpha-cypermethrin,0.3%,who_tube,Madhya Pradesh,Balaghat,2022,,,,,resistant,resistant,author
+99,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Maharashtra,Gadchiroli,2022,,,,,resistant,resistant,author
+100,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,malathion,5%,who_tube,Maharashtra,Gadchiroli,2022,,,,,resistant,resistant,author
+101,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,deltamethrin,0.05%,who_tube,Maharashtra,Gadchiroli,2022,,,,,resistant,resistant,author
+102,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Odisha,Malkangiri,2022,,,,,resistant,resistant,author
+103,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,malathion,5%,who_tube,Odisha,Malkangiri,2022,,,,,resistant,resistant,author
+104,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,deltamethrin,0.05%,who_tube,Odisha,Malkangiri,2022,,,,,resistant,resistant,author
+105,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,alpha-cypermethrin,0.3%,who_tube,Odisha,Malkangiri,2022,,,,,resistant,resistant,author
+106,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Odisha,Rayagada,2022,,,,,resistant,resistant,author
+107,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,malathion,5%,who_tube,Odisha,Rayagada,2022,,,,,resistant,resistant,author
+108,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,deltamethrin,0.05%,who_tube,Odisha,Rayagada,2022,,,,,resistant,resistant,author
+109,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,alpha-cypermethrin,0.3%,who_tube,Odisha,Rayagada,2022,,,,,resistant,resistant,author
+110,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. fluviatilis,ddt,4%,who_tube,Odisha,Malkangiri;Rayagada,2022,,,,,resistant,resistant,author
+111,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. culicifacies,ddt,4%,who_tube,Uttar Pradesh,Sonbhadra,2022,,,,,resistant,resistant,author
+112,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. stephensi,ddt,4%,who_tube,Karnataka,Mangalore,2022,,,,,resistant,resistant,author
+113,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. stephensi,malathion,5%,who_tube,Karnataka,Mangalore,2022,,,,,resistant,resistant,author
+114,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. stephensi,ddt,4%,who_tube,Karnataka,Udupi,2022,,,,,resistant,resistant,author
+115,pmid:43171372,https://pubmed.ncbi.nlm.nih.gov/43171372/,An. stephensi,malathion,5%,who_tube,Karnataka,Udupi,2022,,,,,resistant,resistant,author
+116,pmid:37038509,https://pubmed.ncbi.nlm.nih.gov/37038509/,An. culicifacies s.l.,deltamethrin,0.05%,who_tube,Gujarat,Kheda,2017,,75,0,,resistant,resistant,computed
+117,pmid:37038509,https://pubmed.ncbi.nlm.nih.gov/37038509/,An. culicifacies s.l.,permethrin,0.75%,who_tube,Gujarat,Kheda,2017,,85,0,,not stated,resistant,computed
+118,pmid:37038509,https://pubmed.ncbi.nlm.nih.gov/37038509/,An. culicifacies s.l.,malathion,5%,who_tube,Gujarat,Kheda,2017,,70,0,,resistant,resistant,computed
+119,pmid:37038509,https://pubmed.ncbi.nlm.nih.gov/37038509/,An. culicifacies s.l.,deltamethrin,0.05%,who_tube,Gujarat,Panchmahal,2017,,85,0,,not stated,resistant,computed
+120,pmid:37038509,https://pubmed.ncbi.nlm.nih.gov/37038509/,An. culicifacies s.l.,malathion,5%,who_tube,Gujarat,Panchmahal,2017,,75,0,,resistant,resistant,computed
+121,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,ddt,4%,who_tube,Madhya Pradesh,Panna;Hoshangabad;Singrauli;Khargone;Dhar;Alirajpur;Shivpuri,2017,,16.2,,,resistant,resistant,computed;no_control
+122,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,malathion,5%,who_tube,Madhya Pradesh,Panna;Hoshangabad;Singrauli;Khargone;Dhar;Alirajpur;Shivpuri,2017,,69.2,,,resistant,resistant,computed;no_control
+123,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,ddt,4%,who_tube,Madhya Pradesh,Anuppur;Umaria;Bhind,2017,,15.6,,,resistant,resistant,computed;no_control
+124,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,malathion,5%,who_tube,Madhya Pradesh,Anuppur;Umaria;Bhind,2017,,68.3,,,resistant,resistant,computed;no_control
+125,pmid:35035491,https://pubmed.ncbi.nlm.nih.gov/35035491/,An. culicifacies,ddt,4%,who_tube,Madhya Pradesh,Tikamgarh;Datia,2017,,37.6,,,resistant,resistant,computed;no_control
+126,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,ddt,4%,who_tube,Odisha,Chilka,2021,111,63.96,,,resistant,resistant,computed;no_control
+127,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,permethrin,0.75%,who_tube,Odisha,Chilka,2021,102,60.78,,,resistant,resistant,computed;no_control
+128,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,deltamethrin,0.05%,who_tube,Odisha,Chilka,2021,106,50.94,,,resistant,resistant,computed;no_control
+129,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,ddt,4%,who_tube,Odisha,Chilka,2019,66,66.67,,,resistant,resistant,computed;no_control
+130,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,permethrin,0.75%,who_tube,Odisha,Chilka,2019,68,58.82,,,resistant,resistant,computed;no_control
+131,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,deltamethrin,0.05%,who_tube,Odisha,Chilka,2019,66,51.52,,,resistant,resistant,computed;no_control
+132,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,ddt,4%,who_tube,Odisha,Chilka,2018,59,66.1,,,resistant,resistant,computed;no_control
+133,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,ddt,4%,who_tube,Odisha,Chilka,2018,45,66.67,,,resistant,resistant,computed;no_control
+134,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,permethrin,0.75%,who_tube,Odisha,Chilka,2018,69,59.42,,,resistant,resistant,computed;no_control
+135,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,permethrin,0.75%,who_tube,Odisha,Chilka,2018,67,59.7,,,resistant,resistant,computed;no_control
+136,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,deltamethrin,0.05%,who_tube,Odisha,Chilka,2018,79,51.9,,,resistant,resistant,computed;no_control
+137,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,deltamethrin,0.05%,who_tube,Odisha,Chilka,2018,110,51.82,,,resistant,resistant,computed;no_control
+138,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,ddt,4%,who_tube,Puducherry,Puducherry,2020,39,66.67,,,resistant,resistant,computed;no_control
+139,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,permethrin,0.75%,who_tube,Puducherry,Puducherry,2020,36,61.11,,,resistant,resistant,computed;no_control
+140,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,deltamethrin,0.05%,who_tube,Puducherry,Puducherry,2020,39,58.97,,,resistant,resistant,computed;no_control
+141,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,ddt,4%,who_tube,Puducherry,Puducherry,2019,42,66.67,,,resistant,resistant,computed;no_control
+142,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,permethrin,0.75%,who_tube,Puducherry,Puducherry,2019,40,62.5,,,resistant,resistant,computed;no_control
+143,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,deltamethrin,0.05%,who_tube,Puducherry,Puducherry,2019,42,59.52,,,resistant,resistant,computed;no_control
+144,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form B,ddt,4%,who_tube,Puducherry,Puducherry,2020,38,89.47,,,possible resistance,resistant,computed;no_control
+145,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form B,deltamethrin,0.05%,who_tube,Puducherry,Puducherry,2020,38,89.47,,,possible resistance,resistant,computed;no_control
+146,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form B,deltamethrin,0.05%,who_tube,Puducherry,Puducherry,2019,40,87.5,,,possible resistance,resistant,computed;no_control
+147,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,ddt,4%,who_tube,Haryana,Nuh,2021,120,20.83,,,resistant,resistant,computed;no_control
+148,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,permethrin,0.75%,who_tube,Haryana,Nuh,2021,120,50.83,,,resistant,resistant,computed;no_control
+149,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,120,53.33,,,resistant,resistant,computed;no_control
+150,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,ddt,4%,who_tube,Haryana,Nuh,2020,120,20,,,resistant,resistant,computed;no_control
+151,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,permethrin,0.75%,who_tube,Haryana,Nuh,2020,120,50,,,resistant,resistant,computed;no_control
+152,pmid:36730315,https://pubmed.ncbi.nlm.nih.gov/36730315/,An. subpictus Form A,deltamethrin,0.05%,who_tube,Haryana,Nuh,2020,127,53.54,,,resistant,resistant,computed;no_control
+153,pmid:39949897,https://pubmed.ncbi.nlm.nih.gov/39949897/,An. culicifacies,deltamethrin,0.05%,who_tube,Gujarat,Kheda;Vadodara;Panchmahal,2016,,68.3,,,resistant,resistant,computed;no_control
+154,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,ddt,4%,who_tube,Madhya Pradesh,Dindori,2021,,20,,,confirmed resistance,resistant,computed;no_control
+155,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,malathion,5%,who_tube,Madhya Pradesh,Dindori,2021,,65,,,confirmed resistance,resistant,computed;no_control
+156,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,alpha-cypermethrin,0.05%,who_tube,Madhya Pradesh,Dindori,2021,,77.1,,,confirmed resistance,resistant,computed;no_control
+157,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,deltamethrin,0.05%,who_tube,Madhya Pradesh,Dindori,2021,,84.8,,,confirmed resistance,resistant,computed;no_control
+158,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,ddt,4%,who_tube,Chhattisgarh,Kanker,2022,,10,,,confirmed resistance,resistant,computed;no_control
+159,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,malathion,5%,who_tube,Chhattisgarh,Kanker,2022,,68.8,,,confirmed resistance,resistant,computed;no_control
+160,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,alpha-cypermethrin,0.05%,who_tube,Chhattisgarh,Kanker,2022,,77,,,confirmed resistance,resistant,computed;no_control
+161,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,deltamethrin,0.05%,who_tube,Chhattisgarh,Kanker,2022,,86,,,confirmed resistance,resistant,computed;no_control
+162,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,ddt,4%,who_tube,Chhattisgarh,Bastar,2022,,16.3,,,confirmed resistance,resistant,computed;no_control
+163,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,malathion,5%,who_tube,Chhattisgarh,Bastar,2022,,75,,,confirmed resistance,resistant,computed;no_control
+164,pmid:36249735,https://pubmed.ncbi.nlm.nih.gov/36249735/,An. culicifacies s.l.,alpha-cypermethrin,0.05%,who_tube,Chhattisgarh,Bastar,2022,,82.5,,,confirmed resistance,resistant,computed;no_control
+165,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,ddt,4%,who_tube,Haryana,Nuh,2021,101,39.6,,,resistant,resistant,computed;no_control
+166,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,ddt,4%,who_tube,Haryana,Nuh,2021,100,53,,,resistant,resistant,computed;no_control
+167,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,ddt,4%,who_tube,Haryana,Nuh,2021,100,58,,,resistant,resistant,computed;no_control
+168,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,ddt,4%,who_tube,Haryana,Nuh,2021,75,37.3,,,resistant,resistant,computed;no_control
+169,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,ddt,4%,who_tube,Haryana,Nuh,2021,52,30.7,,,resistant,resistant,computed;no_control
+170,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,malathion,5%,who_tube,Haryana,Nuh,2021,103,62.1,,,resistant,resistant,computed;no_control
+171,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,malathion,5%,who_tube,Haryana,Nuh,2021,101,62.3,,,resistant,resistant,computed;no_control
+172,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,malathion,5%,who_tube,Haryana,Nuh,2021,102,72.5,,,resistant,resistant,computed;no_control
+173,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,malathion,5%,who_tube,Haryana,Nuh,2021,75,44,,,resistant,resistant,computed;no_control
+174,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,malathion,5%,who_tube,Haryana,Nuh,2021,50,56,,,resistant,resistant,computed;no_control
+175,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,101,79.2,,,resistant,resistant,computed;no_control
+176,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,100,64,,,resistant,resistant,computed;no_control
+177,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,76,78.9,,,resistant,resistant,computed;no_control
+178,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. culicifacies,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,50,78,,,resistant,resistant,computed;no_control
+179,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,ddt,4%,who_tube,Haryana,Nuh,2021,102,53.1,,,resistant,resistant,computed;no_control
+180,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,ddt,4%,who_tube,Haryana,Nuh,2021,102,29.6,,,resistant,resistant,computed;no_control
+181,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,ddt,4%,who_tube,Haryana,Nuh,2021,101,57.4,,,resistant,resistant,computed;no_control
+182,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,ddt,4%,who_tube,Haryana,Nuh,2021,50,32,,,resistant,resistant,computed;no_control
+183,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,ddt,4%,who_tube,Haryana,Nuh,2021,51,21.5,,,resistant,resistant,computed;no_control
+184,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,malathion,5%,who_tube,Haryana,Nuh,2021,101,44,,,resistant,resistant,computed;no_control
+185,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,malathion,5%,who_tube,Haryana,Nuh,2021,100,44.5,,,resistant,resistant,computed;no_control
+186,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,malathion,5%,who_tube,Haryana,Nuh,2021,100,52,,,resistant,resistant,computed;no_control
+187,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,malathion,5%,who_tube,Haryana,Nuh,2021,51,47,,,resistant,resistant,computed;no_control
+188,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,malathion,5%,who_tube,Haryana,Nuh,2021,51,45.1,,,resistant,resistant,computed;no_control
+189,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,100,82.6,,,resistant,resistant,computed;no_control
+190,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,101,73,,,resistant,resistant,computed;no_control
+191,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,101,84.1,,,resistant,resistant,computed;no_control
+192,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,51,78.4,,,resistant,resistant,computed;no_control
+193,pmid:38632650,https://pubmed.ncbi.nlm.nih.gov/38632650/,An. stephensi,deltamethrin,0.05%,who_tube,Haryana,Nuh,2021,51,86.2,,,resistant,resistant,computed;no_control
+194,pmid:31141548,https://pubmed.ncbi.nlm.nih.gov/31141548/,Cx. quinquefasciatus,malathion,5%,who_tube,West Bengal,Darjeeling,2018,100,70.58,,,resistant,resistant,computed;no_control
+195,pmid:31141548,https://pubmed.ncbi.nlm.nih.gov/31141548/,Cx. quinquefasciatus,malathion,5%,who_tube,West Bengal,SLG,2018,90,12.5,,,resistant,resistant,computed;no_control
+196,pmid:31141548,https://pubmed.ncbi.nlm.nih.gov/31141548/,Cx. quinquefasciatus,malathion,5%,who_tube,West Bengal,BDN,2018,96,28.57,,,resistant,resistant,computed;no_control
+197,pmid:31141548,https://pubmed.ncbi.nlm.nih.gov/31141548/,Cx. quinquefasciatus,malathion,5%,who_tube,West Bengal,JPT,2018,92,75,,,resistant,resistant,computed;no_control
+198,pmid:31141548,https://pubmed.ncbi.nlm.nih.gov/31141548/,Cx. quinquefasciatus,malathion,5%,who_tube,West Bengal,FLB,2018,100,30.77,,,resistant,resistant,computed;no_control
+199,pmid:31141548,https://pubmed.ncbi.nlm.nih.gov/31141548/,Cx. quinquefasciatus,malathion,5%,who_tube,West Bengal,DPG,2018,104,33.33,,,resistant,resistant,computed;no_control
+200,pmid:31141548,https://pubmed.ncbi.nlm.nih.gov/31141548/,Cx. quinquefasciatus,malathion,5%,who_tube,West Bengal,CPR,2018,99,23.53,,,resistant,resistant,computed;no_control
+201,pmid:31141548,https://pubmed.ncbi.nlm.nih.gov/31141548/,Cx. quinquefasciatus,malathion,5%,who_tube,West Bengal,ISL,2018,98,3.22,,,resistant,resistant,computed;no_control
+202,pmid:30199543,https://pubmed.ncbi.nlm.nih.gov/30199543/,Ae. aegypti,malathion,5%,who_tube,West Bengal,Alipurduar,2017,30,70.4,,,resistant,resistant,computed;no_control
+203,pmid:30199543,https://pubmed.ncbi.nlm.nih.gov/30199543/,Ae. aegypti,temephos,,larval_rr50,West Bengal,North Dinajpur,2017,,,,35.09,moderate resistance,resistant,computed
+204,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,ddt,4%,who_tube,Madhya Pradesh,Sidhi,2017,100,,,,resistant,resistant,author
+205,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,ddt,4%,who_tube,Karnataka,Kalaburagi,2017,100,,,,resistant,resistant,author
+206,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,ddt,4%,who_tube,Odisha,Kalahandi,2017,100,,,,resistant,resistant,author
+207,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,ddt,4%,who_tube,Odisha,Angul,2017,100,,,,resistant,resistant,author
+208,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,malathion,5%,who_tube,Madhya Pradesh,Sidhi,2017,100,,,,resistant,resistant,author
+209,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,malathion,5%,who_tube,Karnataka,Kalaburagi,2017,100,,,,resistant,resistant,author
+210,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,deltamethrin,0.05%,who_tube,Karnataka,Kalaburagi,2017,100,,,,resistant,resistant,author
+211,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,cyfluthrin,0.15%,who_tube,Odisha,Kalahandi,2017,100,,,,resistant,resistant,author
+212,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,alpha-cypermethrin,0.25%,who_tube,Maharashtra,Gadchiroli,2017,100,88.1,,,resistant,resistant,computed;no_control
+213,pmid:38885497,https://pubmed.ncbi.nlm.nih.gov/38885497/,An. culicifacies,alpha-cypermethrin,0.25%,who_tube,Karnataka,Kalaburagi,2017,100,16,,,resistant,resistant,computed;no_control
